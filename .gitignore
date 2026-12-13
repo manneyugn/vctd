@@ -21,3 +21,4 @@ app/web/data/kind-ai.partial.jsonl
 app/web/data/kind-ai-errors.jsonl
 app/web/data/summaries-errors.jsonl
 app/pipeline/nguon-mtc/
+/metruyenchu-vctd.json.gz

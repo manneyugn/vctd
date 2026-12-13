@@ -8,18 +8,43 @@ Chay tren may co mang toi LLM (khong can thu vien ngoai):
 Bien moi truong (tuy chon):
   LLM_BASE   mac dinh https://llm.datanest.vn/llama
   LLM_MODEL  mac dinh qwen4-35b-a3b
-  LLM_SONG   so luong goi song song, mac dinh 6
+  LLM_SONG   so luong goi song song, mac dinh 2
+  LLM_NHOM   so cum moi lan goi, mac dinh 3
 Ket qua ghi dan vao nguon-mtc/llm-ket-qua.jsonl (moi dong 1 chuong).
 """
-import collections, concurrent.futures as cf, json, os, re, sys, time, urllib.request, urllib.error
+import collections, concurrent.futures as cf, json, os, re, ssl, sys, time, urllib.request, urllib.error
 from pathlib import Path
 
 import doi_chieu_mtc as D
 
 BASE = os.environ.get("LLM_BASE", "https://llm.datanest.vn/llama").rstrip("/")
 MODEL = os.environ.get("LLM_MODEL", "qwen4-35b-a3b")
-SONG = int(os.environ.get("LLM_SONG", "6"))
+SONG = int(os.environ.get("LLM_SONG", "2"))
+NHOM = int(os.environ.get("LLM_NHOM", "3"))   # so cum moi lan goi
 OUT = D.MTC / "llm-ket-qua.jsonl"
+
+# may co proxy/chung chi rieng: nap them app/.ca-bundle.pem (giong thu-api.sh)
+SSL = ssl.create_default_context()
+_CA = D.HERE.parent / ".ca-bundle.pem"
+if _CA.exists():
+    SSL.load_verify_locations(cafile=str(_CA))
+if sys.platform == "darwin":
+    # chung chi trong Keychain (vd proxy cong ty) ma Chrome tin nhung Python khong biet
+    import subprocess
+    for kc in ["/Library/Keychains/System.keychain",
+               "/System/Library/Keychains/SystemRootCertificates.keychain",
+               os.path.expanduser("~/Library/Keychains/login.keychain-db")]:
+        try:
+            pem = subprocess.run(["security", "find-certificate", "-a", "-p", kc],
+                                 capture_output=True, text=True, timeout=30).stdout
+            if pem.strip():
+                SSL.load_verify_locations(cadata=pem)
+        except Exception:
+            pass
+if os.environ.get("LLM_INSECURE"):
+    SSL.check_hostname = False
+    SSL.verify_mode = ssl.CERT_NONE
+LOI_LIEN = [0]
 
 # tu dau cau hay bi viet hoa, khong phai mot phan cua ten
 TU_DAU = set("""Lòng Thấy Con Đã Nếu Từ Đến Ở Trong Những Miệng Bẩm Lấy Tấm Đây Khi Ngay Cả Các Mọi Hai Ba Bốn Năm
@@ -52,7 +77,7 @@ def cua_so_mtc(ps_ta, i, ps_m, ten_m):
         v = len(goc & s)
         if v > best:
             best, bj = v, j
-    lo, hi = max(0, bj - 2), min(len(ps_m), bj + 3)
+    lo, hi = max(0, bj - 1), min(len(ps_m), bj + 2)
     return "\n".join(ps_m[lo:hi])
 
 PROMPT = """Bạn so sánh hai bản dịch tiếng Việt (Hán Việt) của cùng một đoạn tiểu thuyết tiên hiệp "Vạn Cổ Thần Đế".
@@ -73,17 +98,40 @@ def goi(msgs):
         try:
             req = urllib.request.Request(BASE + "/v1/chat/completions", data=body,
                                          headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=300) as r:
+            with urllib.request.urlopen(req, timeout=300, context=SSL) as r:
+                LOI_LIEN[0] = 0
                 return json.loads(r.read())["choices"][0]["message"]["content"]
         except Exception as e:
-            if t == 4:
+            LOI_LIEN[0] += 1
+            if LOI_LIEN[0] >= 30:
+                print("Loi lien tuc 30 lan, dung lai:", e, flush=True)
+                os._exit(1)
+            if t == 4 or "CERTIFICATE" in str(e):
                 raise
             time.sleep(3 * (t + 1))
 
 def tach_json(s):
+    """Lay moi mang/doi tuong JSON trong cau tra loi (model doi khi tra nhieu mang hoac kem chu)."""
     s = re.sub(r"<think>.*?</think>", "", s, flags=re.S)
-    m = re.search(r"\[.*\]", s, re.S)
-    return json.loads(m.group(0)) if m else []
+    s = re.sub(r"```(?:json)?", "", s)
+    dec, out, i = json.JSONDecoder(), [], 0
+    while True:
+        j = min([x for x in (s.find("[", i), s.find("{", i)) if x >= 0], default=-1)
+        if j < 0:
+            break
+        try:
+            v, e = dec.raw_decode(s, j)
+        except ValueError:
+            i = j + 1
+            continue
+        if isinstance(v, dict) and "a" in v:
+            out.append(v)
+        elif isinstance(v, list):
+            out += [x for x in v if isinstance(x, dict)]
+        i = e
+    if not out and s.strip():
+        raise ValueError("khong doc duoc JSON: " + s[:200])
+    return out
 
 def chuan_bi():
     ns, ta = D.nap_ta()
@@ -114,8 +162,8 @@ def chuan_bi():
 
 def lam(v):
     out = []
-    for i in range(0, len(v["muc"]), 6):
-        nhom = v["muc"][i:i + 6]
+    for i in range(0, len(v["muc"]), NHOM):
+        nhom = v["muc"][i:i + NHOM]
         txt = PROMPT
         for j, m in enumerate(nhom, 1):
             txt += f"### Cụm {j}: \"{m['a']}\"\nBẢN A:\n{m['A']}\nBẢN B:\n{m['B']}\n\n"
