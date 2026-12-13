@@ -29199,6 +29199,725 @@
         3922
       ],
       "ghi_chu": "Thiên Mỗ (天姥) = Thiên Mụ; c3922 dich lai bi ghi Thiên Nữ"
+    },
+    {
+      "sai": "Trữ Thượng",
+      "dung": "Ninh Thượng",
+      "chuong": [
+        144
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Đạo Thái Cực",
+      "dung": "Thái Cực Đạo",
+      "chuong": [
+        262
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Mân Sơ",
+      "dung": "Mân Xu",
+      "chuong": [
+        291
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Long Hạng Nhược Bàn Chưởng",
+      "dung": "Long Tượng Bàn Nhược Chưởng",
+      "chuong": [
+        300
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Đế Mộ",
+      "dung": "Đế Nhất",
+      "chuong": [
+        328
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Lôi Cảnh Hòa",
+      "dung": "Lôi Cảnh",
+      "chuong": [
+        341,
+        344
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thánh Thôn",
+      "dung": "Thánh Viện",
+      "chuong": [
+        383,
+        423
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thánh Vận",
+      "dung": "Thánh Viện",
+      "chuong": [
+        428
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thiên Tâm Chỉ Của Lộ",
+      "dung": "Thiên Tâm Chỉ Lộ",
+      "chuong": [
+        457
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Linh Sơ",
+      "dung": "Linh Xu",
+      "chuong": [
+        467
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Lưu Lợi",
+      "dung": "Lưu Ly",
+      "chuong": [
+        618
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Tuyền Ki",
+      "dung": "Tuyền Cơ",
+      "chuong": [
+        732
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Triệu Ho Hành",
+      "dung": "Triệu Hành",
+      "chuong": [
+        1017
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Kim Phốc",
+      "dung": "Kim Bức",
+      "chuong": [
+        1340
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Tinh Thiên Ma Cân",
+      "dung": "Tinh Thiên Chiến Chùy",
+      "chuong": [
+        1521
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thời Hồn",
+      "dung": "Thời Không",
+      "chuong": [
+        1572
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "U Của Thần",
+      "dung": "U Thần",
+      "chuong": [
+        1785
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Tiêm Ngược",
+      "dung": "Tiêm Nguyệt",
+      "chuong": [
+        1803
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thời Huyết",
+      "dung": "Thời Không",
+      "chuong": [
+        1951
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thời Khai",
+      "dung": "Thời Không",
+      "chuong": [
+        1987
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Tu Hô Mát Thánh Tăng",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        2078
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Địa Hợp",
+      "dung": "Địa Ngục",
+      "chuong": [
+        2119
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Nhan Đan Thanh",
+      "dung": "Nạp Lan Đan Thanh",
+      "chuong": [
+        3416
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Công Sunh",
+      "dung": "Công Tôn",
+      "chuong": [
+        2208
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Sửu Thiên",
+      "dung": "Thú Thiên",
+      "chuong": [
+        2274
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Tố Thiên",
+      "dung": "Thú Thiên",
+      "chuong": [
+        2287
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thiên Cứu",
+      "dung": "Thiên Sơ",
+      "chuong": [
+        2325
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Lục Phương Tôn Giả Đỉnh",
+      "dung": "Lục Phương Thiên Tôn Đỉnh",
+      "chuong": [
+        2341
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thú Tế",
+      "dung": "Thú Thiên",
+      "chuong": [
+        2411
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Địa Hầu",
+      "dung": "Địa Ngục",
+      "chuong": [
+        2412
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Huyết Tệt",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        2420
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Huyết Lực",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        2454
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Địa Hủy",
+      "dung": "Địa Ngục",
+      "chuong": [
+        2494
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Huyết Giệt",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        2557,
+        4082
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Dye Du",
+      "dung": "Dạ Du",
+      "chuong": [
+        2589
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Địa Lục",
+      "dung": "Địa Ngục",
+      "chuong": [
+        2597,
+        2699,
+        3161
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Lược Thần",
+      "dung": "La Thần",
+      "chuong": [
+        2638
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Hồng Trấn Thế Giới Đồ",
+      "dung": "Hồng Trần Tuyệt Thế Đồ",
+      "chuong": [
+        2717
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Địa Hữu",
+      "dung": "Địa Ngục",
+      "chuong": [
+        2721,
+        3142
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Đại Tùng",
+      "dung": "Đại Đồ",
+      "chuong": [
+        2820
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Hoang Tấn",
+      "dung": "Hoang Thiên",
+      "chuong": [
+        2916
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Ma Kiệt",
+      "dung": "Ma Yết",
+      "chuong": [
+        2937
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Hoa Hạm Thiền",
+      "dung": "Hoa Ảnh Khinh Thiền",
+      "chuong": [
+        2943
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Mễ Sơn",
+      "dung": "Di Sơn",
+      "chuong": [
+        2978
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Mông Đẩu chiến thần",
+      "dung": "Mục Thác Chiến Thần",
+      "chuong": [
+        3146
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Nê Tuyên",
+      "dung": "Nghê Tuyên",
+      "chuong": [
+        3165
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Huyết Tề",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        3193
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Huyền Nỗi",
+      "dung": "Huyền Nhất",
+      "chuong": [
+        3215
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Dao Quang",
+      "dung": "Diêu Quang",
+      "chuong": [
+        3239
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Bách Tộc Vương Thành Hòa",
+      "dung": "Bách Tộc Vương Thành",
+      "chuong": [
+        3302
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Tuyền Cơ Kiếm Của Thần",
+      "dung": "Tuyền Cơ Kiếm Thần",
+      "chuong": [
+        3413,
+        3414
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Cửu Chi",
+      "dung": "Cửu Ly",
+      "chuong": [
+        3430
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Hoa Vính",
+      "dung": "Hoa Ảnh",
+      "chuong": [
+        3460
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Ngôn Su",
+      "dung": "Ngôn Thâu",
+      "chuong": [
+        3532
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Time Thần Điện",
+      "dung": "Thời Gian Thần Điện",
+      "chuong": [
+        3631
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Địa Húc",
+      "dung": "Địa Ngục",
+      "chuong": [
+        3699
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Trắng Thương",
+      "dung": "Bạch Thương",
+      "chuong": [
+        3735
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Diêm Lộc",
+      "dung": "Diêm La",
+      "chuong": [
+        3765
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Trấn Hồn Thần Phàm",
+      "dung": "Trấn Hồn Phiên",
+      "chuong": [
+        3827
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Cốt Di Diêm La",
+      "dung": "Cốt Diêm La",
+      "chuong": [
+        3870
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thất Tiễ của thần tôn",
+      "dung": "Thất Tiễn Thần Tôn",
+      "chuong": [
+        3906
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Nalin Danqing",
+      "dung": "Nạp Lan Đan Thanh",
+      "chuong": [
+        3999
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Thủy Tổ Ẩn Huyết Dực",
+      "dung": "Thủy Tổ Huyết Dực",
+      "chuong": [
+        4003
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Trì Yoa",
+      "dung": "Trì Dao",
+      "chuong": [
+        4016
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Bất Tử Chúc Pháp",
+      "dung": "Bất Tử Pháp Chú",
+      "chuong": [
+        4030
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Ca Lâu",
+      "dung": "Già Lâu",
+      "chuong": [
+        4044
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Phàm Hụch",
+      "dung": "Phàm Trần",
+      "chuong": [
+        4047
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Địa Hộ",
+      "dung": "Địa Ngục",
+      "chuong": [
+        4103
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Vô Thủ Già Di Hiệp",
+      "dung": "Vô Thủ Già Diệp",
+      "chuong": [
+        4120
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Huyết Đồếc",
+      "dung": "Huyết Đồ",
+      "chuong": [
+        4137
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Trì Yoao",
+      "dung": "Trì Dao",
+      "chuong": [
+        4147
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Tông Tông",
+      "dung": "Truyền Tông",
+      "chuong": [
+        4181
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Địa Phược",
+      "dung": "Địa Ngục",
+      "chuong": [
+        4189
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Quải Dư",
+      "dung": "Cừu Dư",
+      "chuong": [
+        2999
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Đồ Tằng",
+      "dung": "Đồ Đằng",
+      "chuong": [
+        3960
+      ],
+      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
+    },
+    {
+      "sai": "Bích Lạc Tùy",
+      "dung": "Bích Lạc Tử",
+      "chuong": [
+        2546
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Bất Sử Huyết",
+      "dung": "Bất Tử Huyết",
+      "chuong": [
+        4089
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Phổ Long Các",
+      "dung": "Hộ Long Các",
+      "chuong": [
+        3883
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Toàn Thiên Kiếm",
+      "dung": "Thao Thiên Kiếm",
+      "chuong": [
+        2070
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Thượng Vị Chân",
+      "dung": "Thượng Vị Thần",
+      "chuong": [
+        2836
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Chương Nhược Trần",
+      "dung": "Trương Nhược Trần",
+      "chuong": [
+        3600
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Trược Nhược Trần",
+      "dung": "Trương Nhược Trần",
+      "chuong": [
+        3535
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Thầm Uyên Thần Kiếm",
+      "dung": "Trầm Uyên Thần Kiếm",
+      "chuong": [
+        3964
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Trầm Uyên Thần Kìm",
+      "dung": "Trầm Uyên Thần Kiếm",
+      "chuong": [
+        3964
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Tu Thần Tựên Thần",
+      "dung": "Tu Thần Thiên Thần",
+      "chuong": [
+        3334
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Tịnh Diệt Thần Hoả",
+      "dung": "Tịnh Diệt Thần Hỏa",
+      "chuong": [
+        1424
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Tửu Thần Điện",
+      "dung": "Tử Thần Điện",
+      "chuong": [
+        2284
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Vạn Sử Nhất Sinh",
+      "dung": "Vạn Tử Nhất Sinh",
+      "chuong": [
+        2325
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Địa Sát Quy Thành",
+      "dung": "Địa Sát Quỷ Thành",
+      "chuong": [
+        2567
+      ],
+      "ghi_chu": "duyet tay (Claude) tu di_ban.py"
     }
   ]
 }
