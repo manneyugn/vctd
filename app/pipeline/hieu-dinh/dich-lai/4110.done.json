@@ -1,0 +1,681 @@
+{
+"so_doan": -1,
+"doan": {
+"100000": {
+"goc": "Hiên Viên quá thật lập thân trong đại điện, người khoác kim giáp, ánh mắt sáng ngời, từ Trương Nhược Trần đi vào điện môn ngay tại xem xét.",
+"dich": "Hiên Viên Thái Chân đứng trong đại điện, người khoác kim giáp, ánh mắt sáng ngời, từ lúc Trương Nhược Trần bước vào cửa điện liền quan sát y."
+},
+"100002": {
+"goc": "\"Là.\" Trương Nhược Trần đạo.",
+"dich": "\"Phải.\" Trương Nhược Trần đáp."
+},
+"100003": {
+"goc": "\"Ngươi muốn cùng thần giới làm địch thủ?\"",
+"dich": "\"Ngươi muốn đối địch với Thần Giới?\""
+},
+"100005": {
+"goc": "Hiên Viên quá thật đạo: \"Bây giờ đâu? Các hạ còn dám cùng thần giới làm địch thủ?\"",
+"dich": "Hiên Viên Thái Chân nói: \"Hiện tại thì sao? Ngươi vẫn dám đối địch với Thần Giới sao?\""
+},
+"100006": {
+"goc": "\"Ta đến, không phải liền là tốt nhất hưởng ứng?\" Trương Nhược Trần đạo.",
+"dich": "\"Ta đến đây, chẳng phải chính là câu trả lời tốt nhất sao?\" Trương Nhược Trần nói."
+},
+"100007": {
+"goc": "Hiên Viên quá thật cảm nhận được đối phương trên người áp bức khí tràng, đạo: \"Hảo cường tự tin! Không biết các hạ thực lực, cùng hồng che đen long so sánh như thế nào?\"",
+"dich": "Hiên Viên Thái Chân cảm nhận được khí thế áp bức toát ra từ người đối phương, nói: \"Tự tin thật mạnh! Không biết thực lực của ngươi, so với Hồng Mông Hắc Long thì thế nào?\""
+},
+"100008": {
+"goc": "\"Hồng che đen long chính là tiền sử trường sinh kẻ bất tử người, từng bại vong, đã từng chôn xương Bất Chu Sơn. Nhưng dù là lại không khỏe, cũng là trong vũ trụ rất điên phong tồn tại, tuyệt đối có Thủy Tổ cấp chiến lực. Bần đạo nhập môn Thủy Tổ cảnh không lâu, cùng hắn nhiều nhất phải biết tám lạng nữa cân.\" Trương Nhược Trần đạo.",
+"dich": "\"Hồng Mông Hắc Long chính là kẻ bất tử trong tiền sử, từng bại vong, từng chôn xương nơi Bất Chu Sơn. Nhưng dù có suy yếu đến đâu, vẫn là tồn tại đỉnh phong nhất trong vũ trụ, tuyệt đối sở hữu chiến lực cấp Thủy Tổ. Bần đạo mới vào Thủy Tổ cảnh chưa lâu, cùng hắn nhiều lắm thì ngang nhau tám lạng nửa cân.\" Trương Nhược Trần nói."
+},
+"100009": {
+"goc": "Hiên Viên quá thật tịnh không có bị đối phương Thủy Tổ cảnh tu vi dọa nạt ở, đạo: \"Đã như vậy, đạo trưởng thực chất khí ở đâu? Vĩnh hằng thật làm thịt không hiển lộ chân thân, liền có thể điều động chín đại hằng cổ chi đạo tỏa cấm hồng che đen long. Đạo trưởng đã cùng Vĩnh Hằng Thiên Quốc làm địch thủ, như làm thiên cung chi chủ, cả Thiên Đình vũ trụ khởi không phải muốn bị ngươi liên mệt mỏi, lâm vào vạn kiếp bất phục?\"",
+"dich": "Hiên Viên Thái Chân hoàn toàn không bị tu vi Thủy Tổ cảnh của đối phương hù dọa, nói: \"Đã như vậy, thực lực của đạo trưởng ở đâu? Vĩnh Hằng Chân Tể vẫn chưa hiển lộ chân thân, đã có thể điều động chín đại Hằng Cổ Chi Đạo tỏa cấm Hồng Mông Hắc Long. Đạo trưởng đã đối địch với Vĩnh Hằng Thiên Quốc, nếu làm Thiên Cung chi chủ, cả vũ trụ Thiên Đình chẳng phải sẽ bị ngươi liên lụy, lâm vào vạn kiếp bất phục sao?\""
+},
+"100010": {
+"goc": "\"Có một điểm ngươi nói nhầm!\" Trương Nhược Trần đạo.",
+"dich": "\"Có một điểm ngươi nói sai!\" Trương Nhược Trần nói."
+},
+"100011": {
+"goc": "Hiên Viên quá thật cũng không nhận vi chính mình tư duy la tập bên trên có cái gì lỗi, đạo: \"Cái nào một điểm?\"",
+"dich": "Hiên Viên Thái Chân không cho rằng tư duy logic của mình có sai sót gì, nói: \"Điểm nào?\""
+},
+"100012": {
+"goc": "\"Tù tỏa hồng che đen long, cũng không là vĩnh hằng thật làm thịt. Vĩnh hằng thật làm thịt mặc dù tại tấn công tinh thần lực chín mươi sáu giai, nhưng, chưa thành công. Điều khiển bảy mươi hai tầng tháp, điều động chín đại hằng cổ chi đạo thiên địa quy tắc, chính là thần giới chủ nhân chân chính, minh tổ chính là bị hắn trấn áp, mới sẽ vẫn rơi xuống đất hoang.\"",
+"dich": "\"Tù tỏa Hồng Mông Hắc Long, không phải là Vĩnh Hằng Chân Tể. Vĩnh Hằng Chân Tể tuy đang trùng kích tinh thần lực cấp chín mươi sáu, nhưng vẫn chưa thành công. Điều khiển Thất Thập Nhị Tầng Tháp, điều động chín đại Hằng Cổ Chi Đạo thiên địa quy tắc, chính là chủ nhân chân chính của Thần Giới. Minh Tổ là bị hắn trấn áp, mới có thể vẫn lạc tại Địa Hoang.\""
+},
+"100013": {
+"goc": "Trương Nhược Trần ngữ không kinh người chết không ngừng, tiếp theo đạo: \"Vị này tồn tại, phóng nhãn cổ kim, cũng coi như là rất đứng đầu hàng ngũ Thủy Tổ, một mực điều khiển lấy vũ trụ phát triển tiến trình, vô số điên phong văn minh hưng suy đều cùng có quan. Thậm chí, cái kia chút tên truyền vạn cổ Thủy Tổ, có thể trở thành Thủy Tổ, đều phải hắn trước tiên gật đầu đồng ý mới được. Như thế một vị vũ trụ trật tự người quy định!\"",
+"dich": "Lời của Trương Nhược Trần không kinh người thì không thôi, tiếp tục nói: \"Vị tồn tại này, phóng mắt cổ kim, cũng coi như thuộc hàng Thủy Tổ cấp cao nhất, một mực thao túng tiến trình phát triển của vũ trụ, vô số văn minh đỉnh phong hưng suy đều có liên quan đến hắn. Thậm chí, những Thủy Tổ danh truyền vạn cổ kia, có thể trở thành Thủy Tổ, đều phải được hắn gật đầu đồng ý trước mới được. Đây là một vị chế định trật tự của vũ trụ!\""
+},
+"100014": {
+"goc": "Lời này đem cùng Trương Nhược Trần cùng đến thương thiên, Từ Hàng Tôn giả, giếng đạo nhân, Trấn Nguyên cũng cùng một chỗ rung động.",
+"dich": "Lời này khiến những người cùng Trương Nhược Trần đến Thương Thiên, Từ Hàng Tôn Giả, Tỉnh Đạo Nhân, Trấn Nguyên đều cùng nhau rung động."
+},
+"100015": {
+"goc": "Bọn hắn chỉ biết bảy mươi hai tầng tháp uy có thể hãi người, bây giờ mới biết hãi người nguyên nhân đến từ nơi nào.",
+"dich": "Bọn họ chỉ biết uy năng của Thất Thập Nhị Tầng Tháp khiến người kinh hãi, bây giờ mới biết nguyên nhân kinh hãi ấy đến từ đâu."
+},
+"100016": {
+"goc": "Hiên Viên quá thật nín hơi, ánh mắt ngưng trọng đến cực điểm.",
+"dich": "Hiên Viên Thái Chân nín hơi, ánh mắt ngưng trọng tới cực điểm."
+},
+"100017": {
+"goc": "Đồng thời, Trương Nhược Trần cảm giác ứng đến, Hiên Viên quá thật Thần Cảnh thế giới nội truyền đến từng đạo dao động.",
+"dich": "Đồng thời, Trương Nhược Trần cảm ứng được, từ trong thế giới Thần Cảnh của Hiên Viên Thái Chân truyền ra từng đạo ba động."
+},
+"100018": {
+"goc": "Hiển nhiên Thiên Đình chư giới rất đứng đầu thần linh, tất cả ẩn thân trong đó, muốn lấy phương thức này nhìn một chút Hạo Thiên tuyển chọn kế thừa người đến cùng là cái gì tài năng?",
+"dich": "Hiển nhiên, những thần linh đứng đầu chư Thiên của Thiên Đình đều ẩn thân trong đó, muốn lấy phương thức này nhìn xem, người thừa kế mà Hạo Thiên lựa chọn đến cùng là kẻ có chất lượng thế nào."
+},
+"100019": {
+"goc": "Hiên Viên quá thật đạo: \"Một chín mươi sáu giai, một cổ kim vô song, các hạ đắc tội bọn hắn, lại còn có thể thung dong trấn định?\"",
+"dich": "Hiên Viên Thái Chân nói: \"Một cấp chín mươi sáu, một kẻ cổ kim vô song, các hạ đắc tội bọn hắn, lại vẫn có thể thong dong trấn định?\""
+},
+"100020": {
+"goc": "Trương Nhược Trần đạo: \"Vĩnh hằng thật làm thịt còn còn không có đạt tới chín mươi sáu giai! Thần giới vị kia trường sinh kẻ bất tử dù cường, nhưng dùng cổ kim vô song đánh giá, vẫn cao hơn một chút. Ít nhất, minh tổ, Hắc Ám Tôn Chủ, liệt vị Vu Tổ, đều có thể cùng hắn tranh phong, chính là không nhúc nhích Minh Vương Đại Tôn cũng có thể cùng hắn đấu pháp, khiến cho trả giá đời giá.\"",
+"dich": "Trương Nhược Trần nói: \"Vĩnh Hằng Chân Tể vẫn còn chưa đạt tới cấp chín mươi sáu! Vị bất tử kia của Thần giới tuy mạnh, nhưng nếu dùng cổ kim vô song mà đánh giá, vẫn còn cao hơn một chút. Ít nhất, Minh Tổ, Hắc Ám Tôn Chủ, liệt vị Vu Tổ, đều có thể cùng hắn tranh phong, ngay cả Bất Động Minh Vương Đại Tôn cũng có thể cùng hắn giao đấu, khiến hắn phải trả giá đắt."
+},
+"100021": {
+"goc": "\"Nhưng ngươi không phải không động Minh Vương Đại Tôn, càng không phải là Vu Tổ.\"",
+"dich": "\"Nhưng ngươi không phải Bất Động Minh Vương Đại Tôn, càng không phải là Vu Tổ.\""
+},
+"100022": {
+"goc": "Hiên Viên quá thật ngữ khí hoãn cùng một chút, lại nói: \"Đương kim quần hùng thiên hạ tranh giành, Thủy Tổ sắp đặt, Bán Tổ đấu pháp, chư thần làm cờ. Ta rất rõ ràng, dựa vào ta tu vi, không đủ để mở ra lên Thiên Đình vũ trụ, nhưng cũng tuyệt không cho phép Thiên Đình vũ trụ như Thiên Hoang vũ trụ như vậy bụi bay khói tan.\"",
+"dich": "Giọng điệu của Hiên Viên Thái Chân dịu đi đôi chút, lại nói: \"Quần hùng tranh giành thiên hạ hôm nay, Thủy Tổ bố cục, Bán Tổ đấu pháp, chư thần làm cờ. Ta rất rõ ràng, dựa vào tu vi của ta, không đủ để chống lên Thiên Đình vũ trụ, nhưng cũng tuyệt không cho phép Thiên Đình vũ trụ như Thiên Hoang vũ trụ, hôi phi yên diệt như vậy.\""
+},
+"100023": {
+"goc": "\"Cho nên, ta muốn biết lưỡng sự kiện.\"",
+"dich": "\"Cho nên, ta muốn biết hai chuyện.\""
+},
+"100024": {
+"goc": "\"Đệ nhất, ngươi tiếp nhận Thiên Đình vũ trụ sau, như thế nào ứng đối thần giới lửa giận?\"",
+"dich": "\"Thứ nhất, sau khi ngươi tiếp nhận Thiên Đình vũ trụ, ứng đối ra sao trước lửa giận của Thần giới?\""
+},
+"100025": {
+"goc": "Trương Nhược Trần từng bước một hướng trung ương thần điện trên cùng Xích Kim thần tọa đi đến, ngồi xuống sau, đạo: \"Thần giới cao cao tại thượng, siêu nhiên vật ngoại. Vĩnh Hằng Chân Tể đức cao vọng trọng, phẩm hạnh không thiếu. Bọn hắn thế nào có thể sẽ hàng giận Thiên Đình vũ trụ chư giới sinh linh? Cho dù có giận, cũng chỉ sẽ kim đối với bần đạo, ngươi gánh vác ưu quá quá mức.\"",
+"dich": "Trương Nhược Trần từng bước một hướng lên Xích Kim thần tọa trên đỉnh Trung Ương Thần Điện đi đến, sau khi ngồi xuống, mới nói: \"Thần giới cao cao tại thượng, siêu nhiên vật ngoại. Vĩnh Hằng Chân Tể đức cao vọng trọng, phẩm hạnh không thiếu sót. Bọn hắn làm sao lại nổi giận với sinh linh chư giới của Thiên Đình vũ trụ? Cho dù có giận, cũng chỉ sẽ nhằm vào bần đạo, ngươi lo lắng quá thừa rồi.\""
+},
+"100026": {
+"goc": "Hiên Viên quá thật khởi sẽ ngây thơ đem sinh tử gửi thác với người khác phẩm hạnh cao thượng phía trên?",
+"dich": "Hiên Viên Thái Chân nào lại ngây thơ đem sinh tử ký thác vào phẩm hạnh cao thượng của người khác?"
+},
+"100027": {
+"goc": "Nhưng, hắn không biện pháp phản bác.",
+"dich": "Nhưng, hắn không có cách nào phản bác."
+},
+"100028": {
+"goc": "Bởi vì hắn trước đây hết thảy hành vi, bao quát đi nương nhờ thần giới cùng thân cận thần giới, cũng là xây dựng ở tin tưởng vĩnh hằng thật làm thịt phẩm đức cơ sở bên trên.",
+"dich": "Bởi vì hết thảy hành vi của hắn trước đây, bao quát việc quy phục Thần giới cùng thân cận Thần giới, đều là xây dựng trên cơ sở tin tưởng phẩm đức của Vĩnh Hằng Chân Tể."
+},
+"100029": {
+"goc": "Bây giờ phản bác Sinh Tử đạo người, chính là toàn bộ bàn phủ định chính mình.",
+"dich": "Giờ phút này phản bác Sinh Tử đạo nhân, chính là phủ định toàn bộ bản thân mình."
+},
+"100030": {
+"goc": "Dù là hắn cho tới bây giờ đều không có chân chính tin tưởng qua vĩnh hằng thật làm thịt.",
+"dich": "Dù cho tới bây giờ hắn đều không có chân chính tin tưởng qua Vĩnh Hằng Chân Tể."
+},
+"100031": {
+"goc": "Hiên Viên quá thật đạo: \"Chuyện thứ hai, thần giới vì đối với kháng tương lai đại lượng kiếp, khởi động phương án, chính là tại toàn bộ vũ trụ tu trúc thiên địa tế đàn. Không quản kết quả như thế nào, ít nhất trước mắt như thế phương án tốt nhất, là muốn cứu vớt tất cả sinh linh, muốn mang theo mọi người cùng nhau độ qua lượng kiếp, tiến vào mới kỷ nguyên.\"",
+"dich": "Hiên Viên Thái Chân nói: \"Chuyện thứ hai, Thần giới vì đối kháng lượng kiếp to lớn tương lai, đã khởi động phương án, đó là tu trúc Thiên Địa Tế Đàn trên toàn bộ vũ trụ. Bất kể kết quả thế nào, ít nhất phương án này trước mắt là tốt nhất, muốn cứu vớt tất cả sinh linh, muốn mang theo mọi người cùng nhau vượt qua lượng kiếp, tiến vào kỷ nguyên mới.\""
+},
+"100032": {
+"goc": "\"Các hạ công kích Thiên Nhân Thư Viện, trấn áp Thủy Tổ Dạ Xoa Vương, hiển nhiên là không tán đồng thần giới phương án.\"",
+"dich": "\"Các hạ công kích Thiên Nhân Thư Viện, trấn áp Thủy Tổ Dạ Xoa Vương, hiển nhiên là không tán đồng phương án của Thần giới.\""
+},
+"100033": {
+"goc": "\"Dám hỏi phương án của ngươi chính là cái gì? Ngươi đem như thế nào mang theo Thiên Đình vạn giới chư thiên, ứng đối đại lượng kiếp?\"",
+"dich": "\"Dám hỏi phương án của ngươi là gì? Ngươi định mang theo Thiên Đình vạn giới chư thiên, ứng đối đại lượng kiếp như thế nào?\""
+},
+"100034": {
+"goc": "Cái vấn đề này rất trí mạng!",
+"dich": "Câu hỏi này rất trí mạng!"
+},
+"100035": {
+"goc": "Chính là minh tổ như vậy tồn tại đều không có chắc chắn, có thể tại đại lượng kiếp trung sống sót đến, cần thu hoạch toàn bộ vũ trụ, tiến thêm một bước đề thăng chính mình.",
+"dich": "Cho dù là Minh Tổ như vậy tồn tại cũng không có chắc chắn sẽ sống sót qua đại lượng kiếp, cần thu hoạch toàn bộ vũ trụ, tiến thêm một bước đề thăng bản thân."
+},
+"100036": {
+"goc": "Muốn mang theo cả Thiên Đình vũ trụ, cùng một chỗ gánh vác đại lượng kiếp, đi tới mới kỷ nguyên, như thế không thể nào làm được chuyện.",
+"dich": "Muốn mang theo cả Thiên Đình vũ trụ, cùng một chỗ gánh vác đại lượng kiếp, đi tới kỷ nguyên mới, như thế chẳng phải là chuyện không thể nào làm được sao."
+},
+"100037": {
+"goc": "Bất luận Trương Nhược Trần thế nào trả lời, đều tất nhiên bị phản bác.",
+"dich": "Bất luận Trương Nhược Trần trả lời thế nào, tất nhiên đều sẽ bị phản bác."
+},
+"100038": {
+"goc": "Không ai sẽ tin tưởng hắn phương án.",
+"dich": "Không ai sẽ tin tưởng phương án của hắn."
+},
+"100039": {
+"goc": "Trương Nhược Trần đạo: \"Hiên Viên quá thật, ngươi nói nhầm, bần đạo tịnh không có phản đối tu trúc thiên địa tế đàn, chỉ là phản đối ở Thiên Đình nội bộ tu trúc chủ tế đàn.\"",
+"dich": "Trương Nhược Trần nói: \"Hiên Viên quá thật, ngươi nói nhầm, bần đạo tịnh không có phản đối tu trúc Thiên Địa Tế Đàn, chỉ là phản đối ở Thiên Đình nội bộ tu trúc chủ tế đàn.\""
+},
+"100040": {
+"goc": "\"Thiên Đình có thiên điều trật tự canh giữ, có lịch đại Thủy Tổ lưu lại thủ đoạn phòng ngự, vững như kim canh, chủ tế đàn tồn tại lại có thể tại trong nháy mắt hủy đi tất cả phòng ngự.\"",
+"dich": "\"Thiên Đình có thiên điều trật tự canh giữ, có thủ đoạn phòng ngự lịch đại Thủy Tổ lưu lại, vững như kim thành, nhưng chủ tế đàn tồn tại lại có thể trong nháy mắt hủy đi tất cả phòng ngự."
+},
+"100041": {
+"goc": "\"Như vậy uy hiếp, ngươi có thể tiếp nhận? Bần đạo tuyệt không chấp nhận, như thế Thiên Đình tất cả thần linh đều đáng kiên phòng thủ thực chất tuyến, cũng là Thiên Đình vũ trụ tất cả sinh linh sinh mệnh thực chất tuyến.\"",
+"dich": "\"Uy hiếp như vậy, ngươi có thể chấp nhận? Bần đạo tuyệt không chấp nhận. Line phòng thủ thực chất của tất cả thần linh Thiên Đình, cũng là line sinh mệnh của tất cả sinh linh trong vũ trụ Thiên Đình.\""
+},
+"100042": {
+"goc": "Trung cổ thời kỳ, minh tổ phát động lượng nhỏ kiếp, chủ yếu kim đối với chính là khi ấy vẫn \"thánh giới\" Thiên Đình.",
+"dich": "Trung Cổ thời kỳ, Minh Tổ phát động lượng lớn kiếp, chủ yếu nhắm vào khi ấy vẫn là \"Thánh Giới\" của Thiên Đình."
+},
+"100043": {
+"goc": "Khi ấy thánh giới Thần Cảnh cường người, xa không có bây giờ như thế nhiều, nhưng lại đối phó lượng nhỏ kiếp.",
+"dich": "Khi ấy cường giả Thần Cảnh trong Thánh Giới xa không có bây giờ nhiều như vậy, nhưng lại đối phó lượng lớn kiếp."
+},
+"100044": {
+"goc": "Bởi vậy có thể thấy, Thiên Đình phòng ngự cường lớn.",
+"dich": "Bởi vậy có thể thấy, phòng ngự của Thiên Đình cường đại đến mức nào."
+},
+"100045": {
+"goc": "Này đem là Thiên Đình vũ trụ cuối cùng át chủ bài!",
+"dich": "Đây chính là át chủ bài cuối cùng của vũ trụ Thiên Đình!"
+},
+"100046": {
+"goc": "Hiên Viên quá thật Thần Cảnh thế giới, Huyền Hoàng thần khí hối tụ thành vân trong biển, vô lượng cảnh Thần Vương thần linh tề tụ, các đại cường giới Giới Chủ chỉnh tề đang ngồi.",
+"dich": "Hiên Viên vượt qua thế giới Thần Cảnh, thần khí Huyền Hoàng hội tụ thành biển mây, vô lượng cảnh Thần Vương, thần linh tề tụ, các đại cường giới Giới Chủ ngồi ngay ngắn chỉnh tề."
+},
+"100047": {
+"goc": "Cái cái cũng là chúa tể một phương.",
+"dich": "Từng người đều là chúa tể một phương."
+},
+"100048": {
+"goc": "20 Chư Thiên trên thân thần huy chói mắt, hiển hóa cự thân thần khu, như 20 tòa to lớn Thần Sơn.",
+"dich": "Thân thần huy trên người hai mươi Chư Thiên chói lòa, hiển hóa cự thân thần khu, như hai mươi tòa Thần Sơn to lớn."
+},
+"100049": {
+"goc": "Bây giờ, chư thần tranh luận không ngừng.",
+"dich": "Giờ phút này, chư thần tranh luận không ngớt."
+},
+"100050": {
+"goc": "Triệu công minh đứng lên nói: \"Ta nhận vi Sinh Tử đạo trường nói có lý, bất luận vĩnh hằng thật Zayd đi lại cao hơn, bất luận thần giới lại cường, chúng ta tuyệt không thể hoàn toàn vứt bỏ phản kích chi lực. Này phản kích chi lực có thể không cần, nhưng tuyệt không thể không có. Thiên Đình Thủy Tổ trận pháp, thiên điều trật tự, còn có các giới trú phòng thủ Thiên Đình tu sĩ, chính là ta môn cuối cùng phản kích sức mạnh.\"",
+"dich": "Triệu Công Minh đứng lên nói: \"Ta cho rằng Sinh Tử đạo trưởng nói có lý, vô luận đức hạnh Vĩnh Hằng Chân Tể có cao hơn nữa, vô luận Thần giới có mạnh hơn nữa, chúng ta tuyệt đối không thể hoàn toàn vứt bỏ lực phản kích. Lực phản kích này có thể không cần dùng đến, nhưng tuyệt đối không thể không có. Trận pháp của Thiên Đình Thủy Tổ, Thiên Điều Trật Tự, cùng các tu sĩ các giới trú phòng thủ Thiên Đình, chính là lực lượng phản kích cuối cùng của chúng ta.\""
+},
+"100051": {
+"goc": "\"Chủ tế đàn đích xác không đáng xây ở Thiên Đình nội bộ, lúc đó hôm nay liền phản đối.\" Hỗn Nguyên thiên đạo.",
+"dich": "\"Chủ tế đàn quả thật không nên xây ở nội bộ Thiên Đình, thuở trước bản thiên đã phản đối.\" Hỗn Nguyên Thiên Đạo nói."
+},
+"100052": {
+"goc": "Cơ Thiên lãnh đạm nói: \"Hủy đi chủ tế đàn chính là đối với? Các ngươi biết Thiên Nhân Thư Viện tử thương cỡ nào thảm trọng? Thật đương thần giới sẽ tốt bãi thôi? Này đạo nhân làm thiên cung chi chủ, đem là cả Thiên Đình vũ trụ tai nạn.\"",
+"dich": "Cơ Thiên lạnh lùng nói: \"Hủy đi chủ tế đàn thì đã đúng sao? Các ngươi biết Thiên Nhân Thư Viện tử thương thảm trọng đến mức nào không? Thật coi Thần giới sẽ dễ dàng bỏ qua sao? Đạo nhân này làm Thiên Cung chi chủ, sẽ là tai nạn của cả Thiên Đình vũ trụ.\""
+},
+"100053": {
+"goc": "Hạng Sở Nam từ trên chỗ ngồi đứng lên, nhìn về phía Cơ Thiên khổng lồ thần khu, cười nói: \"Cơ Thiên tiền bối, bổn điện chủ nói lưỡng câu. Thiên nhân thư trong sân chủ tế đàn đổ sụp, là hư phong tận, Hiên Viên Đệ Nhị, hắc bạch đạo người việc này nghịch loạn phần tử gây nên, cùng Thiên Đình có liên can gì? Cùng Sinh Tử đạo trường cũng không có cái gì quan hệ!\"",
+"dich": "Hạng Sở Nam từ trên chỗ ngồi đứng lên, nhìn về phía thần khu khổng lồ của Cơ Thiên, cười nói: \"Cơ Thiên tiền bối, bổn điện chủ nói hai câu. Chủ tế đàn trong Thiên Nhân Thư Viện đổ sụp, là do Hư Phong Tẫn, Hiên Viên Đệ Nhị, Hắc Bạch đạo nhân những nghịch loạn phần tử kia gây nên, có liên quan gì đến Thiên Đình? Cùng Sinh Tử đạo trưởng cũng chẳng có quan hệ gì!\""
+},
+"100054": {
+"goc": "Cơ Thiên đạo: \"Hắn đều thừa nhận Thủy Tổ Dạ Xoa Vương là hắn trấn áp!\"",
+"dich": "Cơ Thiên nói: \"Hắn đều thừa nhận Thủy Tổ Dạ Xoa Vương là do hắn trấn áp!\""
+},
+"100055": {
+"goc": "Hạng Sở Nam không biết đáng trả lời như thế nào trong lúc.",
+"dich": "Hạng Sở Nam nhất thời không biết nên trả lời thế nào."
+},
+"100056": {
+"goc": "Phong Nham không nhanh không chậm đạo: \"Trấn áp Thủy Tổ Dạ Xoa Vương, là lo lắng Bán Tổ cấp đối quyết, sẽ tạo thành Tây Ngưu Hạ Châu lớn phạm vi hủy diệt cùng tử thương.\"",
+"dich": "Phong Nham không nhanh không chậm nói: \"Trấn áp Thủy Tổ Dạ Xoa Vương, là lo lắng cuộc quyết đấu cấp Bán Tổ sẽ tạo thành sự hủy diệt và tử thương phạm vi lớn cho Tây Ngưu Hạ Châu.\""
+},
+"100057": {
+"goc": "\"Đã như vậy, vì sao không trấn áp họa loạn Thiên Đình hư phong tận, Hiên Viên Đệ Nhị, hắc bạch đạo người?\" Cơ Thiên đạo.",
+"dich": "\"Đã như vậy, vì sao không trấn áp Hư Phong Tẫn, Hiên Viên Đệ Nhị, Hắc Bạch Đạo Nhân gây họa cho Thiên Đình?\" Cơ Thiên nói."
+},
+"100058": {
+"goc": "Phong Nham đạo: \"Khi ấy này ba người phía sau, thế nhưng là có mấy vị thủy tổ cái bóng. Ta thế nhưng là nghe nói, Thiên Nhân Thư Viện một chiến, thi yểm đều hiện thân! Cái kia loại dưới tình huống, Sinh Tử đạo trường có thể ngăn cản chiến đấu dao động tản ra ngoài, đã là Thiên Đình may mắn.\"",
+"dich": "Phong Nham nói: \"Lúc ấy sau lưng ba người này, thế nhưng là có bóng dáng của vài vị Thủy Tổ. Ta thế nhưng là nghe nói, trận một chiến ở Thiên Nhân Thư Viện, Thi Yểm cũng đã hiện thân! Dưới tình huống như vậy, Sinh Tử Đạo Trưởng có thể ngăn cản dao động của trận chiến lan ra bên ngoài, đã là may mắn của Thiên Đình rồi.\""
+},
+"100059": {
+"goc": "\"Quỷ biện! Ngươi cảm thấy thần giới sẽ tin tưởng ngươi này phiên thoại sao?\"",
+"dich": "\"Quỷ biện! Ngươi cho rằng Thần giới sẽ tin lời ngươi nói sao?\""
+},
+"100060": {
+"goc": "Cơ Thiên trên thân tức giận, hóa làm điếc tai lôi âm.",
+"dich": "Cơ Thiên trên thân tức giận, hóa thành lôi âm điếc tai."
+},
+"100061": {
+"goc": "Hiên Viên Liên chợt đạo: \"Cơ Thiên tiền bối như thế dự định đi mật báo?\"",
+"dich": "Hiên Viên Liên chợt nói: \"Cơ Thiên tiền bối định đi mật báo sao?\""
+},
+"100062": {
+"goc": "Lời này vừa ra, toàn trường an tĩnh.",
+"dich": "Lời này vừa ra, toàn trường lặng phắc."
+},
+"100063": {
+"goc": "Chính là Cơ Thiên lại như thế nào thân cận Vĩnh Hằng Thiên Quốc, cũng không dám dễ dàng trả lời cái vấn đề này.",
+"dich": "Cho dù Cơ Thiên thân cận với Vĩnh Hằng Thiên Quốc đến đâu, cũng không dám dễ dàng trả lời câu hỏi này."
+},
+"100064": {
+"goc": "Hiên Viên Liên đạo: \"Đại gia rất rõ ràng, Sinh Tử đạo trường sở dĩ giảng ra thật thoại, là không biết chúng ta tại Nhị thúc Thần Cảnh thế giới nội. Hắn đem Nhị thúc trở thành người một nhà, cho nên không có cố kị toàn bộ bàn đỡ ra.\"",
+"dich": "Hiên Viên Liên nói: \"Mọi người đều rất rõ ràng, Sinh Tử đạo trưởng sở dĩ nói ra thật lòng, là vì không biết chúng ta đang ở trong thế giới Thần Cảnh của Nhị thúc. Hắn coi Nhị thúc là người một nhà, cho nên không hề cố kỵ mà nói ra toàn bộ.\""
+},
+"100065": {
+"goc": "\"Hắn trấn áp Thủy Tổ Dạ Xoa Vương, là vì Thiên Đình. Cơ Thiên tiền bối như để lộ bí mật ra ngoài, chính là cùng cả Thiên Đình vũ trụ làm địch thủ, cái gì đáng làm, cái gì không đáng làm, hi vọng tiền bối trong lòng có một que cái cân.\"",
+"dich": "\"Hắn trấn áp Thủy Tổ Dạ Xoa Vương, là vì Thiên Đình. Cơ Thiên tiền bối nếu để lộ bí mật ra ngoài, chính là cùng cả Thiên Đình vũ trụ làm địch. Cái gì nên làm, cái gì không nên làm, hi vọng tiền bối trong lòng tự có một cây gậy cân đo.\""
+},
+"100066": {
+"goc": "Lời này sung mãn uy hiếp ý vị!",
+"dich": "Lời này tràn đầy ý vị uy hiếp!"
+},
+"100067": {
+"goc": "Cơ Thiên từ \"Sinh Tử đạo người\" trong miệng biết được thần giới lợi hại sau, căn bản không có đem Hiên Viên Liên uy hiếp để ở trong lòng, đạo: \"Tại tràng thân cận Vĩnh Hằng Thiên Quốc thần linh cũng không ít, bất luận kẻ nào đều có thể để lộ bí mật ra ngoài.\"",
+"dich": "Cơ Thiên sau khi từ trong miệng \"Sinh Tử đạo trưởng\" biết được sự lợi hại của Thần giới, căn bản không để uy hiếp của Hiên Viên Liên vào lòng, nói: \"Tại đây có không ít thần linh thân cận Vĩnh Hằng Thiên Quốc, bất luận kẻ nào đều có thể để lộ bí mật ra ngoài.\""
+},
+"100068": {
+"goc": "Hiên Viên Liên đạo: \"Quan hồ Thiên Đình lợi ích, ai dám để lộ bí mật, bản công tử tru hắn toàn tộc. Tại tràng chư thần, đều có thể làm chứng.\"",
+"dich": "Hiên Viên Liên nói: \"Phàm là kẻ nào tiết lộ bí mật vì lợi ích của Thiên Đình, kẻ đó bản công tử sẽ tru toàn tộc. Chư thần tại đây, đều có thể làm chứng.\""
+},
+"100069": {
+"goc": "Cơ Thiên sắc mặt khó coi đến cực điểm, cười lạnh: \"Như tiết lộ bí mật là Hiên Viên quá thật, hi vọng ngươi cũng có thể tru hắn toàn tộc.\"...",
+"dich": "Sắc mặt Cơ Thiên khó coi đến cực điểm, cười lạnh: \"Nếu như tiết lộ bí mật là Hiên Viên Quá Thật, hi vọng ngươi cũng có thể tru hắn toàn tộc.\"..."
+},
+"100070": {
+"goc": "\"Ngươi không phản đối tu trúc thiên địa tế đàn?\" Hiên Viên quá thật lạ lùng.",
+"dich": "\"Ngươi không phản đối việc tu trúc Thiên Địa Tế Đàn?\" Hiên Viên Quá Thật lạ lùng."
+},
+"100071": {
+"goc": "Trương Nhược Trần đạo: \"Tu trúc thiên địa tế đàn, tư chuyện thân thể lớn, quan hồ chưa tới có thể hay không khiêng quá lớn lượng kiếp. Ai ở trên việc này cùng thần giới chống, ai liền sẽ đệ nhất bị thanh lý. Hồng che đen long, Thái Cổ mười hai tộc, bao quát chết ở Vĩnh Hằng Thiên Quốc hắc bạch đạo người cùng Hiên Viên Đệ Nhị, chính là bên dưới tràng.\"",
+"dich": "Trương Nhược Trần nói: \"Tu trúc Thiên Địa Tế Đàn, là chuyện lớn liên quan đến thân gia tính mạng, liên quan đến việc có thể chống đỡ nổi lượng kiếp lớn hay không. Kẻ nào đứng chống đối Thần giới trong việc này, kẻ đó sẽ bị thanh lý đầu tiên. Hồng Che Đen, Thái Cổ Thập Nhị Tộc, bao gồm cả Hắc Bạch đạo nhân và Hiên Viên Đệ Nhị đã chết ở Vĩnh Hằng Thiên Quốc, chính là ví dụ rõ ràng nhất.\""
+},
+"100072": {
+"goc": "\"Thần giới thế cường, bần đạo không phải ngu xuẩn chi bối, khởi sẽ mang theo Thiên Đình vũ trụ lấy trứng chọi đá?\"",
+"dich": "\"Thần giới cường đại như vậy, bần đạo không phải kẻ ngu xuẩn, há lại mang Thiên Đình vũ trụ đi lấy trứng chọi đá?\""
+},
+"100073": {
+"goc": "\"Phối hợp thần giới tu trúc thiên địa tế đàn, là chưa tới mấy vạn năm, Thiên Đình vũ trụ chuyện trọng yếu nhất.\"",
+"dich": "\"Phối hợp Thần giới tu trúc Thiên Địa Tế Đàn, là chuyện quan trọng nhất của Thiên Đình vũ trụ cho tới nay.\""
+},
+"100074": {
+"goc": "Hiên Viên quá thật, bao quát hắn Thần Cảnh thế giới nội Thiên Đình vũ trụ chư thần, đều lộ ra thần sắc mờ mịt.",
+"dich": "Hiên Viên Quá Thật, bao quát cả chư thần Thiên Đình trong Thần Cảnh thế giới của hắn, đều lộ ra thần sắc mờ mịt."
+},
+"100075": {
+"goc": "Nghi vấn thần giới tu sĩ như thế, thân cận thần giới cũng như thế.",
+"dich": "Hỏi tu sĩ Thần giới như vậy, người thân cận Thần giới cũng như vậy."
+},
+"100076": {
+"goc": "\"Cho nên, phương án của ngươi chính là hiệp trợ thần giới, tu trúc thiên địa tế đàn?\" Hiên Viên quá thật đáy mắt một đạo thần sắc thất vọng loáng qua.",
+"dich": "\"Cho nên, phương án của ngươi chính là hiệp trợ Thần giới, tu trúc Thiên Địa Tế Đàn?\" Trong đáy mắt Hiên Viên Quá Thật, một đạo thần sắc thất vọng lóe qua."
+},
+"100077": {
+"goc": "Hắn vốn là hi vọng, vị này Sinh Tử đạo người có thể có khác biện pháp, có thể là một vị có thể cùng thần giới so tay lợi hại vai.",
+"dich": "Hắn vốn hy vọng, vị này là người của Sinh Tử chi Đạo, có thể có biện pháp khác, có thể là một vị có thể cùng Thần giới so tay cao thủ lợi hại."
+},
+"100078": {
+"goc": "Chung cuộc vẫn kỳ hứa quá cao, liền không đáng có không thực tế huyễn tưởng.",
+"dich": "Chung quy vẫn là kỳ vọng quá cao, liền không nên có huyễn tưởng không thực tế."
+},
+"100079": {
+"goc": "Trương Nhược Trần đạo: \"Phối hợp thần giới tu trúc thiên địa tế đàn, là trọng yếu nhất chuyện. Đệ nhị trọng yếu chuyện, chính là chỉnh hợp Thiên Đình vũ trụ tư bản nguyên, hoặc bố trí chúng sinh chi lực trận pháp, hoặc tổ xây thần quân, tóm lại Thiên Đình vũ trụ cần phải có thuộc loại chính mình một chiêu át chủ bài. Này trương át chủ bài, là dùng đến dự phòng thiên địa tế đàn chú xây thành công sau, chính mình luân làm thu hoạch đối tượng.\"",
+"dich": "Trương Nhược Trần nói: \"Phối hợp Thần giới tu trúc Thiên Địa Tế Đàn, là chuyện quan trọng nhất. Chuyện quan trọng thứ hai, chính là chỉnh hợp tư bản nguyên của Thiên Đình vũ trụ, hoặc bố trí trận pháp chúng sinh chi lực, hoặc tổ xây Thần Quân, tóm lại Thiên Đình vũ trụ cần phải có chiêu át chủ bài của riêng mình. Chiêu át chủ bài này, là để dự phòng sau khi Thiên Địa Tế đàn xây thành công, bản thân biến thành đối tượng thu hoạch.\""
+},
+"100080": {
+"goc": "Hiên Viên quá thật trầm tư rất lâu, từ ngữ đạo: \"Ta hiểu được! Khó trách ngươi không chút nào cấm kỵ thừa nhận trấn áp Thủy Tổ Dạ Xoa Vương, bởi vì ngươi căn bản không sợ đắc tội thần giới. Ngươi giá trị xa thắng Thủy Tổ Dạ Xoa Vương, chỉ cần ngươi ủng hộ tu trúc thiên địa tế đàn, thần giới liền sẽ đối với việc này bàng chi cuối cùng tiết tĩnh một chỉ mắt bế một chỉ mắt.\"",
+"dich": "Hiên Viên Thái Chân trầm tư rất lâu, lên tiếng nói: \"Ta hiểu rồi! Khó trách ngươi không chút e dè thừa nhận trấn áp Thủy Tổ Dạ Xoa Vương, bởi vì ngươi căn bản không sợ đắc tội Thần giới. Giá trị của ngươi xa thắng Thủy Tổ Dạ Xoa Vương, chỉ cần ngươi ủng hộ việc tu trúc Thiên Địa Tế Đàn, Thần giới sẽ đối với chuyện mấy cái râu ria không đáng kể này mở một con mắt nhắm một con mắt.\""
+},
+"100081": {
+"goc": "Trương Nhược Trần thần thái kiêu căng lấy Thủy Tổ đáng có khí tràng đạo: \"Chỉ có dám nói không dám bảo vệ chính mình hạch tâm lợi ích, mới gọi hợp tác. Giống ngươi như vậy duy mệnh là từ đem không minh khư đều hiến ra ngoài nịnh hót, không gọi hợp tác, chỉ có thể coi là mang theo Thiên Đình vũ trụ làm thần giới phụ thuộc.\"",
+"dich": "Trương Nhược Trần thần thái kiêu căng, mang theo khí tràng đáng có của Thủy Tổ, nói: \"Chỉ có dám nói không, dám bảo vệ hạch tâm lợi ích của bản thân, mới gọi là hợp tác. Giống ngươi loại biết nghe lời răm rắp, đem Hư Thiên khư đều hiến ra ngoài nịnh hót, không gọi là hợp tác, chỉ có thể coi là dẫn đầu Thiên Đình vũ trụ làm phụ thuộc của Thần giới.\""
+},
+"100082": {
+"goc": "\"Xoẹt xoẹt!\"",
+"dich": "\"Xoẹt xoẹt!\""
+},
+"100083": {
+"goc": "Từng đạo lôi điện, hối gom lại Trương Nhược Trần trên thân, hóa làm thiên phạt thần khải.",
+"dich": "Từng đạo lôi điện hội tụ trên thân Trương Nhược Trần, hóa thành Thiên Phạt Thần Khải."
+},
+"100084": {
+"goc": "\"Oanh!\"",
+"dich": "\"Oanh!\""
+},
+"100085": {
+"goc": "Hắn chỉ một cái điểm ra, thiên phạt lôi điện phi ra, đem Hiên Viên quá thật Thần Cảnh thế giới giới bích đánh xuyên qua.",
+"dich": "Hắn một chỉ điểm ra, Thiên Phạt Lôi Điện bay ra, đánh xuyên qua giới bích Thần Cảnh thế giới của Hiên Viên Thái Chân."
+},
+"100086": {
+"goc": "Nhất thời, ẩn thân hắn nội chư thần, toàn bộ rõ ràng đi.",
+"dich": "Lập tức, chư thần ẩn thân trong đó, toàn bộ hiện rõ ra."
+},
+"100087": {
+"goc": "Thương thiên đại bước lên phía trước, hô to: \"Bái kiến Thiên Tôn, cung nghênh Thiên Tôn nhập chủ thiên cung.\"",
+"dich": "Thương Thiên sải bước lên phía trước, hô lớn: \"Bái kiến Thiên Tôn, cung nghênh Thiên Tôn nhập chủ Thiên Cung.\""
+},
+"100088": {
+"goc": "Ngay lập tức lấy, Từ Hàng Tôn giả thanh lãnh mà du dương thanh âm vang lên: \"Cung nghênh Sinh Tử Thiên Tôn nhập chủ thiên cung.\"",
+"dich": "Ngay lập tức, thanh âm thanh lãnh mà du dương của Từ Hàng Tôn Giả vang lên: \"Cung nghênh Sinh Tử Thiên Tôn nhập chủ Thiên Cung.\""
+},
+"100089": {
+"goc": "Giếng đạo nhân cùng Trấn Nguyên cũng là theo tiến lên đi lễ hô to.",
+"dich": "Giếng Đạo Nhân cùng Trấn Nguyên cũng bước lên hành lễ, lớn tiếng hô to."
+},
+"100090": {
+"goc": "Bốn người đều có chư thiên cấp tu vi, phân biệt đại biểu tam phương thế lực.",
+"dich": "Bốn người đều có tu vi chư thiên cấp, phân biệt đại biểu cho ba phương thế lực."
+},
+"100091": {
+"goc": "Trương Nhược Trần đỉnh đầu hiển hóa hắc bạch Sinh Tử Ấn ký, uy thế giống như là thủy triều tản ra ngoài ra ngoài, thanh âm leng keng: \"Hôm nay bản tọa ứng Hạo Thiên chi di mệnh, tiếp chưởng Thiên Đình vũ trụ, phong sách thiên cung chi chủ. Ngươi chờ mắt thấy làm chứng, nếu có người không phục đều có thể rời khỏi đại điện, bản tọa tuyệt không giữ lại. Như hôm nay bái từ, ngày khác phản bội, bản tọa tuyệt không nhân nhượng, tự có mà quan xử lý.\"",
+"dich": "Trên đỉnh đầu Trương Nhược Trần hiển hóa hắc bạch Sinh Tử Ấn ký, uy thế tựa như thủy triều lan tỏa ra ngoài, thanh âm leng keng: \"Hôm nay bản tọa ứng mệnh Hạo Thiên, tiếp chưởng Thiên Đình vũ trụ, phong sách Thiên Cung chi chủ. Các ngươi mắt thấy làm chứng, nếu có người không phục đều có thể rời khỏi đại điện, bản tọa tuyệt không giữ lại. Nếu hôm nay bái lễ mà ngày sau phản bội, bản tọa tuyệt không nhân nhượng, tự có Thiên Hình xử lý.\""
+},
+"100092": {
+"goc": "Trong chốc lát an tĩnh sau, Hiên Viên Liên, thiên cung chín đại chiến thần, phong nham, hạng Sở Nam khoan đã đã sớm âm thầm câu thông tu sĩ, tề tề đứng dậy lễ bái.",
+"dich": "Trong thoáng chốc im lặng, Hiên Viên Liên, chín đại Chiến Thần Thiên Cung, Phong Nham, Hạng Sở Nam đều đã sớm âm thầm câu thông với các tu sĩ, tề tề đứng dậy lễ bái."
+},
+"100093": {
+"goc": "\"Cung nghênh Sinh Tử Thiên Tôn nhập chủ thiên cung.\"",
+"dich": "\"Cung nghênh Sinh Tử Thiên Tôn nhập chủ Thiên Cung.\""
+},
+"100094": {
+"goc": "\"Cung nghênh Sinh Tử Thiên Tôn nhập chủ thiên cung.\"...",
+"dich": "\"Cung nghênh Sinh Tử Thiên Tôn nhập chủ Thiên Cung.\"..."
+},
+"100095": {
+"goc": "Thân cận thần giới thần linh, ánh mắt liền liền nhìn về phía Cơ Thiên.",
+"dich": "Nhìn về phía các thần linh Thần Giới thân cận, ánh mắt liền liền nhìn về phía Cơ Thiên."
+},
+"100096": {
+"goc": "Dần dần, càng nhiều tu sĩ mong quá khứ, bao quát Trương Nhược Trần cái kia song phát tán đốt nóng thần diễm hai mắt.",
+"dich": "Dần dần, càng nhiều tu sĩ đi qua, bao quát cả đôi mắt đang phát ra thần diễm rực lửa của Trương Nhược Trần."
+},
+"100097": {
+"goc": "Cơ Thiên tuyệt không tin mình bây giờ mang theo số lớn thần linh, thật sự có thể thuận lợi rời khỏi thiên cung, thế là, nhằm chống áp lực, hỏi: \"Các hạ làm thiên cung chi chủ, thật sự sẽ phối hợp thần giới tu trúc thiên địa tế đàn?\"",
+"dich": "Cơ Thiên tuyệt không tin rằng mình hiện tại dẫn theo số lớn Thần Linh, thật sự có thể thuận lợi rời khỏi Thiên Cung, thế là, đỉnh lấy áp lực, hỏi: \"Các hạ làm Thiên Cung chi chủ, thật sự sẽ phối hợp Thần giới tu trúc Thiên Địa Tế Đàn?\""
+},
+"100098": {
+"goc": "Không đợi Trương Nhược Trần lên tiếng giếng đạo nhân đạo: \"Thiên Tôn tự nhiên là nhất ngôn Cửu Đỉnh, khởi có ngươi nghi vấn phần?\"",
+"dich": "Không đợi Trương Nhược Trần lên tiếng, Tỉnh Đạo Nhân nói: \"Thiên Tôn tự nhiên là nhất ngôn Cửu Đỉnh, há có thể để ngươi nghi vấn sao?\""
+},
+"100099": {
+"goc": "Trương Nhược Trần thầm nghĩ, này giếng lão nhị nhãn lực cứng không tệ.",
+"dich": "Trương Nhược Trần thầm nghĩ, con mắt lão Tỉnh này kha lực không tệ."
+},
+"100100": {
+"goc": "\"Thiên Tôn, ta xem Trấn Nguyên, muốn chọn chiến này họ Cơ, đoạt hắn Thiên Vị. Ta Ngũ Hành xem, muốn một môn song thiên.\" Giếng đạo nhân đạo.",
+"dich": "\"Thiên Tôn, ta xem Trấn Nguyên, muốn khiêu chiến họ Cơ này, đoạt hắn Thiên Vị. Ta Ngũ Hành xem, muốn một môn song thiên.\" Tỉnh Đạo Nhân nói."
+},
+"100101": {
+"goc": "Trấn Nguyên âm thầm không lời, chính mình cái gì sau đó nói muốn đoạt Thiên Vị?",
+"dich": "Trấn Nguyên âm thầm im lặng, ta khi nào nói muốn đoạt Thiên Vị?"
+},
+"100102": {
+"goc": "Rất nhanh ủng hộ thanh cùng chọn chiến thanh, không ngừng vang lên.",
+"dich": "Rất nhanh, thanh ủng hộ cùng thanh khiêu chiến không ngừng vang lên."
+},
+"100103": {
+"goc": "\"Cơ lão đích xác quá lớn tuổi hơn, đáng thoái vị để hiền, chống đỡ Trấn Nguyên Đại Tôn phong thiên.\" Hồng trần tuyệt thế lâu lâu chủ trang Thái A đạo.",
+"dich": "\"Cơ lão đích xác quá lớn tuổi, nên thoái vị nhượng chức, chèo chống Trấn Nguyên Đại Tôn phong thiên.\" Lâu chủ Hồng Trần Tuyệt Thế Lâu Trang Thái A nói."
+},
+"100104": {
+"goc": "Hạng Sở Nam đạo: \"Hôm nay vị người người có thể tranh, ta ủng hộ phong gia gia chủ phong nham đoạt lão Cơ Thiên Vị.\"",
+"dich": "Hạng Sở Nam nói: \"Hôm nay vị trí Chư Thiên còn có thể tranh giành, ta ủng hộ Phong gia gia chủ Phong Nham đoạt lấy vị trí Chư Thiên của lão Cơ Thiên.\""
+},
+"100105": {
+"goc": "\"Lão Cơ\" hai chữ vừa ra, là một chút đều không cho Cơ Thiên mặt.",
+"dich": "Hai chữ \"lão Cơ\" vừa thốt ra, chẳng nể nang chút thể diện nào cho Cơ Thiên."
+},
+"100106": {
+"goc": "Hiên Viên Liên đạo: \"Thiên Đình 20 chư thiên, đích xác đáng một lần nữa thanh tẩy, còn trẻ một bối muốn thượng vị, phải phải có một phen hướng khí bàng bạc mới khí tượng. Từ Hàng Tôn giả tan vạn thế công đức, tu vi đạt tới Thiên Tôn cấp, thế nào đều đáng phong xưng chư thiên.\"",
+"dich": "Hiên Viên Liên nói: \"Hai mươi Chư Thiên của Thiên Đình, quả thực nên thanh lọc lại một lần, người trẻ tuổi muốn lên thay thế, phải có khí thế bừng bừng mới ra khí phách. Từ Hàng Tôn Giả bỏ đi vạn thế công đức, tu vi đã đạt tới Thiên Tôn, dù thế nào cũng xứng được sắc phong Chư Thiên.\""
+},
+"100107": {
+"goc": "Cơ Thiên sắc mặt trầm lãnh giống như băng, lửa giận cực thịnh, nhưng vậy mà nhịn xuống, đạo: \"Có muốn chọn chiến lão phu chư thiên chi vị, lão phu toàn bộ đón lấy, ai đệ nhất đến?\"",
+"dich": "Sắc mặt Cơ Thiên lạnh lẽo như băng, lửa giận bốc lên ngùn ngụt, nhưng đành nhịn xuống, nói: \"Ai muốn chọn chiến vị trí Chư Thiên của lão phu, lão phu xin tiếp nhận hết, ai đến trước?\""
+},
+"100109": {
+"goc": "Trương Nhược Trần lên tiếng, nhiếp ở chư thần, đạo: \"Hôm nay không phải tranh Thiên Vị sau đó, muốn tranh, cũng phải là công bằng công chính chọn chiến, tuyệt không thể làm hỏng quy củ, càng không thể ác ý xa lánh. Cơ Thiên, ngươi đối với bần đạo tiếp nhận thiên cung chi chủ, phải chăng còn có dị nghị?\"",
+"dich": "Trương Nhược Trần lên tiếng, chấn nhiếp chúng thần, nói: \"Hôm nay không phải lúc tranh vị trí Chư Thiên, nếu muốn tranh, cũng phải tranh theo cách công bằng chính đáng, tuyệt đối không được phá hoại quy củ, càng không được cố ý chèn ép. Cơ Thiên, ngươi đối với việc bần đạo tiếp nhận Thiên Cung Chi Chủ, còn có ý kiến gì không?\""
+},
+"100110": {
+"goc": "\"Trở về bẩm Thiên Tôn, hôm nay nhất định mang theo Cơ tộc trên dưới, ôm hộ thiên cung, tuyệt không khác nghị.\" Cơ Thiên đạo.",
+"dich": "\"Bẩm lại Thiên Tôn, hôm nay nhất định sẽ dẫn dắt trên dưới Cơ tộc, hộ vệ Thiên Cung, tuyệt không có ý kiến khác.\" Cơ Thiên nói."
+},
+"100111": {
+"goc": "Trương Nhược Trần đạo: \"Ngươi bây giờ như đi, gia nhập vào Vĩnh Hằng Thiên Quốc, bản tọa nhất định thành tâm tương tiễn đưa. Nếu muốn lưu lại, liền phải lấy Thiên Đình lợi ích làm hạch tâm, như vi phạm này một điểm, hậu quả tự phụ.\"",
+"dich": "Trương Nhược Trần nói: \"Ngươi nếu bây giờ muốn đi, gia nhập vào Vĩnh Hằng Thiên Quốc, bản tọa nhất định sẽ thành tâm tiễn ngươi. Nếu muốn ở lại, thì phải lấy lợi ích của Thiên Đình làm trọng tâm, nếu vi phạm điều này, hậu quả tự ngươi gánh chịu.\""
+},
+"100112": {
+"goc": "\"Hôm nay nhớ lấy!\"",
+"dich": "\"Hôm nay nhớ cho kỹ!\""
+},
+"100113": {
+"goc": "Cơ Thiên hỏi: \"Dám hỏi Thiên Tôn, hôm nay quan đứng đầu tiên hà đỏ thọ nguyên không nhiều, tươi chả thèm quản chuyện, phải chăng khác trạch người khác? Mà quan đứng đầu chủ thiên điều hình pháp, nhưng tu vi có hạn, tại nội, sợ chấn nhiếp không được điểm lạ tâm thần linh. Bên ngoài, sợ đè không được như Hiên Viên Đệ Nhị cùng hắc bạch đạo người cái nghịch loạn chi đồ.\"",
+"dich": "Cơ Thiên hỏi: \"Xin hỏi Thiên Tôn, quan đứng đầu tiên hà thọ nguyên không nhiều, e rằng không quản nổi chuyện, có nên chọn người khác không? Còn quan đứng đầu chủ thiên điều hình pháp, nhưng tu vi có hạn, ở trong sợ chấn nhiếp không nổi những kẻ có tâm tư khác. Ở ngoài, sợ đè không nổi nghịch đồ như Hiên Viên Đệ Nhị cùng Hắc Bạch đạo nhân.\""
+},
+"100114": {
+"goc": "Giếng đạo nhân đạo: \"Cơ Thiên không cần gánh vác ưu, Thiên Tôn đã sớm mời đến lưỡng tôn tuyệt đỉnh cường người, đảm nhiệm thiên quan đứng đầu cùng mà quan đứng đầu.\"",
+"dich": "Giếng đạo nhân nói: \"Cơ Thiên không cần lo lắng, Thiên Tôn đã sớm mời đến hai vị cường giả tuyệt đỉnh, đảm nhiệm quan đứng đầu và thứ quan đứng đầu.\""
+},
+"100115": {
+"goc": "Cơ Thiên cười lạnh: \"Mời đến? Bên ngoài đến người, e rằng khó có thể phục chúng.\"",
+"dich": "Cơ Thiên cười lạnh: \"Mời đến? Người bên ngoài, e rằng khó lòng phục chúng.\""
+},
+"100116": {
+"goc": "Tại tràng chư thần cũng là lộ ra gánh vác ưu thần sắc.",
+"dich": "Chư thần nơi đây cũng đều lộ ra vẻ lo lắng."
+},
+"100117": {
+"goc": "Sinh Tử Lão Nhân tàn hồn, làm thiên cung chi chủ, có thể được đến chúng thần tín nhiệm, là bởi vì thương thiên hòa Từ Hàng Tôn giả hết sức ủng hộ.",
+"dich": "Tàn hồn của Sinh Tử Lão Nhân, làm Thiên Cung chi chủ, có thể được chúng thần tín nhiệm, là bởi vì Thương Thiên cùng Từ Hàng Tôn Giả hết sức ủng hộ."
+},
+"100118": {
+"goc": "Nhưng nếu thiên quan đứng đầu cùng mà quan đứng đầu, cũng đều là bên ngoài đến người, Thiên Đình chư thần tâm bên trong có thể nào không cách ứng?",
+"dich": "Nhưng nếu quan đứng đầu lẫn thứ quan đứng đầu đều là người bên ngoài, lòng chư thần Thiên Đình sao có thể không bất an?"
+},
+"100119": {
+"goc": "Trương Nhược Trần đạo: \"Bản tọa sự lựa chọn thiên quan đứng đầu, chính là long chủ cực mong. Mà quan đứng đầu, chính là loạn cổ chí thượng trụ che diệt. Chư vị nếu có dị nghị, bây giờ có thể đưa ra đến. Bây giờ không đề cập tới, tự mình lại nghị, chính là đối với bản tọa uy tín miệt thị, cẩn thận thiên phạt đốt người.\"",
+"dich": "Trương Nhược Trần nói: \"Bản tọa lựa chọn quan đứng đầu, chính là Long Chủ. Thứ quan đứng đầu, chính là Chí Thượng Trụ Che Diệt của Loạn Cổ. Chư vị nếu có dị nghị, bây giờ có thể nêu ra. Bây giờ không đề cập, sau này lại nghị luận, chính là coi thường uy tín của bản tọa, cẩn thận chịu Thiên Phạt thiêu thân.\""
+},
+"100121": {
+"goc": "Chư thần tất cả lạ lùng không thôi, nghị luận thanh không dứt.",
+"dich": "Chư thần đều kinh ngạc không thôi, tiếng nghị luận không dứt."
+},
+"100122": {
+"goc": "Có yêu tộc thần linh kinh hỉ, đạo: \"Quá tốt rồi, long chủ đại nhân thật muốn xoay chuyển trời đất tòa? Thiên Tôn đến cùng là như thế nào thuyết phục hắn?\"",
+"dich": "Có vị thần linh yêu tộc kinh hỉ, nói: \"Quá tốt rồi, Long Chủ đại nhân thật sự muốn xoay chuyển Thiên Đình? Thiên Tôn rốt cuộc đã thuyết phục hắn như thế nào?\""
+},
+"100123": {
+"goc": "\"Cực mong vốn chính là ta môn Thiên Đình vũ trụ tu sĩ, chỉ là trung cổ thời kì cuối cái kia một chiến, thương hắn quá sâu, nản lòng thoái chí mới rời khỏi. Hắn có thể trở về làm thiên quan đứng đầu, chính là Thiên Đình chi phúc, hôm nay đệ nhất tán đồng.\" Hỗn Nguyên thiên đạo.",
+"dich": "Vị vốn là tu sĩ Thiên Đình vũ trụ của ta, chỉ là ở cuối Trung Cổ, trận chiến kia làm hắn tổn thương quá sâu, nản lòng thoái chí mới rời đi. Hắn có thể trở về làm Thiên Quan Đệ Nhất, chính là phúc của Thiên Đình, hôm nay ta đệ nhất tán đồng.\" Hỗn Nguyên Thiên Đạo lên tiếng."
+},
+"100124": {
+"goc": "\"Che diệt thế nhưng là Bán Tổ, hắn có thể lấy mà quan đứng đầu thân phận gia nhập vào Thiên Đình, đủ để chấn nhiếp hơn nhiều điểm lạ tâm tu sĩ.\"",
+"dich": "Nhưng Che Diệt là Bán Tổ, hắn có thể lấy thân phận Thiên Quan Đệ Nhất gia nhập Thiên Đình, đủ để chấn nhiếp rất nhiều tu sĩ có tâm tư khác."
+},
+"100125": {
+"goc": "\"Nhưng hắn thế nhưng là tu sĩ ma đạo, tính tình cổ quái.\"",
+"dich": "Nhưng hắn là tu sĩ Ma Đạo, tính tình cổ quái."
+},
+"100126": {
+"goc": "\"Sinh Tử Thiên Tôn là Thủy Tổ, che diệt liền xem như một tôn ma đầu, còn có thể lật ra thủy tổ lòng bàn tay?\"...",
+"dich": "Sinh Tử Thiên Tôn là Thủy Tổ, Che Diệt dù gì cũng chỉ là một tôn Ma Đầu, còn có thể lật ra khỏi lòng bàn tay Thủy Tổ sao?..."
+},
+"100127": {
+"goc": "Thật lâu nghị luận, chư thần đều cảm thấy từ long chủ hòa che diệt đảm nhiệm thiên quan đứng đầu cùng mà quan đứng đầu lợi lớn hơn tệ, thế là, chuyện này liền bị đã định xuống.",
+"dich": "Nghị luận hồi lâu, chư thần đều cảm thấy để Long Chủ và Che Diệt đảm nhiệm Thiên Quan Đệ Nhất và Mã Quan Đệ Nhất thì lợi lớn hơn hại, thế là, chuyện này liền được định xuống."
+},
+"100128": {
+"goc": "Nhưng cũng có một chút tu sĩ trong lòng chôn xuống nghi ngờ mầm móng.",
+"dich": "Nhưng cũng có một ít tu sĩ trong lòng gieo mầm nghi ngờ."
+},
+"100129": {
+"goc": "Sinh Tử Thiên Tôn lúc này mới từ tro hải trở về bao lâu, sao liền đem long chủ hòa che diệt cái kiêu ngạo không tốn cường người đều thu vào dưới trướng?",
+"dich": "Sinh Tử Thiên Tôn vừa từ biển tro trở về được bao lâu, sao lại thu phục Long Chủ cùng vị cường giả kiêu ngạo không tốn chút sức nào vào dưới trướng?"
+},
+"100130": {
+"goc": "\"Nan đạo thật là hắn?\" Hiên Viên quá thật nhìn người mặc thiên phạt thần khải ngồi ở trên thần tọa cái vị kia anh vĩ thân ảnh, dần dần, Sinh Tử đạo người dung mạo cùng mình huynh trưởng trùng điệp cùng một chỗ.",
+"dich": "\"Chẳng lẽ thật là hắn?\" Hiên Viên Quá Thật nhìn thân ảnh oai hùng ngồi trên thần tọa kia, người mặc Thiên Phạt thần khải, dần dần, dung mạo Sinh Tử Thiên Tôn trùng điệp với huynh trưởng của mình."
+},
+"100131": {
+"goc": "Trương Nhược Trần cảm giác ứng đến Hiên Viên quá thật ánh mắt, nhìn quá khứ, nhưng chỉ nhìn thấy Hiên Viên quá thật tịch mịch đi ra trung ương thần điện bóng lưng, cuối cùng nhất biến mất ở trong mây mù...",
+"dich": "Trương Nhược Trần cảm nhận được ánh mắt của Hiên Viên Quá Thật, nhìn sang, nhưng chỉ thấy bóng lưng Hiên Viên Quá Thật cô tịch bước ra khỏi trung ương Thần Điện, cuối cùng biến mất trong mây mù..."
+},
+"100132": {
+"goc": "Giếng đạo nhân, Trấn Nguyên, hư thiên, bị Trương Nhược Trần điều động đi tinh không vực thẩm, tương trợ long chủ.",
+"dich": "Giếng Đạo Nhân, Trấn Nguyên, Hư Thiên, được Trương Nhược Trần điều đi Tinh Không Vực thẩm, trợ giúp Long Chủ."
+},
+"100133": {
+"goc": "Vài này ngày, là Hiên Viên Liên tại giải quyết thiên cung đại bộ phận sự vật, Trương Nhược Trần thì tại cùng chư thiên cấp cường người thương nghị cùng câu thông, tổ xây thần quân sự nghi.",
+"dich": "Mấy ngày nay, Hiên Viên Liên giải quyết phần lớn sự vụ của Thiên Cung, còn Trương Nhược Trần thì thương nghị và câu thông với các cường giả cấp Chư Thiên, bàn bạc chuyện tổ kiến Thần Quân."
+},
+"100134": {
+"goc": "Trên thực tế, Thiên Đình vũ trụ là có tổ xây thần quân, hết thảy nhiều đạt sáu chi.",
+"dich": "Trên thực tế, vũ trụ Thiên Đình có tổ kiến Thần Quân, tổng cộng tới sáu chi."
+},
+"100135": {
+"goc": "Bất đồng nằm ở, Trương Nhược Trần chỉ muốn một chi rất cường thần quân, một chi có thể cùng Thủy Tổ một khá là cao thấp quân đội.",
+"dich": "Khác ở chỗ, Trương Nhược Trần chỉ muốn một chi Thần Quân thật mạnh, một chi quân đội có thể ngang hàng với Thủy Tổ."
+},
+"100136": {
+"goc": "Cùng Thủy Tổ chiến đấu quân đội, tuyệt đối không thể là một bàn vụn cát, cần một loại môi giới, đem tất cả mọi người sức mạnh chỉnh hợp thành một, thống nhất tại một loại đạo pháp nội bộ.",
+"dich": "Quân đội chiến đấu cùng Thủy Tổ, tuyệt đối không thể là một bàn cát vụn, cần một loại môi giới, đem sức mạnh của tất cả mọi người chỉnh hợp thành một, thống nhất bên trong một loại đạo pháp."
+},
+"100137": {
+"goc": "Như mạng vận thần điện thập nhị tướng thần trận, chính là lấy mệnh vận chi đạo chỉnh hợp tất cả tu sĩ sức mạnh, mới có thể cùng Thủy Tổ cứng đối cứng.",
+"dich": "Như mạng vận Thần Điện Thập Nhị Tướng Thần Trận, chính là lấy mệnh vận chi đạo chỉnh hợp sức mạnh của tất cả tu sĩ, mới có thể cùng Thủy Tổ cứng đối cứng."
+},
+"100138": {
+"goc": "Trương Nhược Trần trước tiên nghĩ tới là chân lý chi đạo.",
+"dich": "Trương Nhược Trần trước tiên nghĩ tới Chân Lý Chi Đạo."
+},
+"100139": {
+"goc": "Thiên Đình vũ trụ tu luyện chân lý chi đạo tu sĩ rất làm chúng nhiều, lại đời trước điện chủ, gần như đem tất cả chân lý áo nghĩa điểm ra ngoài.",
+"dich": "Tu sĩ tu luyện Chân Lý Chi Đạo trong Thiên Đình vũ trụ rất nhiều, nhưng đời trước Điện Chủ, gần như đã đem tất cả Chân Lý Áo Nghĩa điểm ra ngoài."
+},
+"100140": {
+"goc": "Chân lý áo nghĩa tuyệt đối là có thể làm thống nhất thần quân môi giới.",
+"dich": "Chân Lý Áo Nghĩa tuyệt đối có thể làm môi giới thống nhất Thần Quân."
+},
+"100141": {
+"goc": "Tiếc là, dung hợp \"chân lý chi tâm\" chân lý điện chủ hạng Sở Nam, tu vi không đủ cường lớn, không cách nào đảm nhiệm thần quân thống soái, này một ý nghĩ cũng liền bị phủ định.",
+"dich": "Tiếc là, Chân Lý Điện Chủ dung hợp \"Chân Lý Chi Tâm\" hạng Sở Nam, tu vi không đủ cường đại, không cách nào đảm nhiệm chức thống soái Thần Quân, ý nghĩ này cũng liền bị phủ định."
+},
+"100142": {
+"goc": "\"Chân lý Đại Đế lưu lại rất cường sức mạnh, thật sự chân lý chi tâm, mà là thiên phạt thần quang.\"",
+"dich": "\"Chân Lý Đại Đế lưu lại rất cường đại, thật sự là Chân Lý Chi Tâm, mà là Thiên Phạt Thần Quang.\""
+},
+"100143": {
+"goc": "Hiên Viên Liên một lời điểm tỉnh Trương Nhược Trần.",
+"dich": "Hiên Viên Liên một lời điểm tỉnh Trương Nhược Trần."
+},
+"100144": {
+"goc": "Không lâu về sau, nàng dẫn Trương Nhược Trần đi tới thiên phạt Thần Sơn dưới núi.",
+"dich": "Không lâu sau, nàng dẫn Trương Nhược Trần đi tới dưới chân Thần Sơn Thiên Phạt."
+},
+"100145": {
+"goc": "Trương Nhược Trần trên người thiên phạt thần khải, tại tro hải bị minh tổ phân thân một kiếm xuyên thủng, xuất hiện hư nát, đến nay cũng không phục hồi.",
+"dich": "Thiên Phạt Thần Khải trên người Trương Nhược Trần, trong biển tro từng bị phân thân của Minh Tổ một kiếm xuyên thủng, xuất hiện vết nứt hư nát, đến nay vẫn chưa khôi phục được."
+},
+"100146": {
+"goc": "Nhưng, vừa mới đi tới nơi đây, thiên phạt bên trong ngọn thần sơn liền tiêu tán ra ánh sáng chói mắt hoa, vô số giống như lôi điện đồng dạng ánh sáng sáng tỏ buộc, hướng thần khải hư nát ở chỗ dũng mãnh lao tới.",
+"dich": "Nhưng, vừa mới đến nơi này, ngọn Thần Sơn bên trong Thiên Phạt liền tỏa ra ánh sáng lóa mắt, vô số tia sáng rực rỡ như lôi điện, dũng mãnh lao thẳng về phía chỗ hư nát của Thần Khải."
+},
+"100147": {
+"goc": "Thiên phạt thần khải bản thân liền cực kỳ trầm trọng, thuận theo chùm sáng vọt lên vào, chính là lấy Trương Nhược Trần tu vi đều cảm giác thân khó có thể chống đỡ, phảng phất một tòa vũ trụ đè ở trên người.",
+"dich": "Thiên Phạt Thần Khải vốn cực kỳ nặng nề, theo luồng sáng xông vào, ngay cả tu vi của Trương Nhược Trần cũng cảm thấy thân thể khó lòng chống đỡ, phảng phất như cả một tòa vũ trụ đè lên người."
+},
+"100148": {
+"goc": "Trọng lượng còn tại kéo dài tăng thêm...",
+"dich": "Trọng lượng vẫn không ngừng gia tăng..."
+},
+"100149": {
+"goc": "\"Là thiên phạt áo nghĩa!\"",
+"dich": "\"Là Thiên Phạt Áo Nghĩa!\""
+},
+"100150": {
+"goc": "Trương Nhược Trần phân tích ra vọt lên nhập thần khải cái kia chút chùm sáng bản chất.",
+"dich": "Trương Nhược Trần đã phân tích ra bản chất của những luồng sáng đang xông vào Thần Khải kia."
+},
+"100151": {
+"goc": "Chân lý chi đạo, là chân lý Đại Đế chủ tu đạo thứ nhất.",
+"dich": "Chân Lý Chi Đạo, là con đường tu đạo đầu tiên của Chân Lý Đại Đế."
+},
+"100152": {
+"goc": "Nhưng, chân lý Đại Đế dung hợp đi thần đạo, chính là thiên phạt thần đạo.",
+"dich": "Nhưng, Chân Lý Đại Đế dung hợp Thiên Phạt Thần Đạo."
+},
+"100153": {
+"goc": "Hạo Thiên mang theo thiên phạt thần khải chinh chiến tro hải sau đó, khải giáp bên trong, chỉ có năm thành thiên phạt áo nghĩa, bởi vì lấy hắn tu vi, chỉ có thể giá ngự năm thành thiên phạt áo nghĩa sức mạnh.",
+"dich": "Hạo Thiên sau khi mang theo Thiên Phạt Thần Khải chinh chiến qua biển tro, khải giáp bên trong chỉ có năm thành sức mạnh của Thiên Phạt Áo Nghĩa, bởi vì với tu vi của hắn, chỉ có thể giá ngự sức mạnh năm thành Thiên Phạt Áo Nghĩa."
+},
+"100154": {
+"goc": "Bây giờ vọt lên nhập thần khải nội thiên phạt áo nghĩa, đã đạt tới tám thành.",
+"dich": "Bây giờ Thiên Phạt Áo Nghĩa bên trong thần khải đã vọt lên, đã đạt tới tám thành."
+},
+"100155": {
+"goc": "Hơn nữa còn đang gia tăng.",
+"dich": "Hơn nữa còn đang không ngừng gia tăng."
+},
+"100156": {
+"goc": "Thiên phạt thần khải tổn thương, đã tự động phục hồi. Trương Nhược Trần chỉ là nhẹ nhàng khoát tay, cả Thiên Đình thiên địa chi khí, liền điên cuồng hướng hắn hối tụ.",
+"dich": "Thiên Phạt Thần Khải bị tổn thương đã tự động phục hồi. Trương Nhược Trần chỉ nhẹ nhàng khoát tay, khí tức của cả Thiên Địa trong Thiên Đình liền điên cuồng hướng hắn hội tụ."
+},
+"100157": {
+"goc": "Khải Giáp bên trên bộc phát đi thần quang, đủ cùng chuyện này tù tỏa hồng che đen long quang minh thiên địa thần tác so sánh.",
+"dich": "Khải Giáp bộc phát thần quang, đủ sức so sánh với ánh sáng hồng che trời, soi sáng thiên địa của Hắc Long Quang Minh Thần Tác."
+},
+"100158": {
+"goc": "\"Hảo cường hoành sức mạnh.\"",
+"dich": "\"Sức mạnh cường hoành quá.\""
+},
+"100159": {
+"goc": "Trương Nhược Trần cảm thấy, chỉ cần thân ở Thiên Đình, xuyên tại thiên phạt thần khải, chiến lực liền có thể đề thăng một tầng giai. Dù là đệ nhị nho tổ thật sự đột phá chín mươi sáu giai, chính mình cũng chưa chắc không thể một chiến.",
+"dich": "Trương Nhược Trần cảm thấy, chỉ cần thân ở Thiên Đình, mặc Thiên Phạt Thần Khải, chiến lực liền có thể đề thăng một giai. Dù Đệ Nhị Nho Tổ thật sự đột phá chín mươi sáu giai, hắn cũng chưa chắc không thể một trận chiến."
+},
+"100160": {
+"goc": "Sử dụng thiên phạt áo nghĩa cùng thiên phạt thần quang làm như môi giới, chỉnh hợp thần quân, đích xác là nhiều có thể làm.",
+"dich": "Sử dụng Thiên Phạt Áo Nghĩa cùng Thiên Phạt Thần Quang làm môi giới, chỉnh hợp Thần Quân, đích xác là rất có triển vọng."
+},
+"100161": {
+"goc": "Hiên Viên Liên cự ly gần nhìn \"sinh tử Thiên Tôn\" oai hùng hùng vĩ thân ảnh, ánh mắt dần dần mê ly, trong trí óc, nghĩ đến cùng Trấn Nguyên lần đó bí mật nghị.",
+"dich": "Hiên Viên Liên gần nhìn thân ảnh oai hùng hùng vĩ của \"Sinh Tử Thiên Tôn\", ánh mắt dần dần mê ly, trong đầu, nghĩ đến cuộc mật nghị với Trấn Nguyên lần đó."
+},
+"100162": {
+"goc": "Trấn Nguyên cho biết nàng, Sinh Tử Thiên Tôn rất có thể chính là nàng phụ thân Hạo Thiên, hình thế bức bách, mới không thể không tiềm ẩn thân phận.",
+"dich": "Trấn Nguyên nói cho nàng biết, Sinh Tử Thiên Tôn rất có thể chính là phụ thân nàng, Hạo Thiên, vì tình thế bức bách, mới không thể không che giấu thân phận."
+},
+"100163": {
+"goc": "Trương Nhược Trần điều khiển áo nghĩa, chảy trở về bên trong ngọn thần sơn, nhất thời, trên thân thiên phạt thần quang lắng lại tiêu tan.",
+"dich": "Trương Nhược Trần điều khiển Áo Nghĩa, bay trở về vào trong Thần Sơn, tức thì, Thiên Phạt Thần Quang trên thân lắng lại tiêu tan."
+},
+"100164": {
+"goc": "\"Thiên phạt áo nghĩa vì sao chỉ có chín phần mười, còn có một thành đâu?\"",
+"dich": "\"Thiên Phạt Áo Nghĩa vì sao chỉ có chín thành, còn một thành đâu?\""
+},
+"100165": {
+"goc": "Trương Nhược Trần nhìn về phía Hiên Viên Liên, con mắt làm một trong ngưng, đạo: \"Ngươi thế nào?\"",
+"dich": "Trương Nhược Trần nhìn về phía Hiên Viên Liên, đôi mắt hơi ngưng lại, nói: \"Ngươi làm sao vậy?\""
+},
+"100166": {
+"goc": "Hiên Viên Liên trong mắt khôi phục thần thái: \"Không... Không có gì! Thế gian khó được viên mãn, không có thập toàn thập mỹ chuyện, tự nhiên không có mười trên mười áo nghĩa.\"",
+"dich": "Trong mắt Hiên Viên Liên khôi phục thần thái: \"Không... không có gì! Thế gian khó được viên mãn, không có chuyện thập toàn thập mỹ, tự nhiên không có Áo Nghĩa mười phần mười.\""
+},
+"100167": {
+"goc": "Lời này là Hạo Thiên năm ấy giảng.",
+"dich": "Lời này là Hạo Thiên năm ấy nói."
+},
+"100168": {
+"goc": "Trương Nhược Trần ánh mắt trầm ngưng, nghĩ lại tới tro hải một chiến.",
+"dich": "Trương Nhược Trần ánh mắt trầm ngưng, nghĩ tới cuộc chiến nơi tro hải."
+},
+"100169": {
+"goc": "Minh tổ phân thân dựa vào cái gì có thể dễ dàng phá khai thiên phạt thần khải?",
+"dich": "Phân thân Minh Tổ dựa vào cái gì có thể dễ dàng phá khai Thiên Phạt Thần Khải?"
+},
+"100170": {
+"goc": "Trương Nhược Trần cảm thấy, làm trường sinh kẻ bất tử, sẽ không cho phép bất luận cái gì tiềm tại uy hiếp sức mạnh tồn tại, minh tổ không có khả năng không có tiềm nhập thiên cung nghiên cứu thiên phạt áo nghĩa.",
+"dich": "Trương Nhược Trần cảm thấy, kẻ bất tử làm trường sinh sẽ không cho phép bất luận uy hiếp tiềm tàng nào tồn tại, Minh Tổ không có khả năng không từng tiềm nhập Thiên Cung nghiên cứu ý nghĩa của Thiên Phạt."
+},
+"100171": {
+"goc": "Này một thành thiên phạt áo nghĩa, rất có thể chính là bị hắn lấy đi.",
+"dich": "Ý nghĩa của Thiên Phạt lần này, rất có thể đã bị hắn lấy đi."
+},
+"100172": {
+"goc": "Hắn có thể nhẹ nhõm phá khai thiên phạt thần khải, đại khái tỷ lệ là bởi vì đã sớm phân tích thấu triệt thiên phạt áo nghĩa.",
+"dich": "Hắn có thể nhẹ nhàng phá khai Thiên Phạt Thần Khải, đại khái là bởi vì đã sớm phân tích thấu triệt ý nghĩa của Thiên Phạt."
+}
+}
+}

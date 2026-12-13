@@ -1,0 +1,477 @@
+{
+"so_doan": -1,
+"doan": {
+"100000": {
+"goc": "Có thể xưng tổ người, không nhất định có Thủy Tổ tu vi, nhưng tất nhiên tại một lĩnh vực có lạ thường xây thụ.",
+"dich": "Người có thể xưng Tổ, không nhất định có Thủy Tổ tu vi, nhưng tất nhiên tại một lĩnh vực nào đó có thành tựu phi phàm."
+},
+"100001": {
+"goc": "Đệ nhất nho tổ, là khai sáng người, từ không đã có.",
+"dich": "Đệ Nhất Nho Tổ, là người khai sáng, từ không thành có."
+},
+"100002": {
+"goc": "Đệ Nhị Nho Tổ, là phát dương quang đại người, đem Nho đạo đẩy tới điên phong, truyền đạo vũ trụ.",
+"dich": "Đệ Nhị Nho Tổ, là người phát dương quang đại, đem Nho Đạo đẩy tới đỉnh phong, truyền đạo vũ trụ."
+},
+"100003": {
+"goc": "Đệ tam nho tổ, tạo ra hạo nhiên chính khí, làm Nho đạo đệ tử khai tịch một cái tu võ luyện thân thể lộ.",
+"dich": "Đệ Tam Nho Tổ, sáng tạo Hạo Nhiên Chính Khí, là Nho Đạo đệ tử mở ra một đường tu võ luyện thể."
+},
+"100004": {
+"goc": "Đệ Tứ Nho Tổ, lấy \"họa\" nhập đạo, lấy \"đức\" trồng người kiềm chế bản thân, dù không phải khai sáng người, cũng không giống đệ nhị nho tổ như vậy trèo núi tạo cực, nhưng lại là Nho đạo rất kinh tài tuyệt diễm nhân vật.",
+"dich": "Đệ Tứ Nho Tổ, lấy \"Họa\" nhập đạo, lấy \"Đức\" dạy người răn mình, tuy không phải người khai sáng, cũng không giống Đệ Nhị Nho Tổ đăng phong tạo cực, nhưng lại là nhân vật kinh tài tuyệt diễm của Nho Đạo."
+},
+"100005": {
+"goc": "Hắn đồng thời kế thừa đệ nhị nho tổ tinh thần lực và đệ tam nho tổ hạo nhiên chính khí, tuổi không đến trăm vạn tuế, liền tinh thần lực phá chín mươi giai, võ đạo phá bất diệt vô lượng.",
+"dich": "Hắn đồng thời kế thừa tinh thần lực của Đệ Nhị Nho Tổ và Hạo Nhiên Chính Khí của Đệ Tam Nho Tổ, tuổi không đến mấy trăm vạn, liền tinh thần lực phá Cửu Thập giai, Võ Đạo phá Bất Diệt Vô Lượng."
+},
+"100006": {
+"goc": "Long chủ từng nói, hắn tu luyện thiên tư còn trên mình, nếu không có suy sụp, chưa tới có hi vọng tinh thần lực Thủy Tổ.",
+"dich": "Long Chủ từng nói, thiên tư tu luyện của hắn còn cao hơn mình, nếu không vẫn lạc, tương lai đều có thể trở thành Tinh Thần Lực Thủy Tổ."
+},
+"100007": {
+"goc": "Thanh Túc nhìn trên bức tranh chỗ hội, cảm thấy rùng mình, đạo: \"Đệ tứ nho tổ sẽ không còn sống a?\"",
+"dich": "Thanh Túc nhìn chỗ vẽ trên bức tranh, cảm thấy rùng mình, nói: \"Đệ Tứ Nho Tổ sẽ không còn sống nữa sao?\""
+},
+"100008": {
+"goc": "Trì Dao làm chi hít thở không thông một cái chớp mắt, hoàn cố bốn phía, lại phóng thích thần niệm dò xét cả Bắc Cực chủ tinh.",
+"dich": "Trì Dao nhất thời hít một hơi lạnh, nhìn quanh bốn phía, rồi phóng thích thần niệm dò xét toàn bộ Bắc Cực chủ tinh."
+},
+"100009": {
+"goc": "Trương Nhược Trần thần sắc nghiêm túc hơn nhiều, đạo: \"Chúng ta xem thấy đệ tứ nho tổ nhuốm máu nho bào, cũng tại Thiên Nhân Thư Viện tìm được hắn lưu lại tàn cuốn, tất cả chứng cứ đều chỉ hướng hắn đã suy sụp. Nhưng... Chết không thấy thi.\"",
+"dich": "Trương Nhược Trần thần sắc nghiêm túc hơn nhiều, nói: \"Chúng ta nhìn thấy Nho Tổ Đệ Tứ nhuốm máu nho bào, cũng tại Thiên Nhân Thư Viện tìm được tàn quyển hắn lưu lại, tất cả chứng cứ đều chỉ hướng hắn đã vẫn lạc. Nhưng... chết không thấy thi thể.\""
+},
+"100010": {
+"goc": "Trì Dao đạo: \"Có lúc đợi, chúng ta nhìn thấy, là người khác muốn chúng ta nhìn thấy. Chúng ta tìm được đáp án, là người khác bố trí tỉ mỉ lưu lại đáp án.\"",
+"dich": "Trì Dao nói: \"Có đôi khi, thứ chúng ta nhìn thấy, là thứ người khác muốn chúng ta nhìn thấy. Chúng ta tìm được đáp án, lại là đáp án do người khác bố trí tỉ mỉ lưu lại.\""
+},
+"100011": {
+"goc": "\"Bá!\"",
+"dich": "\"Bá!\""
+},
+"100012": {
+"goc": "Trương Nhược Trần lấy thần quang cùng quy tắc bao khỏa trì dao, thanh túc, lần nữa đi tới đế tổ thần quân ngự hạm đỗ chi địa.",
+"dich": "Trương Nhược Trần lấy thần quang cùng quy tắc bao khỏa Trì Dao, Thanh Túc, lần nữa đi tới nơi Đế Tổ Thần Quân ngự hạm neo đậu."
+},
+"100013": {
+"goc": "Sớm đã hạm đi không tung.",
+"dich": "Sớm đã hạm đi không tung."
+},
+"100014": {
+"goc": "Lại lập tức đuổi kịp trở về dừng ở hải loan thần hạm.",
+"dich": "Lại lập tức chạy trở về, dừng ở thần hạm nơi vịnh biển."
+},
+"100015": {
+"goc": "Lưu thủ thần hạm tu Thần thiên thần, nhìn vội vã mà quay về bọn hắn, thần sắc dị dạng, đạo: \"Các ngươi như thế cái gì biểu lộ? Nhìn thấy bản thần, các ngươi tựa hồ thật bất ngờ.\"",
+"dich": "Tu Thần Thiên Thần lưu thủ thần hạm, nhìn bọn hắn vội vã quay về, thần sắc dị dạng, nói: \"Các ngươi mang biểu tình gì vậy? Nhìn thấy bản thần, tựa hồ vô cùng kinh ngạc.\""
+},
+"100016": {
+"goc": "Thanh Túc đạo: \"Đương nhiên ngoài ý muốn, ngươi cũng không biết, chúng ta vừa mới tao ngộ cỡ nào hung hiểm chuyện.\"",
+"dich": "Thanh Túc nói: \"Đương nhiên là ngoài ý muốn, ngươi cũng không biết, chúng ta vừa rồi đã gặp phải chuyện hung hiểm cỡ nào.\""
+},
+"100017": {
+"goc": "Tu Thần thiên thần ánh mắt khinh thường, đạo: \"Một đế tổ thần quân mà thôi, gì đàm hung hiểm? Căn bản đều không cần Trương Nhược Trần ra tay, trì dao cùng táng kim bạch hổ liền có thể dạy hắn làm người. Thế nào, khác có cường người?\"",
+"dich": "Ánh mắt Tu Thần Thiên Thần khinh thường, nói: \"Một Đế Tổ Thần Quân mà thôi, bàn gì chuyện hung hiểm? Căn bản đều không cần Trương Nhược Trần ra tay, Trì Dao cùng Táng Kim Bạch Hổ liền có thể dạy hắn làm người. Sao nào, còn có cường giả khác?\""
+},
+"100018": {
+"goc": "Trì Dao nhìn về phía một mực trầm mặc không nói Trương Nhược Trần, đạo: \"Suy tính nhưng có kết quả?\"",
+"dich": "Trì Dao nhìn về phía Trương Nhược Trần vẫn luôn trầm mặc không nói, hỏi: \"Suy tính đã có kết quả rồi?\""
+},
+"100019": {
+"goc": "Đoán, tự nhiên là đế tổ thần quân.",
+"dich": "Người đó, tự nhiên chính là Đế Tổ Thần Quân."
+},
+"100020": {
+"goc": "Muốn suy tính vị kia thanh sắc nho áo lão giả, căn bản chính là chuyện không thể nào.",
+"dich": "Muốn suy tính vị lão giả mặc nho bào kia, căn bản chính là chuyện không thể nào."
+},
+"100021": {
+"goc": "Trương Nhược Trần lắc đầu, đạo: \"Thiên cơ rối loạn, có người giúp hắn xóa đi hết thảy vết tích, này một lần chúng ta xem ra thật sự gặp lợi hại nhân vật.\"",
+"dich": "Trương Nhược Trần lắc đầu, nói: \"Thiên Cơ rối loạn, có người giúp hắn xóa đi hết thảy vết tích, lần này chúng ta quả thật đã gặp phải nhân vật lợi hại.\""
+},
+"100022": {
+"goc": "Trì Dao đạo: \"Muốn hay không cáo tri Hạo Thiên?\"",
+"dich": "Trì Dao nói: \"Có nên báo tri cho Hạo Thiên không?\""
+},
+"100023": {
+"goc": "\"Không tất yếu! Trác uẩn thật gia nhập vào Vĩnh Hằng Thiên Quốc, đã là mở ở trên ngoài sáng chuyện.\"",
+"dich": "\"Không cần thiết! Trác Uẩn thật gia nhập Vĩnh Hằng Thiên Quốc, đã là chuyện công khai rồi.\""
+},
+"100024": {
+"goc": "Trương Nhược Trần tiếp theo đạo: \"Đế tổ thần quân có chính hắn ý nghĩ cùng lý niệm, cho nên, mới có thể đạt tới hôm nay như vậy tu vi độ cao, chưa tới cũng sẽ có vô hạn có thể. Như hắn luân làm Hạo Thiên hay là ta phụ thuộc, đã mất đi chính mình phán đoán lực cùng quyết sách năng lực, vậy chưa tới hắn là không thể nào đạt tới Thiên Tôn cấp.\"",
+"dich": "Trương Nhược Trần tiếp tục nói: \"Đế Tổ Thần Quân có ý nghĩ cùng lý niệm riêng của hắn, cho nên, mới có thể đạt tới tu vi cao như hôm nay, tương lai cũng sẽ có vô hạn khả năng. Nếu như hắn biến thành phụ thuộc của Hạo Thiên hay là ta, đã mất đi năng lực phán đoán cùng quyết sách của bản thân, vậy tương lai hắn không thể nào đạt tới Thiên Tôn cấp.\""
+},
+"100025": {
+"goc": "\"Cho nên, bất luận là ta, vẫn Hạo Thiên, mặc dù chưa tới sẽ cùng hắn dần dần đi dần dần xa, nhưng nhất định sẽ tôn trọng hắn tuyển chọn. Trừ phi hắn trước tiên làm chúng ta địch nhân!\"",
+"dich": "\"Cho nên, dù là ta hay Hạo Thiên, cho dù tương lai sẽ cùng hắn ngày một xa dần, nhưng nhất định sẽ tôn trọng lựa chọn của hắn. Trừ phi hắn chủ động làm địch nhân của chúng ta!\""
+},
+"100026": {
+"goc": "Thanh Túc nghe Trương Nhược Trần như thế khách quan đánh giá đế tổ thần quân, cảm động đồng thời, cũng đối với tâm tính của hắn bội phục đến cực điểm, no mắt khuynh mộ.",
+"dich": "Thanh Túc nghe Trương Nhược Trần khách quan đánh giá Đế Tổ Thần Quân như vậy, cảm động đồng thời, cũng đối với tâm tính của hắn bội phục đến cực điểm, hết sức khâm mộ."
+},
+"100027": {
+"goc": "Như vậy dung người chi tâm, mới có thể xưng được là đế giả.",
+"dich": "Dung người chi tâm như vậy, mới có thể xưng được là Đế Giả."
+},
+"100028": {
+"goc": "Thanh Túc đạo: \"Thần Quân một mực thị sư tôn làm chí hữu, thị Hạo Thiên làm bảng dạng, coi như tuyển trạch một cái không giống với lộ, tương lai cũng tuyệt đối sẽ không cùng các ngươi làm địch thủ. Giống cái kia dạng tồn tại, chắc chắn sẽ không bỏ rơi chính mình thực chất tuyến cùng nguyên tắc.\"",
+"dich": "Thanh Túc nói: \"Thần Quân một mực xem Sư Tôn là tri kỷ, xem Hạo Thiên làm gương, cho dù có lựa chọn một con đường không giống, tương lai cũng tuyệt đối sẽ không cùng các ngươi là địch. Giống như vậy tồn tại, nhất định sẽ không ruồng bỏ ranh giới cùng nguyên tắc của bản thân.\""
+},
+"100029": {
+"goc": "Đế tổ thần quân tại tất cả hoàng đạo đại thế giới tu sĩ trong lòng, cũng là thần thoại đồng dạng tồn tại.",
+"dich": "Đế Tổ Thần Quân trong lòng tu sĩ của tất cả Hoàng Đạo Đại Thế Giới, cũng là tồn tại như thần thoại."
+},
+"100030": {
+"goc": "Bất luận cái gì một đạp vào tu luyện chi lộ còn trẻ tu sĩ, không khỏi đem hắn xem mẫu mực.",
+"dich": "Bất kỳ tu sĩ trẻ nào bước lên con đường tu luyện, không khỏi lấy hắn làm chuẩn mực."
+},
+"100031": {
+"goc": "Thanh Túc chính là xuất thân hoàng đạo đại thế giới, có thể bái Trương Nhược Trần vi sư, càng là đế tổ thần quân một tay thúc đẩy.",
+"dich": "Thanh Túc chính là xuất thân từ Hoàng Đạo Đại Thế Giới, có thể bái Trương Nhược Trần làm thầy, càng là do một tay Đế Tổ Thần Quân thúc đẩy."
+},
+"100032": {
+"goc": "Này đối với nàng mà nói, có thể nói là trở nên cuộc sống lớn cơ duyên.",
+"dich": "Chuyện này đối với nàng mà nói, có thể nói là cơ duyên đại cải biến nhân sinh."
+},
+"100033": {
+"goc": "Bất luận là trong lòng kính ngưỡng, vẫn phần kia cảm ân, nàng cũng phải đem lời này giảng đi.",
+"dich": "Bất luận là trong lòng kính ngưỡng, hay là phần kia cảm ân, nàng đều nhất định phải đem lời này nói ra."
+},
+"100034": {
+"goc": "\"Thanh Túc, Bắc Trạch Trường Thành ngươi liền biệt đi, quá nguy hiểm. Trở về Côn Lôn Giới, đem này bức tranh, giao cho hỏi thiên quân.\"",
+"dich": "\"Thanh Túc, Bắc Trạch Trường Thành ngươi đừng đi nữa, quá nguy hiểm. Trở về Côn Lôn Giới, đem bức họa này giao cho Vấn Thiên Quân.\""
+},
+"100035": {
+"goc": "Đưa tiễn thanh túc sau, Trương Nhược Trần liền bắt đầu bố trí không gian truyền tiễn đưa trận.",
+"dich": "Đưa tiễn Thanh Túc xong, Trương Nhược Trần liền bắt đầu bố trí Không Gian Truyền Tống Trận."
+},
+"100036": {
+"goc": "Bắc Trạch Trường Thành thật tại quá xa xôi, lấy vạn tỷ bên trong đếm số, tầm thường thần linh dù là phi hành mười vạn năm hết tết đến cũng không cách nào tới.",
+"dich": "Bắc Trạch Trường Thành thực sự quá xa xôi, lấy vạn ức dặm làm tính toán, Thần Linh bình thường dù có bay mười vạn năm cũng không cách nào đến."
+},
+"100037": {
+"goc": "Lúc đó, Phi Mã Vương lấy vô lượng cảnh thực lực, cũng tiêu phí nhiều 19 năm, mới từ Bắc Cực chủ tinh cản đáo Bắc Trạch Trường Thành.",
+"dich": "Lúc trước, Phi Mã Vương lấy thực lực Vô Lượng Cảnh, cũng tiêu hao tới mười chín năm, mới từ Bắc Cực chủ tinh đuổi tới Bắc Trạch Trường Thành."
+},
+"100039": {
+"goc": "Nhưng, vẫn cần bố trí trận pháp, tiến hành nhiều lần truyền tiễn đưa.",
+"dich": "Nhưng vẫn cần bố trí trận pháp, tiến hành nhiều lần truyền tống."
+},
+"100040": {
+"goc": "Trì Dao dòm ngó mong tinh không, đạo: \"Quá nguy hiểm, ngươi để thanh túc tiễn đưa họa, có thể sẽ hại chết nàng.\"",
+"dich": "Trì Dao ngóng nhìn tinh không, nói: \"Quá nguy hiểm, ngươi để Thanh Túc tiễn đưa họa, có thể sẽ hại chết nàng.\""
+},
+"100041": {
+"goc": "\"Thần giới lộ đếm cùng minh tổ phe phái vẫn không quá như, vị kia thanh sắc nho bào lão giả, tuyệt đối sẽ không ra tay đối phó thanh túc. Chân chính đứng đầu tầng lần nhân vật, tự có hắn ngạo khí, ít nhất cũng phải là bất diệt vô lượng mới có thể vào bọn hắn mắt.\" Trương Nhược Trần đạo.",
+"dich": "\"Thần Giới lộ số cùng phe Minh Tổ vẫn không quá giống nhau, vị kia thanh sắc nho bào lão giả tuyệt đối sẽ không ra tay đối phó Thanh Túc. Chân chính đứng đầu tầng lớp nhân vật, tự có ngạo khí của hắn, ít nhất cũng phải là Vô Lượng Cảnh mới có thể vào mắt bọn họ.\" Trương Nhược Trần nói."
+},
+"100042": {
+"goc": "\"Trận pháp đã thành, đi!\"...",
+"dich": "\"Trận pháp đã thành, đi!\"..."
+},
+"100043": {
+"goc": "Vũ trụ rộng lớn, không có trên dưới trái phải trước sau thuyết pháp.",
+"dich": "Vũ trụ rộng lớn, không có khái niệm trên dưới trái phải trước sau."
+},
+"100044": {
+"goc": "Bắc Trạch Trường Thành thật sự là một cái trường thẳng hoàn chỉnh tường thành, sớm đã đoạn thành vô số đoạn, rải rác trôi nổi tại hư khoảng không.",
+"dich": "Bắc Trạch Trường Thành thực sự là một bức tường thành dài thẳng hoàn chỉnh, song sớm đã đứt thành vô số đoạn, rải rác trôi nổi trong hư không."
+},
+"100045": {
+"goc": "Có cận mấy chục bên trong trường, có mấy chục vạn bên trong cũng không chỉ, căn bản không nhìn thấy biên tế, không biết nó hoàn chỉnh sau đó rốt cuộc có bao nhiêu cái gì trường, phải chăng hoành triền miên cả vũ trụ?",
+"dich": "Có đoạn dài gần mấy chục vạn mét, có đoạn dài mấy chục vạn mét cũng không chỉ, căn bản không nhìn thấy biên tế, không biết sau khi hoàn chỉnh rốt cuộc dài đến nhường nào, liệu có hoành ngang khắp cả vũ trụ?"
+},
+"100046": {
+"goc": "Tiến vào Bắc Trạch Trường Thành chỗ tinh vực, không gian quy tắc liền hoàn toàn không giống với, phân bố có hơn nhiều không gian khe hẹp, không gian dòng nước xoáy, không gian trùng động...",
+"dich": "Tiến vào tinh vực Bắc Trạch Trường Thành, quy tắc không gian liền hoàn toàn khác biệt, phân bố hơn rất nhiều khe hở không gian, dòng xoáy không gian, trùng động không gian..."
+},
+"100047": {
+"goc": "Ở đây không gian rối loạn lại tả tơi, giống vũ trụ tận đầu.",
+"dich": "Không gian nơi đây hỗn loạn tan tác, tựa như tận đầu vũ trụ."
+},
+"100056": {
+"goc": "Cắt Quyết Tôn Giả nói: \"Bắc trạch trường thành nguy cơ tứ phía, không gian quỷ dị tuyệt luân, nhìn như tầm thường phong hoả đài, đều có thể uẩn tàng có đại hung. Đại gia tốt nhất đều cẩn thận một chút!\"",
+"dich": "Tài Quyết Tôn Giả nói: \"Bắc Trạch Trường Thành nguy cơ tứ phía, không gian quỷ dị tuyệt luân, ngay cả Phong Hỏa Đài trông bình thường cũng có thể ẩn chứa đại hung. Mọi người tốt nhất đều cẩn thận một chút!\""
+},
+"100057": {
+"goc": "Lúc này, huyết đồ từ một tòa phong hoả đài bên trong phi ra, rơi vào chiến trong thành.",
+"dich": "Lúc này, Huyết Đồ từ một tòa Phong Hỏa Đài bên trong bay ra, rơi vào trong chiến thành."
+},
+"100058": {
+"goc": "Trên người hắn khải giáp huyết hồng, khí thế thiên tài hồn.",
+"dich": "Trên người hắn khôi giáp huyết hồng, khí thế hùng hồn."
+},
+"100059": {
+"goc": "Hóa làm hình người huyết diệp ngô đồng, mặt mang theo nghi ngờ, đạo: \"Ngươi vừa mới đi nơi đâu?\"",
+"dich": "Huyết Diệp Ngô Đồng hóa thành hình người, mặt mang theo nghi ngờ, nói: \"Ngươi vừa rồi đi đâu?\""
+},
+"100060": {
+"goc": "Huyết Diệp Ngô Đồng thế nhưng là biết, tại ra phát phía trước, huyết đồ đem vợ của mình nhi đều đưa cho diêm lưới tộc, bởi vậy, một mực đề phòng lấy hắn.",
+"dich": "Huyết Diệp Ngô Đồng thế nhưng là biết, trước khi xuất phát, Huyết Đồ đã đưa vợ con mình cho Diêm La tộc, bởi vậy, một mực đề phòng hắn."
+},
+"100061": {
+"goc": "\"Bản hoàng tự nhiên là tại truy tìm trọng minh lão tổ tung tích.\" Huyết Đồ một bộ ngạo nghễ thần sắc.",
+"dich": "\"Bản hoàng tự nhiên là đang truy tìm tung tích Trọng Minh lão tổ.\" Huyết Đồ một bộ ngạo nghễ thần sắc."
+},
+"100062": {
+"goc": "Huyết Diệp Ngô Đồng đạo: \"Lấy điện chủ thần hồn cường độ, phàm là trọng minh lão tổ ở đây lưu lại vết tích, nhất định sẽ bị cảm giác được, luân nhận được ngươi truy tìm? Dọc theo đường đi, ngươi liền thần thần bí bí, thường xuyên ly đội, ta có lý do hoài nghi ngươi có phải hay không tại hướng minh tổ phe phái truyền tiễn đưa tin tức?\"",
+"dich": "Huyết Diệp Ngô Đồng nói: \"Với cường độ thần hồn của Điện Chủ, phàm là vết tích Trọng Minh lão tổ lưu lại nơi đây, nhất định sẽ cảm giác được, đến phiên ngươi truy tìm sao? Dọc theo đường đi, ngươi luôn thần thần bí bí, thường xuyên rời đội, ta có lý do hoài nghi ngươi có phải hay không đang truyền tin tức cho phe Minh Tổ?\""
+},
+"100063": {
+"goc": "Huyết Đồ phẫn nhiên, đạo: \"Ngươi quá coi thường bản hoàng! Bản hoàng nếu muốn đi nương nhờ minh tổ phe phái, cớ sao đợi đến bây giờ?\"",
+"dich": "Huyết Đồ phẫn nộ, nói: \"Ngươi quá coi thường bản hoàng! Bản hoàng nếu muốn quy phục phe Minh Tổ, cớ sao phải đợi đến bây giờ?\""
+},
+"100064": {
+"goc": "Hải Thượng U Nhược chính là bây giờ sinh mệnh thần cung cung chủ, tụ tập tại nàng bên cạnh, phần lớn là hải thượng gia tộc thần linh.",
+"dich": "Hải Thượng U Nhược chính là Cung chủ Sinh Mệnh Thần Cung hiện giờ, kẻ tụ tập bên cạnh nàng, phần lớn là Thần Linh của Hải Thượng gia tộc."
+},
+"100065": {
+"goc": "Huyết Diệp Ngô Đồng cùng huyết đồ thật sự lần thứ nhất tranh ầm ĩ, nàng là kiến quái không trách.",
+"dich": "Huyết Diệp Ngô Đồng cùng Huyết Đồ không phải lần đầu tranh cãi, nàng chẳng lấy làm lạ."
+},
+"100066": {
+"goc": "Đi tới phượng thiên bên cạnh, hải thượng U Nhược đạo: \"Dọc theo đường đi đều không có trọng minh lão tổ hơi thở, Vĩnh Hằng Thiên Quốc có thể hay không là cố ý dẫn chúng ta đến này, trên thực tế, mục tiêu là hắc ám chi uyên phòng tuyến?\"",
+"dich": "Đi tới bên cạnh Phượng Thiên, Hải Thượng U Nhược nói: \"Dọc đường đi đều không có khí tức của Trọng Minh lão tổ, Vĩnh Hằng Thiên Quốc có phải cố ý dẫn chúng ta tới đây, thực tế mục tiêu là phòng tuyến Hắc Ám Chi Uyên?\""
+},
+"100067": {
+"goc": "Phượng Thiên đạo: \"Hắc ám chi uyên phòng tuyến hủy diệt, không phù hợp Vĩnh Hằng Thiên Quốc lúc này lợi ích. Bắc Trạch Trường Thành hoành quán cái gì, không biết trường đạt bao nhiêu vạn tỷ bên trong, muốn tìm trọng minh lão tổ, chắc chắn cần tiêu phí nhiều một chút thời gian.\"",
+"dich": "Phượng Thiên nói: \"Phòng tuyến Hắc Ám Chi Uyên bị hủy diệt, không phù hợp với lợi ích của Vĩnh Hằng Thiên Quốc hiện thời. Bắc Trạch Trường Thành ngang dọc khắp đông tây, không rõ dài đến bao nhiêu vạn ức dặm, muốn tìm Trọng Minh lão tổ, nhất định phải mất thêm chút thời gian.\""
+},
+"100068": {
+"goc": "Giọng vừa dứt.",
+"dich": "Vừa dứt lời."
+},
+"100069": {
+"goc": "Một đạo khổng lồ vô cùng bóng đen, từ bọn hắn đỉnh đầu phi qua, giống như là một chỉ cự điểu.",
+"dich": "Một bóng đen vô cùng to lớn, bay qua trên đỉnh đầu bọn họ, giống như một con cự điểu."
+},
+"100070": {
+"goc": "\"Lão tổ tinh thần lực đạt chín mươi ba giai, muốn che giấu hơi thở cùng thiên cơ khởi là sự khó khăn? Phượng đầy màu sắc đôi cánh, ngươi không biết lượng sức, dám phía trước đến Bắc Trạch Trường Thành, không khác thế là chịu chết.\" Khổng Tước Thiên Hậu thanh âm, từ thiên khung truyền tới.",
+"dich": "\"Tinh thần lực của lão tổ đạt cấp chín mươi ba, muốn che giấu khí tức lẫn thiên cơ chẳng phải là chuyện khó? Phượng Thiển Dực, ngươi không biết lượng sức, dám đến Bắc Trạch Trường Thành, không khác nào chịu chết.\" Thanh âm Khổng Tước Thiên Hậu từ trên trời truyền xuống."
+},
+"100071": {
+"goc": "Hải Thượng U Nhược huy kiếm trảm ra, kiếm khí hóa gắn liền với thời gian gian trường sông, kích hướng hư trên không bóng đen.",
+"dich": "Hải Thượng U Nhược vung kiếm chém ra, kiếm khí hóa thành Thời Gian Trường Hà, đánh về phía bóng đen trong hư không."
+},
+"100072": {
+"goc": "Là thời gian kiếm pháp!",
+"dich": "Là Thời Gian Kiếm Pháp!"
+},
+"100073": {
+"goc": "Trong bóng tối, không gian vặn vẹo, thời gian trường sông biến mất không ảnh không tung.",
+"dich": "Trong bóng tối, không gian vặn vẹo, dòng sông Thời Gian biến mất không còn dấu vết."
+},
+"100074": {
+"goc": "Huyết Diệp Ngô Đồng càng thêm hoài nghi huyết đồ, trừng mắt quá khứ, đạo: \"Nói thêm không phải ngươi? Từ ra phát đến bây giờ, điện chủ một mực sử dụng vận mệnh áo nghĩa che giấu thiên cơ, chỉ có ngươi rời khỏi qua.\"",
+"dich": "Huyết Diệp Ngô Đồng càng thêm hoài nghi Huyết Đồ, trừng mắt nhìn hắn, nói: \"Nói thêm gì nữa chẳng phải là ngươi? Từ lúc xuất phát đến bây giờ, Điện Chủ vẫn luôn dùng Vận Mệnh Áo Nghĩa che giấu Thiên Cơ, chỉ có ngươi là rời đội.\""
+},
+"100075": {
+"goc": "Đang nói nàng liền muốn ra tay bắt huyết đồ, nhưng bị Bàn Nhược ngăn xuống.",
+"dich": "Đang nói, nàng liền muốn ra tay bắt Huyết Đồ, nhưng bị Bàn Nhược ngăn lại."
+},
+"100076": {
+"goc": "\"Ta có thể đảm bảo, hắn tuyệt đối sẽ không phản bội vận mệnh thần điện.\" Bàn Nhược đạo.",
+"dich": "\"Ta có thể đảm bảo, hắn tuyệt đối sẽ không phản bội Vận Mệnh Thần Điện.\" Bàn Nhược nói."
+},
+"100077": {
+"goc": "Huyết Đồ vội vàng theo nói: \"Vẫn sư tẩu rõ lí lẽ, phản bội vận mệnh thần điện, ta được có này can đảm a?\"",
+"dich": "Huyết Đồ vội vàng nói theo: \"Vẫn Sư Tẩu sáng suốt, phản bội Vận Mệnh Thần Điện, ta cũng không có gan đó!\""
+},
+"100078": {
+"goc": "Một mực ôm kiếm không nói thiếu, cuối cùng lên tiếng, đạo: \"Vĩnh hằng Thiên quốc tất nhiên có thể dẫn chúng ta đến Bắc Trạch Trường Thành, cũng liền có thể đem chúng ta đến Bắc Trạch Trường Thành tin tức cho biết trọng minh lão tổ. Bọn hắn mục đích, chính là để chúng ta tại Bắc Trạch Trường Thành đấu đứng dậy. Hoài nghi người một nhà không có ý nghĩa, chuẩn bị háo chiến đấu a!\"",
+"dich": "Một mực ôm kiếm không nói, cuối cùng lên tiếng, nói: \"Vĩnh Hằng Thiên Quốc tất nhiên có thể dẫn chúng ta đến Bắc Trạch Trường Thành, cũng liền có thể đem tin tức chúng ta đến Bắc Trạch Trường Thành báo cho Trọng Minh lão tổ. Mục đích của bọn họ, chính là để chúng ta tại Bắc Trạch Trường Thành giao chiến. Hoài nghi người một nhà là vô nghĩa, chuẩn bị tinh thần cho trận ác chiến đi!\""
+},
+"100079": {
+"goc": "\"Kết trận!\"",
+"dich": "\"Kết trận!\""
+},
+"100080": {
+"goc": "Bàn Nhược trước tiên hoán ra một que trận kỳ, trọng trọng cắm trên mặt đất.",
+"dich": "Bàn Nhược dẫn đầu gọi ra một cây trận kỳ, trùng điệp cắm trên mặt đất."
+},
+"100081": {
+"goc": "Tụ ở nàng bên cạnh giận thiên thần cung chư thần, tề tề phóng thích vận mệnh chi môn cùng thần khí, thúc giục động trận kỳ.",
+"dich": "Các vị Thần Linh của Nộ Thiên Thần Cung tụ bên cạnh nàng, đồng loạt phóng thích Vận Mệnh Chi Môn cùng thần khí, thôi động trận kỳ."
+},
+"100082": {
+"goc": "Thiếu, hải thượng U Nhược, huyết đồ, ve sầu minh nhã, viêm cự... Khoan đã vận mệnh thần điện mới hưng vô lượng cảnh cường người, cùng thế hệ trước cung chủ hòa Tôn giả, riêng phần mình thúc giục động trận kỳ, cấu xây ra một tòa cỡ nhỏ vận mệnh thập nhị tướng thần trận.",
+"dich": "Thiếu, Hải Thượng U Nhược, Huyết Đồ, Thiền Minh Nhã, Viêm Cự... các cường giả Vô Lượng Cảnh mới nổi của Vận Mệnh Thần Điện, cùng các Cung Chủ và Tôn Giả thế hệ trước, riêng phần mình thôi động trận kỳ, dựng nên một tòa Vận Mệnh Thập Nhị Tướng Thần Trận cỡ nhỏ."
+},
+"100083": {
+"goc": "Trên thực tế, này tòa vận mệnh thập nhị tướng thần trận cũng không tiểu, nội bên trong thần linh vượt qua ngàn tôn.",
+"dich": "Trên thực tế, tòa Vận Mệnh Thập Nhị Tướng Thần Trận này cũng không nhỏ, Thần Linh bên trong vượt qua ngàn tôn."
+},
+"100084": {
+"goc": "Xưng hắn làm cỡ nhỏ, là bởi vì chủ trì mười hai cung thần linh tu vi nội tình khá là yếu, không cách nào phát huy ra vận mệnh thập nhị tướng thần trận toàn bộ uy năng.",
+"dich": "Gọi là cỡ nhỏ, là bởi vì tu vi nội tình của các Thần Linh chủ trì mười hai cung khá yếu, không cách nào phát huy toàn bộ uy năng của Vận Mệnh Thập Nhị Tướng Thần Trận."
+},
+"100085": {
+"goc": "\"Mang theo như thế nhiều thần linh phía trước đến, cũng không sợ toàn bộ chết ở Bắc Trạch Trường Thành?\"",
+"dich": "\"Mang theo nhiều Thần Linh như vậy đến đây, cũng không sợ toàn bộ chết tại Bắc Trạch Trường Thành?\""
+},
+"100086": {
+"goc": "\"Như đều chết tại Bắc Trạch Trường Thành, vận mệnh thần điện cũng liền vong!\"...",
+"dich": "\"Như đều chết tại Bắc Trạch Trường Thành, Vận Mệnh Thần Điện cũng liền vong!\"..."
+},
+"100087": {
+"goc": "Một tôn lại một tôn yêu khí đặc nồng thần linh, xuất hiện tại chiến thành bốn phía.",
+"dich": "Từng tôn Thần Linh yêu khí đặc nùng hiện ra tại bốn phía chiến thành."
+},
+"100088": {
+"goc": "Bọn chúng thân thể khu khổng lồ, có chim có thú. Trong đó một chỉ, cận đầu lô liền so chiến thành lớn mấy lần, hai mắt kim sang sáng, giống như là có thể một ngụm nuốt lấy cả tinh vực.",
+"dich": "Thân thể bọn chúng vô cùng khổng lồ, có chim có thú. Trong đó một con, chỉ riêng phần đầu đã lớn hơn cả chiến thành mấy lần, hai mắt kim quang lóe sáng, tựa như có thể một ngụm nuốt trọn cả tinh vực."
+},
+"100089": {
+"goc": "Có yêu tộc thần linh, trên thân chết khí thịnh vượng, nhấn chìm tại tro vân bên trong, hiển nhiên là thời cổ cường người đoạt bỏ chính mình thi thể về đến.",
+"dich": "Có yêu tộc thần linh, trên thân tử khí dày đặc, chìm trong tầng mây tro tàn, hiển nhiên là thời cổ cường giả đã đoạt lại thi thể của mình."
+},
+"100090": {
+"goc": "Trọng minh lão tổ từ mới bắt đầu lý niệm liền cùng Hạo Thiên không giống với, một mực tại tích cực tiếp dẫn thời cổ cường người tàn hồn. Đúng là như thế, hắn nắm giữ trọng yếu nhất sức mạnh, chưa bao giờ là yêu tộc chư thần, mà là việc này tiềm ẩn trong bóng tối thời cổ cường người.",
+"dich": "Trọng Minh lão tổ từ thuở ban đầu đã có lý niệm khác với Hạo Thiên, một mực tích cực tiếp dẫn tàn hồn của các thời cổ cường giả. Chính vì vậy, lực lượng quan trọng nhất hắn nắm trong tay chưa bao giờ là chư thần yêu tộc, mà là những thời cổ cường giả đang tiềm ẩn trong bóng tối."
+},
+"100091": {
+"goc": "Phượng Thiên song con mắt tỏa định một tôn đứng tại tàn trên tường thân ảnh màu đen, người này hơi thở rất làm kinh khủng, chết khí thịnh vượng, không có hai đùi, cận có một cái trường mãn lân mảnh cái đuôi.",
+"dich": "Phượng Thiên hai mắt tỏa định một bóng đen đứng trên bức tường tàn, hơi thở của kẻ này vô cùng kinh khủng, tử khí dày đặc, không có hai chân, chỉ có một cái đuôi dài đầy vảy."
+},
+"100092": {
+"goc": "Đằng tổ toàn thân nhấn chìm tại trong hắc bào, đón lấy phượng thiên ánh mắt, âm trầm cười nói: \"Hư phong tận cùng khoảng không phạm giận ở đâu, sẽ không thật sự chỉ có ngươi một người phía trước tới đi?\"",
+"dich": "Đằng Tổ toàn thân chìm trong hắc bào, đón lấy ánh mắt của Phượng Thiên, cười âm trầm nói: 'Hư Phong Tận Cùng, Khoảng Không Phạm Giận ở đâu rồi, chẳng nhẽ chỉ có một mình ngươi đến trước sao?'"
+},
+"100093": {
+"goc": "Huyết Đồ rống to: \"Ngươi cái gì ánh mắt, chúng ta không phải là người sao?\"",
+"dich": "Huyết Đồ gầm lên: 'Ngươi nhìn cái gì, chúng ta chẳng phải là người sao?'"
+},
+"100094": {
+"goc": "Thanh sắc quang vũ từ trên trời đi xuống, vấy mãn chiến thành.",
+"dich": "Quang vũ lóng lánh từ trên trời rơi xuống, phủ kín chiến thành."
+},
+"100095": {
+"goc": "Trọng minh lão tổ lấy nhân loại hình dạng hiện thân, đứng tại trong mưa ánh sáng, sung mãn văn nhã khí độ, cười nói: \"Hắc ám chi uyên, minh sơn sụp đổ, Thái Cổ mười hai tộc phát sinh cự biến, Địa Ngục Giới phòng tuyến cùng cùng nguy cơ, hư phong tận cùng khoảng không phạm giận đến không được.\"",
+"dich": "Trọng Minh lão tổ hiện thân trong hình dạng nhân loại, đứng trong mưa ánh sáng, mang đầy khí độ nho nhã, cười nói: 'Hắc Ám Chi Uyên, Minh Sơn sụp đổ, Thái Cổ Thập Nhị Tộc phát sinh đại biến, Địa Ngục Giới phòng tuyến lâm vào nguy cơ, Hư Phong Tận Cùng và Khoảng Không Phạm Giận đều không thể đến được.'"
+},
+"100096": {
+"goc": "Phượng Thiên Mục quang dửng dưng, hoàn thị bốn phía, đạo: \"Cớ sao bọn hắn hai vị phía trước đến, bổn điện chủ một người, liền có thể đãng bình nơi đây. Như còn có khác người, toàn bộ kêu lên đến, không phải vậy, liền các ngươi việc này hoàn toàn không đủ sát.\"",
+"dich": "Mắt Phượng Thiên liếc quanh bốn phía, ung dung nói: \"Tại sao hai người bọn hắn đến trước, bản Điện Chủ một mình có thể san bằng nơi đây. Nếu vẫn còn kẻ khác, toàn bộ gọi đến hết, bằng không, thì chuyện của các ngươi hoàn toàn không đủ để ta ra tay.\""
+},
+"100097": {
+"goc": "\"Xem ra phượng điện chủ còn không có biết rõ ràng hình thế.\"",
+"dich": "\"Xem ra Phượng Điện Chủ vẫn chưa nắm rõ tình hình.\""
+},
+"100098": {
+"goc": "Đằng tổ chế nhạo cười một tiếng, phóng thích bất diệt vô lượng trung kỳ hơi thở, vô số quy tắc thần lằn vân ngưng hóa thành một đạo thần thông đại ấn, đánh vào tiến chiến thành.",
+"dich": "Đằng Tổ cười nhạo một tiếng, phóng thích hơi thở Bất Diệt Vô Lượng trung kỳ, vô số quy tắc văn ngưng tụ hóa thành một đạo Thần Thông Đại Ấn, đánh vào trong chiến thành."
+},
+"100099": {
+"goc": "\"Không biết sống chết.\"",
+"dich": "\"Không biết sống chết.\""
+},
+"100100": {
+"goc": "Phượng Thiên huy tay áo, ném ra cát tường như ý.",
+"dich": "Phượng Thiên phất tay áo, ném ra Cát Tường Như Ý."
+},
+"100101": {
+"goc": "Như ý xoay tròn phi hành, kích xuyên thần thông đại ấn, đem đằng tổ trước người tro vụ đánh bạo khai.",
+"dich": "Như Ý xoay tròn bay lượn, kích xuyên Thần Thông Đại Ấn, đánh tan lớp sương mù trước người Đằng Tổ."
+},
+"100102": {
+"goc": "Đằng tổ sắc mặt kinh biến, lập tức hiển hóa ra ngàn dặm trường Đằng Xà bản thân thể, hướng thâm không bỏ chạy.",
+"dich": "Sắc mặt Đằng Tổ kinh biến, lập tức hiển hóa ra thân thể Đằng Xà dài ngàn dặm, bay vút vào tầng không bỏ chạy."
+},
+"100103": {
+"goc": "\"Phốc phốc!\"",
+"dich": "\"Phốc phốc!\""
+},
+"100104": {
+"goc": "Nó ổ bụng, bị cát tường như ý đánh xuyên qua, thi máu nhuộm hồng mấy ngàn bên trong trường thành.",
+"dich": "Bổn thể của nó bị Cát Tường Như Ý đánh xuyên qua, máu nhuộm đỏ mấy ngàn dặm trường thành."
+},
+"100105": {
+"goc": "\"Thu!\"",
+"dich": "\"Thu!\""
+},
+"100106": {
+"goc": "Trọng minh lão tổ khởi sẽ bỏ qua này khó được gặp dịp, lập tức phóng thích tinh thần lực, ngưng tụ thành một cái thanh sắc thác nước, đem cát tường như ý quấn quanh, muốn đem này kiện vận mệnh thần điện Thần khí thu lấy.",
+"dich": "Trọng Minh lão tổ nhân cơ hội này lập tức phóng thích tinh thần lực, ngưng tụ thành một tòa thác nước thanh sắc, quấn quanh Cát Tường Như Ý, muốn thu lấy thần khí của Vận Mệnh Thần Điện này."
+},
+"100107": {
+"goc": "Cùng tinh thần lực tu sĩ đối quyết, tất nhiên là muốn cận thân giao phong mới có ưu thế.",
+"dich": "Đối quyết với tu sĩ tinh thần lực, tất nhiên phải cận thân giao phong mới có ưu thế."
+},
+"100108": {
+"goc": "Phượng Thiên triển khai một đôi huyến lạn sáng chói phượng hoàng cánh chim, phi ra chiến thành, tốc độ đánh vỡ không gian quy tắc, xuất hiện đến trọng minh lão tổ trước người, cùng vô số quy tắc trật tự đánh cùng một chỗ.",
+"dich": "Phượng Thiên triển khai một đôi cánh phượng hoàng rực rỡ lộng lẫy, bay ra khỏi chiến thành, tốc độ đánh vỡ quy tắc không gian, xuất hiện trước mặt Trọng Minh lão tổ, va chạm với vô số trật tự quy tắc."
+},
+"100109": {
+"goc": "Trọng minh lão tổ sớm đã ở xung quanh người cấu xây phòng ngự trật tự cùng thần trận, căn bản vốn không sợ phượng thiên, ngược lại lộ ra một đạo cao thâm khó đoán ý cười: \"Phượng đầy màu sắc đôi cánh, ngươi quá từ tưởng đúng rồi, đạt tới Thiên Tôn cấp liền có thể vô địch sao? Bắc Trạch Trường Thành, Bán Tổ phía trước đến đều chưa hẳn có thể sống, càng huống chi là ngươi?\"",
+"dich": "Trọng Minh lão tổ sớm đã ở xung quanh mình xây dựng trật tự phòng ngự cùng thần trận, căn bản không sợ Phượng Thiên, ngược lại lộ ra ý cười cao thâm khó đoán: \"Cánh phượng hoàng rực rỡ, ngươi quá tự tin rồi, đạt tới Thiên Tôn liền có thể vô địch sao? Bắc Trạch Trường Thành, Bán Tổ phía trước đến đều chưa chắc sống sót, huống chi là ngươi?\""
+},
+"100110": {
+"goc": "\"Hoa!\"",
+"dich": "\"Hoa!\""
+},
+"100111": {
+"goc": "Ngô đồng thần thụ tại phượng thiên đỉnh đầu phía trên rõ ràng đi, một cái điều căn tu, giống như vạn ngàn thần long, xuyên thấu chân thật thế giới, hư không thế giới, ly hận trời.",
+"dich": "Ngô Đồng thần thụ phía trên đỉnh đầu Phượng Thiên rõ ràng rung lên, một sợi rễ như vạn ngàn thần long, xuyên thấu thế giới chân thực, hư không thế giới, ly biệt trời cao."
+},
+"100112": {
+"goc": "Công kích sức mạnh từ các phương vị mà đến, căn bản vốn không cho phượng thiên đào thoát gặp dịp, muốn đem nàng trấn áp.",
+"dich": "Sức mạnh công kích từ các phương vị mà đến, căn bản không cho Phượng Thiên cơ hội chạy thoát, muốn đem nàng trấn áp."
+},
+"100113": {
+"goc": "Này khỏa ngô đồng thần thụ, là Yêu Tổ loại phía dưới, cùng Yêu Tổ Lĩnh cùng một chỗ rớt xuống đến này thời đại, tích ngậm uy năng có thể tưởng tượng được.",
+"dich": "Cây ngô đồng thần thụ này là Yêu Tổ gieo xuống, cùng Yêu Tổ Lĩnh cùng một chỗ giáng lâm đến thời đại này, uy năng ẩn chứa có thể tưởng tượng được."
+},
+"100115": {
+"goc": "Thiên Đỉnh từ phượng thiên trong tay áo phi ra, hé mở đi vận mệnh quang hoa chiếu sáng tinh không, cùng ngô đồng thần thụ gốc rễ đối với đụng vào nhau.",
+"dich": "Thiên Đỉnh từ trong tay áo Phượng Thiên bay ra, tỏa ra vận mệnh quang hoa chiếu sáng Tinh Không, cùng gốc rễ ngô đồng thần thụ đụng thẳng vào nhau."
+},
+"100116": {
+"goc": "Không gian mảng lớn bạo khai.",
+"dich": "Không gian mảng lớn nổ tung."
+},
+"100117": {
+"goc": "Trọng minh lão tổ sắc mặt hơi hơi ngưng lại, lập tức hướng sau lùi lại, cùng phượng thiên kéo ra cự ly.",
+"dich": "Trọng Minh lão tổ sắc mặt hơi hơi ngưng trọng, lập tức lùi lại về sau, kéo ra khoảng cách với Phượng Thiên."
+},
+"100118": {
+"goc": "\"Hướng về ở đâu đi?\"",
+"dich": "\"Đi hướng nào?\""
+},
+"100119": {
+"goc": "Phượng Thiên quanh người hiển hóa ra vận mệnh thập nhị tướng mười hai loại sức mạnh, chỉ một cái điểm ra.",
+"dich": "Quanh người Phượng Thiên hiển hóa ra Vận Mệnh Thập Nhị Tướng mười hai loại lực lượng, một chỉ điểm ra."
+},
+"100120": {
+"goc": "Mười hai cỗ vận mệnh sức mạnh xoay quấn cùng một chỗ, giống xoay tròn quang toa, kích xuyên tầng tầng phòng ngự thần trận cùng trật tự, thẳng hướng trọng minh lão tổ mi tâm.",
+"dich": "Mười hai cỗ sức mạnh Vận Mệnh xoay quanh cùng một chỗ, giống như một quang toa xoay tròn, xuyên qua tầng tầng phòng ngự của Thần Trận cùng trật tự, thẳng hướng mi tâm của Trọng Minh Lão Tổ."
+},
+"100121": {
+"goc": "Trọng minh lão tổ đành phải bỏ cuộc thu lấy cát tường như ý, năm ngón tay bóp trảo, dẫn hư không lôi điện, nghênh kích phượng thiên này một đạo chỉ cứng.",
+"dich": "Trọng Minh Lão Tổ đành phải thu Cát Tường Như Ý lại, năm ngón tay bóp trảo, dẫn dắt hư không lôi điện, nghênh kích một đạo chỉ cứng này của Phượng Thiên."
+},
+"100122": {
+"goc": "\"Phốc phốc.\"",
+"dich": "\"Phốc phốc.\""
+},
+"100123": {
+"goc": "Khoảng không diệt pháp một vận mệnh chi lực cỡ nào cường hoành, đánh xuyên qua trọng minh lão tổ dẫn đến mấy chục đạo hư không lôi điện, rơi vào trên người hắn, đem hắn đánh phải trụy bay ra ngoài.",
+"dich": "Một vận Vận Mệnh của Diệt Pháp Không Gian cỡ nào cường hoành, đánh xuyên qua mấy chục đạo hư không lôi điện mà Trọng Minh Lão Tổ dẫn tới, rơi vào trên người hắn, đánh hắn bay ngược ra ngoài."
+},
+"100124": {
+"goc": "Ngay tại phượng thiên phải ngồi thắng truy kích trong lúc, đột nhiên phát hiện đến, nàng cùng cát tường như ý liên hệ mất!",
+"dich": "Ngay tại lúc Phượng Thiên định ngồi thắng truy kích, đột nhiên phát hiện ra, nàng cùng Cát Tường Như Ý mất liên hệ!"
+},
+"100125": {
+"goc": "Quay đầu nhìn đi.",
+"dich": "Quay đầu nhìn lại."
+},
+"100126": {
+"goc": "Chỉ thấy, Ba Nhĩ kiên cường mà hùng vĩ cả người, đứng ở một tòa phong hoả đài bên trên, trong tay đang thưởng thức lấy cát tường như ý.",
+"dich": "Chỉ thấy, Ba Nhĩ cả người kiên cường mà hùng vĩ, đứng trên một tòa Phong Hỏa Đài, trong tay đang thưởng ngoạn Cát Tường Như Ý."
+},
+"100127": {
+"goc": "Hắn đạo: \"Như thế rõ ràng cạm bẫy, là người đều sẽ không ở bên trong nhảy, ngươi lại đến! Liền ngươi thế này tâm tính, cũng xứng làm vận mệnh thần điện điện chủ?\"",
+"dich": "Hắn nói: \"Cạm bẫy rõ ràng như vậy, người bình thường đều sẽ không nhảy vào, ngươi lại cứ nhảy! Với tâm tính của ngươi, cũng xứng làm Điện Chủ của Vận Mệnh Thần Điện sao?\""
+}
+}
+}

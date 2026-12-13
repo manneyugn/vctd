@@ -3283,8 +3283,8 @@
       "sai": "Đế Trận",
       "dung": "Đế Trần",
       "chuong": [
-        4000,
-        3887
+        3887,
+        4000
       ],
       "ghi_chu": "ten la 2026-11-25"
     },
@@ -3561,6 +3561,7 @@
       "dung": "Hư Thiên",
       "chuong": [
         3372,
+        3807,
         3817
       ],
       "ghi_chu": "ten la 2026-11-25"
@@ -3617,6 +3618,7 @@
       "sai": "Tuyệt Diệu Thiện Nữ",
       "dung": "Tuyệt Diệu Thiền Nữ",
       "chuong": [
+        2846,
         2992,
         3250
       ],
@@ -8004,6 +8006,7 @@
       "sai": "Ô Cốt Giao Vương",
       "dung": "Ô Hài Giao Vương",
       "chuong": [
+        546,
         562
       ],
       "ghi_chu": "ten doi ho 2026-11-25"
@@ -8300,6 +8303,7 @@
       "sai": "Địa Phược Giới",
       "dung": "Địa Ngục Giới",
       "chuong": [
+        3212,
         4189
       ],
       "ghi_chu": "ten doi ho 2026-11-25"
@@ -8541,7 +8545,8 @@
       "dung": "Xích Sí Nha",
       "chuong": [
         370,
-        371
+        371,
+        373
       ],
       "ghi_chu": "ra soat ten doi ho dot 2, 2026-11-25"
     },
@@ -8557,6 +8562,7 @@
         2977,
         2980,
         3383,
+        3774,
         3776,
         4142
       ],
@@ -8663,7 +8669,8 @@
       "sai": "Tu Thần Tinh Thần",
       "dung": "Tu Thần Thiên Thần",
       "chuong": [
-        2976
+        2976,
+        3770
       ],
       "ghi_chu": "ra soat ten doi ho dot 2, 2026-11-25"
     },
@@ -8746,7 +8753,8 @@
       "sai": "Trảm Thiên Kiếm",
       "dung": "Thao Thiên Kiếm",
       "chuong": [
-        893
+        893,
+        902
       ],
       "ghi_chu": "ra soat ten doi ho dot 2, 2026-11-25"
     },
@@ -29183,6 +29191,14 @@
         4199
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Nữ",
+      "dung": "Thiên Mụ",
+      "chuong": [
+        3922
+      ],
+      "ghi_chu": "Thiên Mỗ (天姥) = Thiên Mụ; c3922 dich lai bi ghi Thiên Nữ"
     }
   ]
 }
