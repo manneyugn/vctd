@@ -11380,6 +11380,7 @@
       "dung": "Chúa Tể",
       "chuong": [
         4120,
+        4130,
         4131,
         4141
       ],
@@ -14420,7 +14421,8 @@
       "chuong": [
         2248,
         2738,
-        2970
+        2970,
+        3464
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -14750,7 +14752,8 @@
       "sai": "Lâm Anh",
       "dung": "Lam Anh",
       "chuong": [
-        2236
+        2236,
+        2295
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -14865,7 +14868,8 @@
       "sai": "Lý Mạo Hàm",
       "dung": "Lý Diệu Hàm",
       "chuong": [
-        1857
+        1857,
+        1858
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -14881,6 +14885,7 @@
       "sai": "Lý Tạng Hải",
       "dung": "Không Lý Tàng Hải",
       "chuong": [
+        2795,
         2802
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -15569,7 +15574,8 @@
       "sai": "Mạn Đà Lô Hoa",
       "dung": "Mạn Đà La Hoa",
       "chuong": [
-        2249
+        2249,
+        4015
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -16111,6 +16117,7 @@
       "sai": "Ngũ Thái Công Đức Thần Bi",
       "dung": "Ngũ Thải Công Đức Thần Bi",
       "chuong": [
+        1999,
         2007
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -16540,6 +16547,7 @@
       "sai": "Phong Cửu Kiếm Thần",
       "dung": "Phong Trần Kiếm Thần",
       "chuong": [
+        2801,
         3157
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -19024,6 +19032,7 @@
       "sai": "Thôn Thiên Thố",
       "dung": "Thôn Thiên Thỏ",
       "chuong": [
+        2130,
         2131
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -19286,6 +19295,7 @@
       "sai": "Thường Thích Tư",
       "dung": "Thường Thích Thích",
       "chuong": [
+        486,
         1790
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -22981,7 +22991,8 @@
       "dung": "Vô Thủ Già Diệp",
       "chuong": [
         4129,
-        4131
+        4131,
+        4139
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -24746,6 +24757,230 @@
       "dung": "Không Ấn Tuyết",
       "chuong": [
         4160
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Bách Côn Cảnh",
+      "dung": "Bách Gia Cảnh",
+      "chuong": [
+        2395
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Bạch Hư Ảnh",
+      "dung": "Bạch Hư Linh",
+      "chuong": [
+        293
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Hung Hài Thần Tôn",
+      "dung": "Hung Hãi Thần Tôn",
+      "chuong": [
+        3700
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Huyệt Nguyệt Như Ca",
+      "dung": "Huy Nguyệt Như Ca",
+      "chuong": [
+        1968
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Hám Hải Trang Viên",
+      "dung": "Hãn Hải Trang Viên",
+      "chuong": [
+        3160
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Hướng Thiên Khuyết",
+      "dung": "Triều Thiên Khuyết",
+      "chuong": [
+        3917
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Lĩnh Mã",
+      "dung": "Linh Mã",
+      "chuong": [
+        36
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Màn Kiếm",
+      "dung": "Man Kiếm",
+      "chuong": [
+        1767
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Nguyệt Sơn",
+      "dung": "Nguyệt Thần Sơn",
+      "chuong": [
+        1767
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Ngân Không Lâm Không",
+      "dung": "Ngân Nguyệt Lâm Không",
+      "chuong": [
+        450
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Ngọc Mộ Mặc Nguyệt",
+      "dung": "Ngọc Thụ Mặc Nguyệt",
+      "chuong": [
+        3439
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Ngụy Long Tông",
+      "dung": "Ngụy Long Tinh",
+      "chuong": [
+        981
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Nhiếp Tàng Tôn Giả",
+      "dung": "Niết Tàng Tôn Giả",
+      "chuong": [
+        3589
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Quải Dư Thần Quân",
+      "dung": "Cửu Dư Thần Quân",
+      "chuong": [
+        2999
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Sân Hoà",
+      "dung": "Tân Hòa",
+      "chuong": [
+        3464
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Thanh Phì Vi",
+      "dung": "Thanh Phỉ Vi",
+      "chuong": [
+        3134
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Thiên Ma Rút Đao Đồ",
+      "dung": "Thiên Ma Bạt Đao Đồ",
+      "chuong": [
+        1926
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Thiên Ý Phận Thế Thần Phù",
+      "dung": "Thiên Ý Phần Thế Thần Phù",
+      "chuong": [
+        4130
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Thái Y",
+      "dung": "Thải Y Thần",
+      "chuong": [
+        2926
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Thánh Thư Tài Nữếc",
+      "dung": "Thánh Thư Tài Nữ",
+      "chuong": [
+        4196
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Thật Lư",
+      "dung": "Chân Lư",
+      "chuong": [
+        4015
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Thệ Hồn Đăng",
+      "dung": "Phệ Hồn Đăng",
+      "chuong": [
+        3510
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Trùy Thần Phủ",
+      "dung": "Trụy Thần Phủ",
+      "chuong": [
+        605
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Trận Pháp Đại Sư",
+      "dung": "Trận Pháp Địa Sư",
+      "chuong": [
+        1822
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Trọng Uyên Thần Kiếm",
+      "dung": "Trầm Uyên Thần Kiếm",
+      "chuong": [
+        3858
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Vãng Sinh Mộ Lâm",
+      "dung": "Vẫn Thần Mộ Lâm",
+      "chuong": [
+        4196
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Vận Mệnh Thần Lực",
+      "dung": "Vận Mệnh Thần Vực",
+      "chuong": [
+        4176
+      ],
+      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Yêm Diệt Tinh Hỏa",
+      "dung": "Yên Diệt Tinh Hỏa",
+      "chuong": [
+        2926
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     }
