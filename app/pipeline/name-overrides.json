@@ -11421,14 +11421,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Cung Điện Thần Điện",
-      "dung": "Công Đức Thần Điện",
-      "chuong": [
-        1703
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Cuồng Ma",
       "dung": "Phong Ma",
       "chuong": [
@@ -11941,15 +11933,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Dao Quang Đế Phi",
-      "dung": "Diêu Quang Đế Phi",
-      "chuong": [
-        3240,
-        3241
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Di Lương Sơn",
       "dung": "Di Liên Sơn",
       "chuong": [
@@ -12338,14 +12321,6 @@
       "dung": "Hiên Viên Kích",
       "chuong": [
         4126
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
-      "sai": "Hiên Viên Thái Ngô",
-      "dung": "Hiên Viên Thái Hạo",
-      "chuong": [
-        4107
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -14857,17 +14832,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Lôi Thần Việt Sóc",
-      "dung": "Lôi Thần Việt Giáo",
-      "chuong": [
-        870,
-        872,
-        873,
-        874
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Lôi Vạn C",
       "dung": "Lôi Vạn Tuyệt",
       "chuong": [
@@ -16117,14 +16081,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Ngũ Thái Công Đức Bi",
-      "dung": "Ngũ Thải Công Đức Bia",
-      "chuong": [
-        1999
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Ngũ Thái Công Đức Thần Bi",
       "dung": "Ngũ Thải Công Đức Thần Bi",
       "chuong": [
@@ -16391,14 +16347,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Nhị Thiên Vương",
-      "dung": "Nhị Già Thiên Vương",
-      "chuong": [
-        4090
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Nhị Thập Chúc Thiên Đồ",
       "dung": "Nhị Thập Chư Thiên Đồ",
       "chuong": [
@@ -16418,7 +16366,9 @@
       "sai": "Nhị Thập Tứ Thư Thiên",
       "dung": "Nhị Thập Tứ Chư Thiên",
       "chuong": [
-        2908
+        2908,
+        4065,
+        4134
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -16869,14 +16819,6 @@
       "dung": "Tiêu Linh Long Hỏa",
       "chuong": [
         1258
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
-      "sai": "Phế Huyết Chú",
-      "dung": "Phong Huyết Chú",
-      "chuong": [
-        3665
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -17387,14 +17329,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Tham Vọng",
-      "dung": "Chân Vọng",
-      "chuong": [
-        2559
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Thanh Huyền Lược",
       "dung": "Thanh Huyền Các",
       "chuong": [
@@ -17423,15 +17357,6 @@
       "dung": "Thanh Long Khư Giới",
       "chuong": [
         1085
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
-      "sai": "Thanh Liễu Nha",
-      "dung": "Thanh Lão Nha",
-      "chuong": [
-        1619,
-        1664
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -19947,14 +19872,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Thập Mạch Kiếm Chỉ",
-      "dung": "Thập Mạch Kiếm Ba",
-      "chuong": [
-        1082
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Thập Nhãn Càn Khôn Trùng",
       "dung": "Thập Mục Càn Khôn Trùng",
       "chuong": [
@@ -20546,14 +20463,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Tinh Thành không gian truyền tống trận",
-      "dung": "Tinh Vực Không Gian Truyền Tống Trận",
-      "chuong": [
-        4142
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Tinh Thần điện",
       "dung": "Vẫn Tinh Thần Điện",
       "chuong": [
@@ -20840,14 +20749,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Trung Vực Kiếm Trủng",
-      "dung": "Trung Vực Kiếm Mộ",
-      "chuong": [
-        1962
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Trung Ưara Hoàng Thành",
       "dung": "Trung Ương Hoàng Thành",
       "chuong": [
@@ -20860,14 +20761,6 @@
       "dung": "Trung Ương Thần Điện",
       "chuong": [
         4157
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
-      "sai": "Truyền Tấn Quang Phù",
-      "dung": "Truyền Tin Quang Phù",
-      "chuong": [
-        1190
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -22390,14 +22283,6 @@
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
     {
-      "sai": "Tử Kim Phượng Thoa",
-      "dung": "Tử Kim Phượng Trâm",
-      "chuong": [
-        3162
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
       "sai": "Tử Lân Bí Vương Thú",
       "dung": "Tử Lân Bệ Vương Thú",
       "chuong": [
@@ -23895,14 +23780,6 @@
       "chuong": [
         3701,
         3704
-      ],
-      "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
-    },
-    {
-      "sai": "Yên Huyết Chú",
-      "dung": "Phong Huyết Chú",
-      "chuong": [
-        4157
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -25787,14 +25664,6 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Thái Vũ Đan",
-      "dung": "Quá Vũ Đan",
-      "chuong": [
-        259
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Kim Cương Thái Đẩu Quyền",
       "dung": "Kim Cương Thái Đấu Quyền",
       "chuong": [
@@ -25885,14 +25754,6 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Trung Xung Mạch Kiếm Ba",
-      "dung": "Trung Trùng Mạch Kiếm Ba",
-      "chuong": [
-        369
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Thái Hư Mạch Kiếm Bộ",
       "dung": "Thái Hư Mạch Kiếm Ba",
       "chuong": [
@@ -25941,14 +25802,6 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Xung Linh Thánh Mạch",
-      "dung": "Trùng Linh Thánh Mạch",
-      "chuong": [
-        432
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Phiên Thiên Phược Địa Tiểu Bá Vương",
       "dung": "Phiên Thiên Phúc Địa Tiểu Bá Vương",
       "chuong": [
@@ -25969,14 +25822,6 @@
       "dung": "Huyền Không Tông",
       "chuong": [
         455
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
-      "sai": "Huyết Thủ Đồ Phu",
-      "dung": "Huyết Thủ Đồ Tể",
-      "chuong": [
-        470
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -26184,7 +26029,8 @@
       "sai": "Phàn Tĩnh",
       "dung": "Phiền Tĩnh",
       "chuong": [
-        672
+        672,
+        673
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -26441,7 +26287,8 @@
       "sai": "Long Viêm Tửu",
       "dung": "Long Diễm Tửu",
       "chuong": [
-        1229
+        1229,
+        1230
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -26490,14 +26337,6 @@
       "dung": "Dạ Bắc Sát Tẫn Vương",
       "chuong": [
         1280
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
-      "sai": "Bạch Cốt Tế Đài",
-      "dung": "Bạch Cốt Tế Đàn",
-      "chuong": [
-        1284
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -26959,14 +26798,6 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Thiên Ma Bá Thương Đồ",
-      "dung": "Thiên Ma Phách Thương Đồ",
-      "chuong": [
-        2041
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Thiên Ma Thăng Long Tuần",
       "dung": "Thiên Ma Thăng Long Đồ",
       "chuong": [
@@ -27293,14 +27124,6 @@
       "dung": "Vẫn Tinh Thần",
       "chuong": [
         2326
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
-      "sai": "Không gian ngưng cố",
-      "dung": "Không gian ngưng kết",
-      "chuong": [
-        2341
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -27786,27 +27609,10 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Luyện Can Thi Pháp",
-      "dung": "Luyện Kiền Thi Pháp",
-      "chuong": [
-        2665
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Phù Linh Giới Vân Thật Bân Sư",
       "dung": "Phù Linh Giới Vân Chân Thượng Sư",
       "chuong": [
         2668
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
-      "sai": "Thần Nguyệt Than",
-      "dung": "Thần Nguyệt Bãi",
-      "chuong": [
-        2670,
-        2676
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -27931,7 +27737,8 @@
       "chuong": [
         2787,
         3458,
-        3919
+        3919,
+        4180
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -28043,6 +27850,7 @@
       "sai": "Thanh Lân Chân Quân",
       "dung": "Thanh Loan Chân Quân",
       "chuong": [
+        2945,
         2951
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
@@ -28290,14 +28098,6 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Dao Quang Đế",
-      "dung": "Diêu Quang Đế",
-      "chuong": [
-        3239
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Huyết M",
       "dung": "Huyết Ma",
       "chuong": [
@@ -28386,14 +28186,6 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Thủy Tổ Tế Đài",
-      "dung": "Thủy Tổ Tế Đàn",
-      "chuong": [
-        3343
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Thần Xuy Công Chúa",
       "dung": "Thần Ba Công Chúa",
       "chuong": [
@@ -28478,14 +28270,6 @@
       "dung": "Hồng Kha Thánh",
       "chuong": [
         3410
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
-      "sai": "Lôi Thần Tế Đài",
-      "dung": "Lôi Thần Tế Đàn",
-      "chuong": [
-        3439
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -28680,6 +28464,7 @@
       "sai": "Tư Đồ Hàm",
       "dung": "Tư Đà Hàm",
       "chuong": [
+        3714,
         3715
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
@@ -28862,14 +28647,6 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Lệ Ngọc Thánh Quả",
-      "dung": "Lịch Ngọc Thánh Quả",
-      "chuong": [
-        3985
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Mệt Pháp Nhất",
       "dung": "Diệt Pháp Nhất",
       "chuong": [
@@ -28929,14 +28706,6 @@
     {
       "sai": "Trừ Kỷ Phạn Tâm",
       "dung": "Trừ Kỷ Phạm Tâm",
-      "chuong": [
-        4015
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
-      "sai": "Thiên Nhụy giới",
-      "dung": "Thiên Nhị Giới",
       "chuong": [
         4015
       ],
@@ -29039,14 +28808,6 @@
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
     {
-      "sai": "Hậu Diệu",
-      "dung": "Hậu Thương Diệu",
-      "chuong": [
-        4103
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
       "sai": "Thái Cơ Lão Tộc Hoàng",
       "dung": "Thái Sơ Lão Tộc Hoàng",
       "chuong": [
@@ -29108,14 +28869,6 @@
       "chuong": [
         4139,
         4170
-      ],
-      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
-    },
-    {
-      "sai": "Kiếm Lăng Cổ",
-      "dung": "Kiếm Lăng Hằng Cổ",
-      "chuong": [
-        4141
       ],
       "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     },
@@ -29278,7 +29031,8 @@
       "sai": "Linh Sơ",
       "dung": "Linh Xu",
       "chuong": [
-        467
+        467,
+        2001
       ],
       "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
     },
@@ -29382,6 +29136,8 @@
       "sai": "Nhan Đan Thanh",
       "dung": "Nạp Lan Đan Thanh",
       "chuong": [
+        2197,
+        2698,
         3416
       ],
       "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
@@ -29422,7 +29178,8 @@
       "sai": "Lục Phương Tôn Giả Đỉnh",
       "dung": "Lục Phương Thiên Tôn Đỉnh",
       "chuong": [
-        2341
+        2341,
+        4025
       ],
       "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
     },
@@ -29591,14 +29348,6 @@
       "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
     },
     {
-      "sai": "Dao Quang",
-      "dung": "Diêu Quang",
-      "chuong": [
-        3239
-      ],
-      "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
-    },
-    {
       "sai": "Bách Tộc Vương Thành Hòa",
       "dung": "Bách Tộc Vương Thành",
       "chuong": [
@@ -29683,7 +29432,8 @@
       "sai": "Cốt Di Diêm La",
       "dung": "Cốt Diêm La",
       "chuong": [
-        3870
+        3870,
+        4064
       ],
       "ghi_chu": "duyet tay (Claude) tu danh sach xac minh LLM: dung xuat hien trong chuong ta + chuong mtc"
     },
@@ -29918,6 +29668,6085 @@
         2567
       ],
       "ghi_chu": "duyet tay (Claude) tu di_ban.py"
+    },
+    {
+      "sai": "Hàn Búa",
+      "dung": "Hàn Phủ",
+      "chuong": [
+        47
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Dao Tô",
+      "dung": "Diêu Tô",
+      "chuong": [
+        56
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Võ Mẫu",
+      "dung": "Võ Thị",
+      "chuong": [
+        88
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Võ Ấn Ký Hàn Băng",
+      "dung": "Hàn Băng Thần Võ Ấn Ký",
+      "chuong": [
+        99
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoa Lân",
+      "dung": "Hoa Liên",
+      "chuong": [
+        114,
+        117
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Mặc Long",
+      "dung": "Mặc Thanh Long",
+      "chuong": [
+        133
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trương Sách Cửu",
+      "dung": "Trương Thiếu Sơ",
+      "chuong": [
+        134
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thánh Tích Thư",
+      "dung": "Thánh Tích Thủ Trát",
+      "chuong": [
+        156
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Báo Đầu Huyết Bức Huyết",
+      "dung": "Báo Đầu Huyết Biên Bức",
+      "chuong": [
+        158
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phích Phong Toách Hồn Trận",
+      "dung": "Phong Liệt Đoạn Hồn Trận",
+      "chuong": [
+        174
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tịch Tư",
+      "dung": "Tử Thiến",
+      "chuong": [
+        174
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thường Tiêu Tư",
+      "dung": "Thường Thích Thích",
+      "chuong": [
+        214
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Xương Đàm Quận Chúa",
+      "dung": "Yên Trần Quận Chúa",
+      "chuong": [
+        227
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cực Cực",
+      "dung": "Địa Cực",
+      "chuong": [
+        245
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sao Trấn Linh",
+      "dung": "Trấn Linh Quận Chúa",
+      "chuong": [
+        253
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhị Cực",
+      "dung": "Địa Cực",
+      "chuong": [
+        266
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Long Tượng Nhược Bát Chưởng",
+      "dung": "Long Tượng Bàn Nhược Chưởng",
+      "chuong": [
+        269,
+        334
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Long Tượng Nhược Bàn Chưởng",
+      "dung": "Long Tượng Bàn Nhược Chưởng",
+      "chuong": [
+        275,
+        597
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thánh Vệ Viện",
+      "dung": "Thánh Viện",
+      "chuong": [
+        282
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hàn Sương Lung",
+      "dung": "Hàn Tưu",
+      "chuong": [
+        296
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kim Cung",
+      "dung": "Kim Xuyên",
+      "chuong": [
+        310
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thường Uy Tư",
+      "dung": "Thường Thích Thích",
+      "chuong": [
+        324
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đế Hối",
+      "dung": "Đế Nhất",
+      "chuong": [
+        327,
+        376
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nê Hỏa Linh Phả",
+      "dung": "Niết Hỏa Linh Ba",
+      "chuong": [
+        328
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Long Mộ",
+      "dung": "Long Phần",
+      "chuong": [
+        335,
+        1788
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Yến Mệnh Mất",
+      "dung": "Yến Tử Mệnh",
+      "chuong": [
+        337
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ma Thiên Lĩnh",
+      "dung": "Thiên Ma Lĩnh",
+      "chuong": [
+        343,
+        387
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nồi Nồi",
+      "dung": "Oa Oa",
+      "chuong": [
+        353,
+        1338,
+        2156
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lục Văn Kiệt",
+      "dung": "Lục Hàm",
+      "chuong": [
+        362
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Tư",
+      "dung": "Tư Thánh",
+      "chuong": [
+        431
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Long Lân Văn Bích Thủy Kiếm",
+      "dung": "Long Văn Bích Thủy Kiếm",
+      "chuong": [
+        475
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thánh Thượng",
+      "dung": "Thánh Viện",
+      "chuong": [
+        480
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Long Nhật Hỗn Độn Tháp",
+      "dung": "Thần Long Nhật Nguyệt Hỗn Độn Tháp",
+      "chuong": [
+        490
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Linh Hồng Đàn",
+      "dung": "Mộc Linh Hồng Thiền",
+      "chuong": [
+        492
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tô Long",
+      "dung": "Tuân Long",
+      "chuong": [
+        510
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoàng Thần Sứ Giả",
+      "dung": "Hoàng Thần Tinh Sứ",
+      "chuong": [
+        516
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Linh Khu",
+      "dung": "Linh Xu",
+      "chuong": [
+        547
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Mễ",
+      "dung": "Thanh Hòa",
+      "chuong": [
+        562
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nam Vũ Điền",
+      "dung": "Nam Quy Hải",
+      "chuong": [
+        581
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trận Tông",
+      "dung": "Từ Tông",
+      "chuong": [
+        589
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cô Hắc Phong Phí",
+      "dung": "Cô Ảnh Phong",
+      "chuong": [
+        612
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hứa Hồng",
+      "dung": "Từ Hồng",
+      "chuong": [
+        618
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Băng Phượng",
+      "dung": "Băng Hoàng",
+      "chuong": [
+        630,
+        3618
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Trì",
+      "dung": "Kiếm Các",
+      "chuong": [
+        633
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Hồi",
+      "dung": "Thái Nhất",
+      "chuong": [
+        679
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Y",
+      "dung": "Thái Nhất",
+      "chuong": [
+        686
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tụ Mầm",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        703
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Hư Không",
+      "dung": "Hư Không Kiếm",
+      "chuong": [
+        704
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Môn",
+      "dung": "Kiếm Các",
+      "chuong": [
+        704
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thú Thủếc",
+      "dung": "Thủ Thử",
+      "chuong": [
+        725
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cá Long",
+      "dung": "Ngư Long",
+      "chuong": [
+        727
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Tự",
+      "dung": "Kiếm Các",
+      "chuong": [
+        732
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Tế Mệnh",
+      "dung": "Kiếm Các",
+      "chuong": [
+        735
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thừa Mây Thánh Tăng",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        749
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trần Mông Nhi",
+      "dung": "Trần Lam",
+      "chuong": [
+        749
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Âm Dương Tông",
+      "dung": "Lưỡng Nghi Tông",
+      "chuong": [
+        754
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bài Thử",
+      "dung": "Thủ Thử",
+      "chuong": [
+        756
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Xương Trần",
+      "dung": "Yên Trần",
+      "chuong": [
+        772
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Lệnh",
+      "dung": "Kiếm Các",
+      "chuong": [
+        778
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trì Yểu",
+      "dung": "Trì Dao",
+      "chuong": [
+        786
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên V Văn Thánh Khí Phổ",
+      "dung": "Thiên Văn Thánh Khí Phổ",
+      "chuong": [
+        794
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Quỷ Mộ Lâm",
+      "dung": "Vẫn Thần Mộ Lâm",
+      "chuong": [
+        796
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mật Tịch Mộ Lâm",
+      "dung": "Vẫn Thần Mộ Lâm",
+      "chuong": [
+        803
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đồ Giả",
+      "dung": "Đồ Quyển",
+      "chuong": [
+        820
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Lân",
+      "dung": "Thanh Long",
+      "chuong": [
+        840
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thời Khang",
+      "dung": "Thời Gian",
+      "chuong": [
+        871
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vạn Đạo Vân Hủy Diệt Kiếm",
+      "dung": "Thiên Văn Hủy Diệt Kình",
+      "chuong": [
+        881
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vương Cổ",
+      "dung": "Vương Hiệt",
+      "chuong": [
+        899
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đạo Kiếm",
+      "dung": "Thao Thiên Kiếm",
+      "chuong": [
+        918
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Minh Đạo",
+      "dung": "Minh Đế",
+      "chuong": [
+        931
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Tán Sĩ",
+      "dung": "Thiên Toán Thuật Sĩ",
+      "chuong": [
+        939
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lỗ Lan Châu",
+      "dung": "Khổng Lan Du",
+      "chuong": [
+        965
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chi Lăng Chi Đô",
+      "dung": "Tà Ác Chi Đô",
+      "chuong": [
+        983
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Truyền Thích Cổ Tộc",
+      "dung": "Cản Thi Cổ Tộc",
+      "chuong": [
+        1000
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Dao Cơ",
+      "dung": "Nghiêu Cơ",
+      "chuong": [
+        1001
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nơ Lan",
+      "dung": "Nạp Lan",
+      "chuong": [
+        1014
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Viêm Hồng Liệt Của",
+      "dung": "Diêm Hồng Liệt",
+      "chuong": [
+        1040
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thánh Bản Nguyên Linh",
+      "dung": "Thánh Nguyên Linh",
+      "chuong": [
+        1057
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoang Mãi Bí Cảnh",
+      "dung": "Man Hoang Bí Cảnh",
+      "chuong": [
+        1069
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bùn Sa",
+      "dung": "Nê Sa",
+      "chuong": [
+        1076
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thắng Ô Mạc",
+      "dung": "Doanh Cách Mã Sa Mạc",
+      "chuong": [
+        1080
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Loan Phượng Thần Ấn Tốc Độ",
+      "dung": "Loan Phượng Thần Ấn Tật Tốc",
+      "chuong": [
+        1082
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Hí",
+      "dung": "Huyết Nghĩ",
+      "chuong": [
+        1099
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Huyết",
+      "dung": "Huyết Nghĩ",
+      "chuong": [
+        1102
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kình tộc",
+      "dung": "Côn tộc",
+      "chuong": [
+        1122
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tâm Viêm",
+      "dung": "Diễm Tâm",
+      "chuong": [
+        1126
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hỏa Tâm",
+      "dung": "Diễm Tâm",
+      "chuong": [
+        1128
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chu Thánh",
+      "dung": "Chuẩn Thánh",
+      "chuong": [
+        1136,
+        1147
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cổ Trung",
+      "dung": "Trung Cổ",
+      "chuong": [
+        1136
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mạch Sơn",
+      "dung": "Mạch Nhiễm",
+      "chuong": [
+        1143
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tử Vương",
+      "dung": "Vương Hoàn Chân",
+      "chuong": [
+        1148
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đồ Cốn",
+      "dung": "Đồ Quyển",
+      "chuong": [
+        1168
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hùng Nguyên Bản Thánh",
+      "dung": "Hồng Nguyên Thánh Giả",
+      "chuong": [
+        1181
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nguyên Giao",
+      "dung": "Nguyên Quy",
+      "chuong": [
+        1193
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Hạ Thiên",
+      "dung": "Hoàn Vũ Thiên",
+      "chuong": [
+        1195
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Tận Sâu Thần",
+      "dung": "Vô Tận Thâm Uyên",
+      "chuong": [
+        1207
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tửu Cuồng",
+      "dung": "Tửu Phong Tử",
+      "chuong": [
+        1237,
+        1283
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Niên Lệnh",
+      "dung": "Tuế Hàn",
+      "chuong": [
+        1243
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đế Giả",
+      "dung": "Đế Nhất",
+      "chuong": [
+        1245
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoang Man Bí Cảnh",
+      "dung": "Man Hoang Bí Cảnh",
+      "chuong": [
+        1283
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khai Thiên",
+      "dung": "Tề Thiên",
+      "chuong": [
+        1298
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyền Huyết Tướng",
+      "dung": "Tiền Huyết Thánh",
+      "chuong": [
+        1312
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêu gia",
+      "dung": "Nghiêu gia",
+      "chuong": [
+        1314
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thánh Viện Bắc Vực",
+      "dung": "Bắc Vực Thánh Nguyên",
+      "chuong": [
+        1316
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tiên Ki Hướng",
+      "dung": "Tiên Cơ Sơn",
+      "chuong": [
+        1324
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Minh Lân Vân Công Hội",
+      "dung": "Minh Văn Công Hội",
+      "chuong": [
+        1351
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sở Tưởng Nhớ",
+      "dung": "Sở Tư Viễn",
+      "chuong": [
+        1351
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thu Uyên",
+      "dung": "Thu Vũ",
+      "chuong": [
+        1371
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chiến Thấu Thiên Vương",
+      "dung": "Đấu Chiến Thiên Vương",
+      "chuong": [
+        1375
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ô Thần Thụ",
+      "dung": "Ngô Đồng Thần Thụ",
+      "chuong": [
+        1377
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tịnh Lược",
+      "dung": "Tịnh Diệt",
+      "chuong": [
+        1378
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Bảy",
+      "dung": "Kiếm Thất",
+      "chuong": [
+        1388
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lược Sa",
+      "dung": "La Sa",
+      "chuong": [
+        1462
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Điên Ma",
+      "dung": "Phong Ma",
+      "chuong": [
+        1485
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lạp Hộ",
+      "dung": "Liệp Hộ",
+      "chuong": [
+        1492
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ô Đồng",
+      "dung": "Ngô Đồng",
+      "chuong": [
+        1522
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vũ Thu",
+      "dung": "Thu Vũ",
+      "chuong": [
+        1522
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Trâu",
+      "dung": "Thiên Xu",
+      "chuong": [
+        1523
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tinh Thần Công Đức",
+      "dung": "Công Đức Tinh",
+      "chuong": [
+        1528
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lĩnh Mịch",
+      "dung": "Linh Mật",
+      "chuong": [
+        1539
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trúc Dao",
+      "dung": "Trì Dao",
+      "chuong": [
+        1542
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Miêu",
+      "dung": "Thiên Mạc",
+      "chuong": [
+        1550
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Trúc",
+      "dung": "Thiên Xu",
+      "chuong": [
+        1550,
+        1553
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Miểu",
+      "dung": "Thiên Mạc",
+      "chuong": [
+        1553
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bạch Mãng",
+      "dung": "Bạch Nhiêm",
+      "chuong": [
+        1563
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bạch Trăn",
+      "dung": "Bạch Nhiêm",
+      "chuong": [
+        1570
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bất Hình Bất Tung Thập Lục Biến",
+      "dung": "Vô Hình Vô Tướng Tam Thập Lục Biến",
+      "chuong": [
+        1595
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bạch Cù",
+      "dung": "Bạch Nhiêm",
+      "chuong": [
+        1600
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Y Vương",
+      "dung": "Dị Vương",
+      "chuong": [
+        1600
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tống Sái",
+      "dung": "Tống Tinh",
+      "chuong": [
+        1607
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hỏa Vương",
+      "dung": "Diễm Vương",
+      "chuong": [
+        1621
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hải Chân Lý",
+      "dung": "Chân Lý Chi Hải",
+      "chuong": [
+        1624
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kim Phùng",
+      "dung": "Kim Bằng",
+      "chuong": [
+        1625
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhất Thẳng",
+      "dung": "Nhất Thụ",
+      "chuong": [
+        1630
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chân Vực",
+      "dung": "Chân Lý Thiên Vực",
+      "chuong": [
+        1637
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chân Hải",
+      "dung": "Chân Lý Chi Hải",
+      "chuong": [
+        1638
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Hứa Tinh Nữ",
+      "dung": "Thiên Tinh Thiên Nữ",
+      "chuong": [
+        1643
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trượng Hoàng Cốt",
+      "dung": "Dịch Hoàng Cốt Trượng",
+      "chuong": [
+        1659
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ánh Phật",
+      "dung": "Phật Quang",
+      "chuong": [
+        1670
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phổ Thốt",
+      "dung": "Phổ Thiện",
+      "chuong": [
+        1679
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Nữ Thiên Sao",
+      "dung": "Thiên Tinh Thiên Nữ",
+      "chuong": [
+        1691
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cừu Khốt",
+      "dung": "Cừu Cốt",
+      "chuong": [
+        1696
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trinh Lý",
+      "dung": "Chân Lý",
+      "chuong": [
+        1705
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phong Văn",
+      "dung": "Phong Nham",
+      "chuong": [
+        1715
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đệ Nhất Sĩ Giả",
+      "dung": "Đệ Nhất Tử Sứ",
+      "chuong": [
+        1718
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Điện Tử Vong",
+      "dung": "Tử Thần Điện",
+      "chuong": [
+        1732,
+        3857
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Long Sưa",
+      "dung": "Long Xà",
+      "chuong": [
+        1749
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tốc Nha",
+      "dung": "Tấn Nha",
+      "chuong": [
+        1765
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tăng Ngự",
+      "dung": "Triển Ngự",
+      "chuong": [
+        1766
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trì Lỗ Dao",
+      "dung": "Trì Khổng Nhạc",
+      "chuong": [
+        1766
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thánh Vương Thiên Đình Giới",
+      "dung": "Thiên Đường Giới Thánh Vương",
+      "chuong": [
+        1783
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Chúc",
+      "dung": "Thiên Sơ",
+      "chuong": [
+        1812
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chu Giáp",
+      "dung": "Chu Hạp",
+      "chuong": [
+        1813
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lan Doanh",
+      "dung": "Lan Du",
+      "chuong": [
+        1825
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Minh Tháp",
+      "dung": "Minh Đường",
+      "chuong": [
+        1828
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vũ Khúc",
+      "dung": "Vũ Trụ Hư Không Lệ",
+      "chuong": [
+        1831
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tai Khương Vân Trùng",
+      "dung": "Khương Vân Xung",
+      "chuong": [
+        1833
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Lăng Sơn Tiên Sinh",
+      "dung": "Thần Nhai Tiên Sinh",
+      "chuong": [
+        1841
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cốc Cốc",
+      "dung": "Oa Oa",
+      "chuong": [
+        1850
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thôn Tượng Thỏ Cốc Cốc",
+      "dung": "Thôn Tượng Thỏ Oa Oa",
+      "chuong": [
+        1850
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Yểm",
+      "dung": "Thần Diễm",
+      "chuong": [
+        1887
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Hữu",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        1894
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Đô Kiếm Đài",
+      "dung": "Thiên Địa Kỳ Đài",
+      "chuong": [
+        1899
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mục Tươi Nam",
+      "dung": "Hạng Sở Nam",
+      "chuong": [
+        1912
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Giới Tổ Linh",
+      "dung": "Tổ Linh Giới",
+      "chuong": [
+        1929
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mân Cô",
+      "dung": "Minh Cô",
+      "chuong": [
+        1944
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Quyển Tiểu Thiên Địa",
+      "dung": "Quy Tắc Tiểu Thiên Địa",
+      "chuong": [
+        1950
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Quyển Đại Thiên Địa",
+      "dung": "Quy Tắc Đại Thiên Địa",
+      "chuong": [
+        1950,
+        2004
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thừa Diêm Thánh Tăng",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        1973
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trương Vạn Cổ",
+      "dung": "Trương Nhược Trần",
+      "chuong": [
+        1976
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Không Gian Bí Điển",
+      "dung": "Thời Không Bí Điển",
+      "chuong": [
+        1990
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhã Á",
+      "dung": "Thụy Á",
+      "chuong": [
+        1991
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cần Hổ",
+      "dung": "Thần Hổ",
+      "chuong": [
+        1998
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lưới Thần",
+      "dung": "La Thần",
+      "chuong": [
+        2021
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cốc Vô Ưu",
+      "dung": "Mạc Ưu Cốc",
+      "chuong": [
+        2026
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hứa Cật",
+      "dung": "Hứa Hiệt",
+      "chuong": [
+        2026
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cốc Mộ Mưu",
+      "dung": "Mạc Ưu Cốc",
+      "chuong": [
+        2034
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đằng Lệ Bĩu",
+      "dung": "Tả Lệ",
+      "chuong": [
+        2041
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kim Uyển",
+      "dung": "Kim Vũ",
+      "chuong": [
+        2049
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trấn V Văn Thạch",
+      "dung": "Trấn Văn Thạch",
+      "chuong": [
+        2071
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bộ Thiên Ma Thôn",
+      "dung": "Thiên Ma Thôn Thần Đồ",
+      "chuong": [
+        2072
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Hỏa",
+      "dung": "Thái Sơ",
+      "chuong": [
+        2080
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Mê Sát Tăng",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        2080
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bộ Thần Long",
+      "dung": "Thần Long Ngân Khải",
+      "chuong": [
+        2085
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Điện Long Thần",
+      "dung": "Long Thần Điện",
+      "chuong": [
+        2087
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chết Thiện",
+      "dung": "Tử Thiện",
+      "chuong": [
+        2097
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bất Tử Thôi",
+      "dung": "Tử Bất Hưu",
+      "chuong": [
+        2111
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Minh Điện Thất Huyết Sát",
+      "dung": "Minh Điện Thất Tuyệt Sát Thần",
+      "chuong": [
+        2113
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nạp Lan Sử Thư",
+      "dung": "Nạp Lan Đan Thanh",
+      "chuong": [
+        2123,
+        2638
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "La Sách",
+      "dung": "La Sát",
+      "chuong": [
+        2133
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thánh Hợp",
+      "dung": "Thánh Hà",
+      "chuong": [
+        2144
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tử Vô Thần Điện",
+      "dung": "Tử Thần Điện",
+      "chuong": [
+        2144
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Yêu Thiên",
+      "dung": "Diệu Thiên",
+      "chuong": [
+        2152
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Không Sinh",
+      "dung": "Diêm Vô Thần",
+      "chuong": [
+        2160
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chu Trinh",
+      "dung": "Chu Chân",
+      "chuong": [
+        2162,
+        2412,
+        2455
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Sơn Trật Tự",
+      "dung": "Chân Lý Chi Sơn",
+      "chuong": [
+        2180
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Vương Binh Bộ",
+      "dung": "Binh Bộ Thiên Vương",
+      "chuong": [
+        2194
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thực Thần Dao Phay",
+      "dung": "Thực Thần Thái Đao",
+      "chuong": [
+        2194
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tăng Di Sư Thừa",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        2197
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hồng Huyền Ki Cơ",
+      "dung": "Hồng Huyền Cơ",
+      "chuong": [
+        2199
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Sức Phù Đạo Địa Sư",
+      "dung": "Tử Tộc Phù Đạo Địa Sư",
+      "chuong": [
+        2206
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tử V tộc",
+      "dung": "Tử Tộc",
+      "chuong": [
+        2206
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trung Vương Thành",
+      "dung": "Trung Ương Hoàng Thành",
+      "chuong": [
+        2212
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Vô Thăng Thánh Tăng",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        2218
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bách Kiêu",
+      "dung": "Bách Gia",
+      "chuong": [
+        2223
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hội Lạp Thiên",
+      "dung": "Thú Thiên Đại Yến",
+      "chuong": [
+        2226
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lạp Thiên",
+      "dung": "Thú Thiên",
+      "chuong": [
+        2226,
+        2448
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Vệ",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        2232
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trợ Thiên Đại Tán",
+      "dung": "Thú Thiên Đại Yến",
+      "chuong": [
+        2236
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bách Trách",
+      "dung": "Bách Gia",
+      "chuong": [
+        2250
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cách Thúy Thiên Đại Tán",
+      "dung": "Thú Thiên Đại Yến",
+      "chuong": [
+        2251
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hàn Hợp",
+      "dung": "Hàn Hiệt",
+      "chuong": [
+        2256
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hắc Ám Giới Ngục Phù",
+      "dung": "Hắc Ám Ngục Giới Phù",
+      "chuong": [
+        2256
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hắc Ám Giới Ngực Phù",
+      "dung": "Hắc Ám Ngục Giới Phù",
+      "chuong": [
+        2256
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bào Hoàng",
+      "dung": "Bối Hoàng",
+      "chuong": [
+        2258
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Hồi",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        3380
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hải Dương Thời Gian",
+      "dung": "Thời Gian Chi Hải",
+      "chuong": [
+        2261
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đan Sĩ",
+      "dung": "Đan Thị",
+      "chuong": [
+        2288
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sưu Thiên",
+      "dung": "Thú Thiên",
+      "chuong": [
+        2292
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sát Sinh Cốt Quả Cầm",
+      "dung": "Sát Sinh Quát Cốt Kiếm",
+      "chuong": [
+        2295
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phúc Lộc Hào Đại Tế Sĩ",
+      "dung": "Phúc Lộc Hắc Bào Đại Tế Ti",
+      "chuong": [
+        2296
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đại Yến Sử Thiên",
+      "dung": "Thú Thiên Đại Yến",
+      "chuong": [
+        2298
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lược Thiên Hành",
+      "dung": "La Sinh Thiên",
+      "chuong": [
+        2305
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phong Sát",
+      "dung": "Phong Hậu",
+      "chuong": [
+        2305
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sát Thiên",
+      "dung": "Thú Thiên",
+      "chuong": [
+        2306
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tộc Thạch",
+      "dung": "Thạch Tộc",
+      "chuong": [
+        2306
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sợ Trời Chi Chiến",
+      "dung": "Thú Thiên Chi Chiến",
+      "chuong": [
+        2310
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tuyệt Thần Tôn",
+      "dung": "Huyết Tuyệt Chiến Thần",
+      "chuong": [
+        3059
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cung Bính Mộc Thần",
+      "dung": "Băng Mộc Thần Cung",
+      "chuong": [
+        2321
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hồng Phấn Đâu Lâu",
+      "dung": "Yên Hồng Đại Thánh",
+      "chuong": [
+        2323
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hồng Phấn Đại Thánh",
+      "dung": "Yên Hồng Đại Thánh",
+      "chuong": [
+        2323
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Tiên",
+      "dung": "Thiên Đình",
+      "chuong": [
+        2326
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "La Nghiễn",
+      "dung": "La Diễn",
+      "chuong": [
+        2330
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trợ Thiên Chi Tướng",
+      "dung": "Thú Thiên Chi Chiến",
+      "chuong": [
+        2330
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Mệnh",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        2333
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hắc Xinh",
+      "dung": "Ám Hắc Tinh",
+      "chuong": [
+        2334
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sĩ Đế",
+      "dung": "Ly Đế",
+      "chuong": [
+        2334
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lục Phương Tôn Chủ Đỉnh",
+      "dung": "Lục Phương Thiên Tôn Đỉnh",
+      "chuong": [
+        2336,
+        3441,
+        3444
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhân Lạc",
+      "dung": "Diêm La",
+      "chuong": [
+        2341
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sát Thiên Trận Chiến",
+      "dung": "Thú Thiên Chiến Trường",
+      "chuong": [
+        2347
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Mộc Sâm",
+      "dung": "Thần Mộc Chi Tâm",
+      "chuong": [
+        2351
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ngũ Phật",
+      "dung": "Thụy Phật",
+      "chuong": [
+        2362
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phong Tiêu",
+      "dung": "Phong Hậu",
+      "chuong": [
+        2362
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đại Bằng Cân Phù",
+      "dung": "Đại Côn Bằng Phù",
+      "chuong": [
+        2364
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bổn Tộc Sinh",
+      "dung": "Bản Tộc",
+      "chuong": [
+        2366
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhược Thánh",
+      "dung": "Nhược Trần Đại Thánh",
+      "chuong": [
+        2368
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bát Thập Cửu Biến Vô Hình Vô Tướng",
+      "dung": "Vô Hình Vô Tướng Tam Thập Lục Biến",
+      "chuong": [
+        2371
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trăm Xiêm Cảnh",
+      "dung": "Bách Gia Cảnh",
+      "chuong": [
+        2371
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hồng Phô Cốt Lâu",
+      "dung": "Phấn Hồng Khô Lâu",
+      "chuong": [
+        2375
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Xuy Đế",
+      "dung": "Ly Đế",
+      "chuong": [
+        2375,
+        2403
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thận Thiên Chi Trận",
+      "dung": "Thú Thiên Chi Chiến",
+      "chuong": [
+        2381
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Si Đế",
+      "dung": "Ly Đế",
+      "chuong": [
+        2383
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hồng Phấn Đầu Lưu",
+      "dung": "Phấn Hồng Khô Lâu",
+      "chuong": [
+        2390
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Vỏi",
+      "dung": "Thiên Vấn",
+      "chuong": [
+        2395
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bách Khiêu Cảnh Đại Mãn Quán",
+      "dung": "Bách Gia Cảnh Đại Viên Mãn",
+      "chuong": [
+        2401
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Minh giới",
+      "dung": "Địa Ngục Giới",
+      "chuong": [
+        2401
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bách Cương",
+      "dung": "Bách Gia",
+      "chuong": [
+        2405
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hết Hy Chú",
+      "dung": "Tử Tâm Chú",
+      "chuong": [
+        2405
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lăng Tiêu Tố Như",
+      "dung": "La Sinh Thiên",
+      "chuong": [
+        2405
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chi Thú",
+      "dung": "Ly Thú",
+      "chuong": [
+        2408
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hạ Hựu",
+      "dung": "Hạ Du",
+      "chuong": [
+        2417
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Á Thần",
+      "dung": "Bán Thần",
+      "chuong": [
+        2419
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Dùng Bách Kiếp Cảnh",
+      "dung": "Bách Gia Cảnh",
+      "chuong": [
+        2420
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sự Thiên",
+      "dung": "Thú Thiên",
+      "chuong": [
+        2421
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Mễu",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        2424
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phù Ti Tương Nữ",
+      "dung": "Phù Tương Nữ",
+      "chuong": [
+        2424,
+        2491
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kỳ Cổ",
+      "dung": "Việt Cổ",
+      "chuong": [
+        2425
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Long Trọng Thánh",
+      "dung": "Thanh Thịnh Đại Thánh",
+      "chuong": [
+        2425
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lưới Lục tộc",
+      "dung": "Tu La Tộc",
+      "chuong": [
+        2425
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đại Thánh Địa Giới",
+      "dung": "Địa Ngục Giới Đại Thánh",
+      "chuong": [
+        2430
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nguyên Sần",
+      "dung": "Nguyên Thần",
+      "chuong": [
+        2432
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lãnh Trang Thành Vực",
+      "dung": "Hàn Hiệt Thành Vực",
+      "chuong": [
+        2436
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tang Hỏa Tử",
+      "dung": "Thương Bạch Tử",
+      "chuong": [
+        2436
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bách Giết",
+      "dung": "Bách Gia",
+      "chuong": [
+        2437
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Vô Sư Thánh",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        2439
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tài Quyết Ty Tư",
+      "dung": "Tài Quyết Ti",
+      "chuong": [
+        2444
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Võ Tiêu",
+      "dung": "La Sinh Thiên",
+      "chuong": [
+        2447
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Súy Thiên",
+      "dung": "Thú Thiên",
+      "chuong": [
+        2450
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Áo Lạnh",
+      "dung": "Diêm Hàn Y",
+      "chuong": [
+        2461
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "La Tầm Sinh",
+      "dung": "La Sinh Thiên",
+      "chuong": [
+        2461
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tái Nhược Tử",
+      "dung": "Thương Bạch Tử",
+      "chuong": [
+        2461
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hắc Ám Thiên Kiêm",
+      "dung": "Hắc Ám Thiên Cơ Tán",
+      "chuong": [
+        2472
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Túc Mộc",
+      "dung": "Tầm Mộc",
+      "chuong": [
+        2476
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trì Lỗ Vấn",
+      "dung": "Trì Khổng Nhạc",
+      "chuong": [
+        2477
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bất Thượng Pháp Thân",
+      "dung": "Vô Thượng Pháp Thể",
+      "chuong": [
+        2478
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vân Môn",
+      "dung": "Vân Võ",
+      "chuong": [
+        2485
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mạn Nông",
+      "dung": "Mạn Mạn",
+      "chuong": [
+        2488
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Nữ Thập Hợp",
+      "dung": "Thần Nữ Thập Nhị Phường",
+      "chuong": [
+        2493
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chu Tôn Tướng Thánh",
+      "dung": "Chuẩn Chí Tôn Thánh",
+      "chuong": [
+        2496
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ô Kim Chiến Trụ Thiên",
+      "dung": "Ô Kim Chiến Thiên Trụ",
+      "chuong": [
+        2503
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ngô Vân",
+      "dung": "Áo Vân",
+      "chuong": [
+        2504
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nham Lô",
+      "dung": "Diêm La",
+      "chuong": [
+        2505
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Hưng",
+      "dung": "Diêm Dục",
+      "chuong": [
+        2509
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tiếptên Thần Mộc",
+      "dung": "Tiếp Thiên Thần Mộc",
+      "chuong": [
+        2516
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vân Ni Tự Tổ",
+      "dung": "La Tổ Vân Sơn",
+      "chuong": [
+        2519
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thốn Phương",
+      "dung": "Phương Thốn",
+      "chuong": [
+        2519
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vân Ni Tự Tổ Vùng",
+      "dung": "La Tổ Vân Sơn",
+      "chuong": [
+        2519
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nguyên Thù",
+      "dung": "Nguyên Xu",
+      "chuong": [
+        2523
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Giả Trung Ương Đế Quốc",
+      "dung": "Trì Thanh Trung Ương Đế Quốc",
+      "chuong": [
+        2529
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Càn Khôn Thần Mộc Tu Sĩ",
+      "dung": "Càn Khôn Thần Mộc Đồ",
+      "chuong": [
+        2531
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tỉn Không",
+      "dung": "Thời Không",
+      "chuong": [
+        2531
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trăm Cùm Cảnh",
+      "dung": "Bách Gia Cảnh",
+      "chuong": [
+        2535
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sư Tử Tuyên Thị",
+      "dung": "Nghê Tuyên Thị",
+      "chuong": [
+        2535
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tử Thảy Lão Nhân",
+      "dung": "Thất Thủ Lão Nhân",
+      "chuong": [
+        2535
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm La Thánh Tăng",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        2539
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Viêm Thần Chân Định",
+      "dung": "Diễm Thần Thối",
+      "chuong": [
+        2539
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Hộc",
+      "dung": "Diêm Dục",
+      "chuong": [
+        2546,
+        2707,
+        3131
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Điện Tử Sinh",
+      "dung": "Tử Thần Điện",
+      "chuong": [
+        2547
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trăm Cương Cảnh",
+      "dung": "Bách Gia Cảnh",
+      "chuong": [
+        2555
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Mãng",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        2573
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Vô Uyên",
+      "dung": "Diêm Dục",
+      "chuong": [
+        2588
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nguyên Phù",
+      "dung": "Nguyên Thiên Mạch",
+      "chuong": [
+        2588
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Sói",
+      "dung": "Huyết Lang",
+      "chuong": [
+        2592
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Điện Tử Thần",
+      "dung": "Tử Thần Điện",
+      "chuong": [
+        2539,
+        2595
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đo Đoán",
+      "dung": "Đoán Lăng Phong",
+      "chuong": [
+        2597
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thác Mạch",
+      "dung": "Thiên Mạch",
+      "chuong": [
+        2598
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Sầu",
+      "dung": "Địa Ngục",
+      "chuong": [
+        2623
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bách Trí",
+      "dung": "Bách Si",
+      "chuong": [
+        2628
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "La Thù",
+      "dung": "La Sa",
+      "chuong": [
+        2630
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Mơ",
+      "dung": "Thanh Mặc",
+      "chuong": [
+        2637
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đại Thánh Lược Thần",
+      "dung": "La Thần Đại Thánh",
+      "chuong": [
+        2638
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhalãn Mịch",
+      "dung": "Nạp Lan Mịch",
+      "chuong": [
+        2642
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Cốt",
+      "dung": "Phụ Cốt",
+      "chuong": [
+        2649
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Hư",
+      "dung": "Thiên Sơ",
+      "chuong": [
+        2662
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thên Nữ Thiên Tinh",
+      "dung": "Thiên Tinh Thiên Nữ",
+      "chuong": [
+        2665
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ngư Không Nghi",
+      "dung": "Ngư Phi Ngã",
+      "chuong": [
+        2673
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ngô Việt",
+      "dung": "Ngô Duyệt",
+      "chuong": [
+        2676
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nguồn Gốc Bát Pháp",
+      "dung": "Khởi Nguyên Bát Pháp",
+      "chuong": [
+        2692
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Hạt",
+      "dung": "Địa Ngục",
+      "chuong": [
+        2697
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Thượng Thần Tôn",
+      "dung": "Tử Vong Thần Tôn",
+      "chuong": [
+        2702
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thượng Thiên Chi Trận",
+      "dung": "Thú Thiên Chi Chiến",
+      "chuong": [
+        2706
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lược Ảnh Đại Đế",
+      "dung": "La Diễn Đại Đế",
+      "chuong": [
+        2711
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trận Thúy Thiên Chi Chiến",
+      "dung": "Thú Thiên Chi Chiến",
+      "chuong": [
+        2712
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Chi Bán",
+      "dung": "Bán Thần Chi Thần",
+      "chuong": [
+        2717
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tử Sơ Thần Điện",
+      "dung": "Tử Thần Điện",
+      "chuong": [
+        2722
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Sược",
+      "dung": "Địa Ngục",
+      "chuong": [
+        2725
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Quả Thúy Lam",
+      "dung": "Thúy Lãm Quả",
+      "chuong": [
+        2737
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bổn Trực",
+      "dung": "Bàn Nhược",
+      "chuong": [
+        2771
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nam Sáu",
+      "dung": "Nam Thánh",
+      "chuong": [
+        2771
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lù Cốt",
+      "dung": "Lam Cốt",
+      "chuong": [
+        2783
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Sầm",
+      "dung": "Tu Di",
+      "chuong": [
+        2788,
+        3076,
+        3807
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Vực Tinh Hải",
+      "dung": "Tuyết Vực Tinh Hải Thần Quân",
+      "chuong": [
+        2789
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Én Song Phi Đồ",
+      "dung": "Yến Tử Song Phi Đồ",
+      "chuong": [
+        2809
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ưu Đàm Bà Lô",
+      "dung": "Ưu Đàm Bà La Hoa",
+      "chuong": [
+        2823
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trì Khổng Lạc Đại Đế",
+      "dung": "La Diễn Đại Đế",
+      "chuong": [
+        2826
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Tảo Đảo Chủ",
+      "dung": "Vẫn Thần Đảo Chủ",
+      "chuong": [
+        2826
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Hủ",
+      "dung": "Thái Sơ",
+      "chuong": [
+        2832,
+        4028
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Sách Điện",
+      "dung": "Tử Thần Điện",
+      "chuong": [
+        2833
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trương Huyết",
+      "dung": "Trương Nhược Trần",
+      "chuong": [
+        2841
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Vô Thánh Sư",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        2841
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tể",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        2845
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Lược",
+      "dung": "Diêm La",
+      "chuong": [
+        2846
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trọng Uyên",
+      "dung": "Trầm Uyên",
+      "chuong": [
+        2846
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Tôn Thần Trụ",
+      "dung": "Thông Thiên Thần Trụ",
+      "chuong": [
+        2848
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sinh Tử Khư Thiên Nam",
+      "dung": "Thiên Nam Sinh Tử Khư",
+      "chuong": [
+        2850
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Trấn",
+      "dung": "La Diễn",
+      "chuong": [
+        2854
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Trấn Đại Đế",
+      "dung": "La Diễn Đại Đế",
+      "chuong": [
+        2854
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chư Tế",
+      "dung": "Chư Thiên",
+      "chuong": [
+        2855,
+        3686
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Xa Sinh",
+      "dung": "Mông Sinh",
+      "chuong": [
+        2868
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tinh Hoàn Văn Minh",
+      "dung": "Thiên Tinh Văn Minh",
+      "chuong": [
+        2872
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trì Lạc Hư",
+      "dung": "Trì Khổng Nhạc",
+      "chuong": [
+        2884
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sác giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        2889
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cổ Quạ",
+      "dung": "Cổ Nha",
+      "chuong": [
+        2895
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tử Mệnh",
+      "dung": "Tử Vong",
+      "chuong": [
+        2895
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cổ A",
+      "dung": "Cổ Nha",
+      "chuong": [
+        2896
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Giới Tôn Thần Thái Y",
+      "dung": "Giới Tôn Thải Y Thần",
+      "chuong": [
+        2904
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thành Thần Nữ",
+      "dung": "Vũ Thần Thần Miếu",
+      "chuong": [
+        2905
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cản Giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        2916
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tự Cố Tông",
+      "dung": "Ngũ Thanh Tông",
+      "chuong": [
+        2928
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Tự",
+      "dung": "Thái Chân",
+      "chuong": [
+        2933
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Cực",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        2934,
+        4028
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Huyết",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        2935
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vượng Lượng",
+      "dung": "Vô Lượng",
+      "chuong": [
+        2937
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ma Kiệt",
+      "dung": "Ma Tang",
+      "chuong": [
+        2940
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ma Hạt",
+      "dung": "Ma Yết",
+      "chuong": [
+        2942
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Tinh Liên Tư Quan Sảnh Đồ",
+      "dung": "Thiên Tinh Liên Châu Quan Tưởng Đồ",
+      "chuong": [
+        2953
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tinh Hoàn Tôn Giả",
+      "dung": "Tinh Hoàn Thiên Tôn",
+      "chuong": [
+        2953,
+        3177
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tinh Hoàn Tôn Giả Điện",
+      "dung": "Tinh Hoàn Thiên Tôn Điện",
+      "chuong": [
+        2953
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tôn Giả Hạo Nguyệt Đài",
+      "dung": "Thiên Tôn Hạo Nguyệt Đài",
+      "chuong": [
+        2953
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khuyết Thiên",
+      "dung": "Kình Thiên",
+      "chuong": [
+        2955
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Tê",
+      "dung": "Phượng Thải Dực",
+      "chuong": [
+        2972
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Vô Tăng Sư",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        2985
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Côn Thần Sơn Lưỡng Nghi Tông",
+      "dung": "Lưỡng Nghi Tông Cổ Thần Sơn",
+      "chuong": [
+        2989
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Lư",
+      "dung": "Kiếm Các",
+      "chuong": [
+        2991
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Âm Sáng",
+      "dung": "Âm Thương",
+      "chuong": [
+        3001
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Điện Chu Chân Lý thần điện",
+      "dung": "Chân Lý Thần Điện điện chủ",
+      "chuong": [
+        3003
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kiếm Tích Huyết",
+      "dung": "Tích Huyết Kiếm",
+      "chuong": [
+        3004
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thú Tôn",
+      "dung": "Thú Thiên",
+      "chuong": [
+        3008
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nữ Giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        3020
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ảnh Lân",
+      "dung": "Ảnh Liên",
+      "chuong": [
+        3028
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Dụ",
+      "dung": "Địa Ngục",
+      "chuong": [
+        3029
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khuynh Thiên",
+      "dung": "Kình Thiên",
+      "chuong": [
+        3033,
+        3904
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tốt",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        3034
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Mguỉ",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        3038
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mạc Lô",
+      "dung": "Mạc Bạc Sa",
+      "chuong": [
+        3041
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mạc Lô Cổ Thần",
+      "dung": "Mạc Bạc Sa Cổ Thần",
+      "chuong": [
+        3041
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Ban Đầu",
+      "dung": "Thiên Sơ",
+      "chuong": [
+        3041
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Ban Đầu Tiên Tử",
+      "dung": "Thiên Sơ Tiên Tử",
+      "chuong": [
+        3041
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bổn Tịch Thần Điện",
+      "dung": "Bất Tử Thần Điện",
+      "chuong": [
+        3043
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyền Ất",
+      "dung": "Huyền Nhất",
+      "chuong": [
+        3045
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đại Thù",
+      "dung": "Đại Đồ",
+      "chuong": [
+        3045
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tụ",
+      "dung": "Huyết Đồ",
+      "chuong": [
+        3048
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cân Cốt",
+      "dung": "Thiên Cốt",
+      "chuong": [
+        3054
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Thích",
+      "dung": "Thái Chân",
+      "chuong": [
+        3054
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hỏa Lợi",
+      "dung": "Hỏa Chủng",
+      "chuong": [
+        3057
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phong Húc",
+      "dung": "Phong Hề",
+      "chuong": [
+        3059
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khắp Thiên",
+      "dung": "Kình Thiên",
+      "chuong": [
+        3062
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phong Nguyệt",
+      "dung": "Phong Nham",
+      "chuong": [
+        3062
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Trực",
+      "dung": "Thái Chân",
+      "chuong": [
+        3066
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Hưng",
+      "dung": "Vô Ảnh",
+      "chuong": [
+        3066
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Hạc",
+      "dung": "Địa Ngục",
+      "chuong": [
+        3067
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tư",
+      "dung": "Huyết Đồ",
+      "chuong": [
+        3070
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khốc Thiên",
+      "dung": "Kình Thiên",
+      "chuong": [
+        3070
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mật La",
+      "dung": "Diêm La",
+      "chuong": [
+        3071
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Triệu Không Trì",
+      "dung": "Triệu Vô Diên",
+      "chuong": [
+        3074
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoa Mội",
+      "dung": "Hoa Ảnh",
+      "chuong": [
+        3076
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Lãnh",
+      "dung": "Thiên Mỗ",
+      "chuong": [
+        3076
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Mùi",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        3079
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Hối",
+      "dung": "Nhật Quy",
+      "chuong": [
+        3080
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tinh Vụ Đại Tam Giác",
+      "dung": "Hắc Ám Đại Tam Giác",
+      "chuong": [
+        3090
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phong Yến",
+      "dung": "Phong Hề",
+      "chuong": [
+        3091
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phô Hồng Cốt Lô",
+      "dung": "Phấn Hồng Khô Lâu",
+      "chuong": [
+        3091
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Giới",
+      "dung": "Hồn Giới",
+      "chuong": [
+        3092
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Chi Sơ",
+      "dung": "Tu Thần",
+      "chuong": [
+        3093
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thất Lạc Giả Vui Sướng Sân",
+      "dung": "Thất Lạc Giả Nhạc Viên",
+      "chuong": [
+        3101
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ảnh Nhật",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        3101
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Hươu",
+      "dung": "Thái Hư",
+      "chuong": [
+        3103
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thức Hứa Thần Vương",
+      "dung": "Dục Thần Vương",
+      "chuong": [
+        3116
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mục Tố",
+      "dung": "Mục Thác",
+      "chuong": [
+        3126,
+        3136
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Huyết",
+      "dung": "Huyết Đồ",
+      "chuong": [
+        3134
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thế Thiên Sư",
+      "dung": "Thiên Thiên Thần Sư",
+      "chuong": [
+        3139
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bì Nhân Đăng Lông",
+      "dung": "Nhân Bì Đăng Lung",
+      "chuong": [
+        3140
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tiết Lịch",
+      "dung": "Tiết Lý",
+      "chuong": [
+        3140
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Sư Thiên Thiên",
+      "dung": "Thiên Thiên Thần Sư",
+      "chuong": [
+        3142
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khải Thiên",
+      "dung": "Kình Thiên",
+      "chuong": [
+        3149
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Vẻ",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        3156
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đại Tử Thần Hoàng Địa Ngục Giới",
+      "dung": "Đại Đồ Chiến Thần Hoàng Địa Ngục Giới",
+      "chuong": [
+        3167
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoàng Ngạo Ngược",
+      "dung": "Hoàng Bạt Hỗ",
+      "chuong": [
+        3169
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lưới Tầm Tung",
+      "dung": "La Sinh Thiên",
+      "chuong": [
+        3169
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chín Ngày",
+      "dung": "Cửu Thiên",
+      "chuong": [
+        3174
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chữ Vạn Thanh Long",
+      "dung": "Vạn Tự Thanh Long",
+      "chuong": [
+        3174
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Chước",
+      "dung": "Thiên Sơ",
+      "chuong": [
+        3175
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ly Mộ",
+      "dung": "Ly Mạc",
+      "chuong": [
+        3177,
+        3350
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "A Di Thất Điển Kinh",
+      "dung": "A Di Lặc Kinh",
+      "chuong": [
+        3185
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nguyên Tôn",
+      "dung": "Nguyên Trần",
+      "chuong": [
+        3188
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Khải",
+      "dung": "Thiên Thiên",
+      "chuong": [
+        3192
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoang Tự",
+      "dung": "Hoang Thiên",
+      "chuong": [
+        3193
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phong Tịch",
+      "dung": "Phong Hề",
+      "chuong": [
+        3193
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Phàm",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        3207
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Vân Điện",
+      "dung": "Thanh Thương Thần Điện",
+      "chuong": [
+        3234
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trương Thiên Đế",
+      "dung": "Trung Ương Quỷ Đế",
+      "chuong": [
+        3234
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ma Đỉnh",
+      "dung": "Địa Đỉnh",
+      "chuong": [
+        3244
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phá Hư",
+      "dung": "Thái Hư",
+      "chuong": [
+        3244
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Xích Thường Tiến",
+      "dung": "Xích Xá La",
+      "chuong": [
+        3245
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đỉnh Địa",
+      "dung": "Địa Đỉnh",
+      "chuong": [
+        3249,
+        3413
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thần Hỏa Giáp",
+      "dung": "Hỏa Thần Khải Giáp",
+      "chuong": [
+        3254
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vực Chủ Thần Đảo",
+      "dung": "Vẫn Thần Đảo Chủ",
+      "chuong": [
+        3263
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyền Huyết",
+      "dung": "Huyền Nhất",
+      "chuong": [
+        3270
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Thường",
+      "dung": "Thiên Sơ",
+      "chuong": [
+        3282
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Tế",
+      "dung": "Phượng Thiên",
+      "chuong": [
+        3284
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lượng Kỳ",
+      "dung": "Lượng Cơ",
+      "chuong": [
+        3293
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mộ Thác",
+      "dung": "Mục Thác",
+      "chuong": [
+        3295,
+        3378
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tâm Thừng",
+      "dung": "Tâm Đình",
+      "chuong": [
+        3308
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tinh Hải Điếu Ngư Giả",
+      "dung": "Tinh Hải Thùy Điếu Giả",
+      "chuong": [
+        3312
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hành Thừa Thánh Tăng",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        3323
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Diêm",
+      "dung": "Nhật Quy",
+      "chuong": [
+        3323
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đế Đỉnh",
+      "dung": "Địa Đỉnh",
+      "chuong": [
+        3323
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mê Thiên",
+      "dung": "Di Thiên",
+      "chuong": [
+        3328,
+        3360
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bắc Trưng",
+      "dung": "Bắc Chinh",
+      "chuong": [
+        3341
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hàng Bắc Trạch Hành",
+      "dung": "Khứ Thời Bắc Trạch Du",
+      "chuong": [
+        3345
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cốt Hải Roy",
+      "dung": "La Y Cốt Hải",
+      "chuong": [
+        3352
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Càn Chân",
+      "dung": "Huân Chân",
+      "chuong": [
+        3359
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Luy",
+      "dung": "Vô Nguyệt",
+      "chuong": [
+        3361
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Xin Giới",
+      "dung": "Sắt Giới Vương",
+      "chuong": [
+        3366
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Điện Chủ Thần Điện",
+      "dung": "Tử Thần Điện Điện Chủ",
+      "chuong": [
+        3376
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Uyên Trầm",
+      "dung": "Trầm Uyên",
+      "chuong": [
+        3380
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Hợp",
+      "dung": "Thái Ất",
+      "chuong": [
+        3381
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bùn Máu Thành",
+      "dung": "Huyết Nê Thành",
+      "chuong": [
+        3383
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Táng Kim Bạch Thân Hổ",
+      "dung": "Táng Kim Bạch Hổ",
+      "chuong": [
+        3383
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Mguội",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        3390
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Minh Đỉnh",
+      "dung": "Địa Đỉnh",
+      "chuong": [
+        3395
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Dẫn tộc",
+      "dung": "Diễn Tộc",
+      "chuong": [
+        3397
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thượng Tố",
+      "dung": "Thái Thượng",
+      "chuong": [
+        3402
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Trinh",
+      "dung": "Thanh Thiến",
+      "chuong": [
+        3411
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đông Phương Công Minh",
+      "dung": "Triệu Công Minh",
+      "chuong": [
+        3425
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khắp Thương",
+      "dung": "Kình Thương",
+      "chuong": [
+        3427
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Long Thổ",
+      "dung": "Long Chủ",
+      "chuong": [
+        3431
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trợ Hậu",
+      "dung": "Chu Hậu",
+      "chuong": [
+        3437
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lục Phương Tôn Thiên Đỉnh",
+      "dung": "Lục Phương Thiên Tôn Đỉnh",
+      "chuong": [
+        3443,
+        3452,
+        3453,
+        3454
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phương Nam",
+      "dung": "Nam Phương",
+      "chuong": [
+        3456
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ngư Giao",
+      "dung": "Ngư Dao",
+      "chuong": [
+        3458
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Nữ Thiên Tinh Ngư Thần Tĩnh",
+      "dung": "Thiên Tinh Thiên Nữ Ngư Thần Tĩnh",
+      "chuong": [
+        3460
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tổ Địa Đông Vực",
+      "dung": "Đông Vực Tổ Địa",
+      "chuong": [
+        3460
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vu Mi Đà Đạo Tràng",
+      "dung": "Tu Di Đạo Tràng",
+      "chuong": [
+        3462
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thành Không Tử",
+      "dung": "Không Thành Tử",
+      "chuong": [
+        3463
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trì Sách Tiên",
+      "dung": "La Diễn Đại Đế",
+      "chuong": [
+        3463
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trì Sách Đại Đế",
+      "dung": "La Diễn Đại Đế",
+      "chuong": [
+        3463
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lăng Quyền Của",
+      "dung": "Lăng Quyền",
+      "chuong": [
+        3465
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "La Tịch",
+      "dung": "La Sa",
+      "chuong": [
+        3477
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoa Hủy Thương Cổ",
+      "dung": "Hoa Ảnh Thương Hiệt",
+      "chuong": [
+        3485
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chưởng Lược Thần Cung",
+      "dung": "Đại La Thần Cung",
+      "chuong": [
+        3491
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chưởng Lược Thần Ấn",
+      "dung": "Đại La Thần Ấn",
+      "chuong": [
+        3491
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Trần",
+      "dung": "Nhược Trần",
+      "chuong": [
+        3492
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "La Tội",
+      "dung": "La Sa",
+      "chuong": [
+        3512
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Mục",
+      "dung": "Vô Nguyệt",
+      "chuong": [
+        3533
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Hủ",
+      "dung": "Địa Ngục",
+      "chuong": [
+        3533,
+        3556,
+        3943
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mươi Chư Tên",
+      "dung": "Nhị Thập Chư Thiên",
+      "chuong": [
+        3566
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Phượng Xám",
+      "dung": "Phượng Thải Dực",
+      "chuong": [
+        3576
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cổ Lô Nữ Đế",
+      "dung": "Thiên Cốt Nữ Đế",
+      "chuong": [
+        3592
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trực Xích Câu Thần Trận",
+      "dung": "Chỉ Xích Tù Thần Trận",
+      "chuong": [
+        3599
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cổ Chi Nữ Đế",
+      "dung": "Thiên Cốt Nữ Đế",
+      "chuong": [
+        3603
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Tỉa",
+      "dung": "Thiên Điều",
+      "chuong": [
+        3603
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chư Tướng",
+      "dung": "Chư Thiên",
+      "chuong": [
+        3611
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Tố",
+      "dung": "Thanh Túc",
+      "chuong": [
+        3611
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Xích Chi Hà",
+      "dung": "Chỉ Xích Hà",
+      "chuong": [
+        3611
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trợ Giới",
+      "dung": "Chu Giới",
+      "chuong": [
+        3619
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đỉnh Mộ",
+      "dung": "Địa Đỉnh",
+      "chuong": [
+        3622
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tù",
+      "dung": "Huyết Đồ",
+      "chuong": [
+        3626
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lục Phương Tôn Tỉnh",
+      "dung": "Lục Phương Thiên Tôn Đỉnh",
+      "chuong": [
+        3646
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Minh Tịch",
+      "dung": "Minh Cổ",
+      "chuong": [
+        3653
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trí Lý",
+      "dung": "Chân Lý",
+      "chuong": [
+        3657
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trư Đỉnh Giới Tôn",
+      "dung": "Nhược Trần Giới Tôn",
+      "chuong": [
+        3657
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lôi Phạt Tôn Giả",
+      "dung": "Lôi Phạt Thiên Tôn",
+      "chuong": [
+        3663,
+        3699
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sác Giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        3667
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vũ Tự",
+      "dung": "Vũ Khư",
+      "chuong": [
+        3672
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tôn Giả Lan",
+      "dung": "Thiên Tôn Lan",
+      "chuong": [
+        3678
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Côn",
+      "dung": "Thiên Quan",
+      "chuong": [
+        3681
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoa Hỏa Thương Cật",
+      "dung": "Hoa Ảnh Thương Hiệt",
+      "chuong": [
+        3686
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tỉ",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        3686
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chủng Chi Sân Thần Vương",
+      "dung": "Yên Chi Thần Vương",
+      "chuong": [
+        3702
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Công Cổ Minh",
+      "dung": "Triệu Công Minh",
+      "chuong": [
+        3702
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Tôn Thiên Đường Giới",
+      "dung": "Thiên Đình Thiên Tôn",
+      "chuong": [
+        3703
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhị Thập Vị Thê",
+      "dung": "Nhị Thập Chư Thiên",
+      "chuong": [
+        3704
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sắc Giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        3705
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thác Giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        3710,
+        3720,
+        3777
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kim Xử Tư Đồ Hàm",
+      "dung": "Tư Đà Hàm Hoàng Kim Xử",
+      "chuong": [
+        3714
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đác Giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        3716
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Thần Tôn Giả",
+      "dung": "Tu Thần Thiên Thần",
+      "chuong": [
+        3720
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Mgu",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        3721
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Tựu",
+      "dung": "Thanh Thiến",
+      "chuong": [
+        3722
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoa Vĩnh",
+      "dung": "Hoa Ảnh",
+      "chuong": [
+        3745
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoa Vĩnh Thương Cật",
+      "dung": "Hoa Ảnh Thương Hiệt",
+      "chuong": [
+        3745
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bắt Đầu Nữ Vương",
+      "dung": "Thủy Nữ Vương",
+      "chuong": [
+        3749
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhược Mịch",
+      "dung": "Nhược Thủy",
+      "chuong": [
+        3752
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mặt Sương Tinh Vân",
+      "dung": "Diện Sa Tinh Vân",
+      "chuong": [
+        3754
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sơn Một Hải",
+      "dung": "Nhất Sơn Nhất Hải",
+      "chuong": [
+        3754
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tể",
+      "dung": "Huyết Tộc",
+      "chuong": [
+        3757
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhân Lộc",
+      "dung": "Diêm La",
+      "chuong": [
+        3765
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Âm Nhân Hư",
+      "dung": "Diêm Nhân Hoàn",
+      "chuong": [
+        3772
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tụ",
+      "dung": "Huyết Tuyệt",
+      "chuong": [
+        3773
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vũ Xuân Phù Các",
+      "dung": "Xuân Vũ Phù Các",
+      "chuong": [
+        3774
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cốc Thần Tôn",
+      "dung": "Nộ Thiên Thần Tôn",
+      "chuong": [
+        3776
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Hạ Tộc Trưởng",
+      "dung": "Hoàn Vũ Tộc Trưởng",
+      "chuong": [
+        3776
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Cổ Thập Bổ Cổ Tộc",
+      "dung": "Thái Cổ Thập Nhị Tộc",
+      "chuong": [
+        3777
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Sối",
+      "dung": "Địa Ngục",
+      "chuong": [
+        3787
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Tự",
+      "dung": "Phượng Thiên",
+      "chuong": [
+        3790,
+        3990,
+        4116
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tiết Thiên Mộc",
+      "dung": "Tiếp Thiên Thần Mộc",
+      "chuong": [
+        3795
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Mẫu",
+      "dung": "Vô Nguyệt",
+      "chuong": [
+        3803
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thế Lão",
+      "dung": "Thiên Mỗ",
+      "chuong": [
+        3809
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Búa Bổ Thương Khung Đồ",
+      "dung": "Phủ Phách Thương Thiên Đồ",
+      "chuong": [
+        3810
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thất Mươi Hai Liên",
+      "dung": "Thất Thập Nhị Liên",
+      "chuong": [
+        3810
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mân Dạ",
+      "dung": "Minh Dạ",
+      "chuong": [
+        3812
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thương Giác",
+      "dung": "Thương Tuyệt",
+      "chuong": [
+        3816
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khải Thương",
+      "dung": "Kình Thương",
+      "chuong": [
+        3838
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Duệ Khí",
+      "dung": "Nhuệ Khí",
+      "chuong": [
+        3851
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Sĩ",
+      "dung": "Địa Ngục",
+      "chuong": [
+        3854
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ngọc Tri Triện",
+      "dung": "Ngọc Triện",
+      "chuong": [
+        3856
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sao Ngọc Trản",
+      "dung": "Ngọc Triện",
+      "chuong": [
+        3859
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hà Tượng",
+      "dung": "Hà Đồ",
+      "chuong": [
+        4122
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tí Sự Trụ",
+      "dung": "Chí Thượng Trụ",
+      "chuong": [
+        3865
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bị Ngọc Trại",
+      "dung": "Ngọc Triện",
+      "chuong": [
+        3866
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thanh Bích Hỗn Nguyên Thương",
+      "dung": "Bích Hải Hỗn Nguyên Thương",
+      "chuong": [
+        3866
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoa Mộng",
+      "dung": "Hoa Ảnh",
+      "chuong": [
+        3868
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mông Cơ",
+      "dung": "Mông Qua",
+      "chuong": [
+        3868,
+        4156
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tuyệt Mi Diệu",
+      "dung": "Tuyệt Diệu",
+      "chuong": [
+        3868
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tuyệt Mi Diệu Thiền Nữ",
+      "dung": "Tuyệt Diệu Thiền Nữ",
+      "chuong": [
+        3868
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khung Thương",
+      "dung": "Kình Thương",
+      "chuong": [
+        3869
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hoa Vịnh Thương Cật",
+      "dung": "Hoa Ảnh Thương Hiệt",
+      "chuong": [
+        3871
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhật Đồ",
+      "dung": "Nhật Quỹ",
+      "chuong": [
+        3871
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mông Ca",
+      "dung": "Mông Qua",
+      "chuong": [
+        3884
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Bát Thập Thử Phẩm Liên",
+      "dung": "Thất Thập Nhị Phẩm Liên",
+      "chuong": [
+        3885
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đế Quốc Trung Vì",
+      "dung": "Trung Ương Đế Quốc",
+      "chuong": [
+        3890
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ly Sơ",
+      "dung": "Ly Mạc",
+      "chuong": [
+        3905
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trác Thả",
+      "dung": "Trác Phóng",
+      "chuong": [
+        3910
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lãm Nga",
+      "dung": "Tố Nga",
+      "chuong": [
+        3910
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thê Tổ",
+      "dung": "Đế Tổ",
+      "chuong": [
+        3918
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mẹ Nhược",
+      "dung": "Nhược Thủy chi mẫu",
+      "chuong": [
+        3919
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trưởng Sinh Đảo Chủ",
+      "dung": "Vẫn Thần Đảo Chủ",
+      "chuong": [
+        3927
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Thức",
+      "dung": "Vô Thị",
+      "chuong": [
+        3930
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mông Cao",
+      "dung": "Mông Qua",
+      "chuong": [
+        3930,
+        4146
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Chu",
+      "dung": "Thái Sơ",
+      "chuong": [
+        3930,
+        4147
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trương Cấm",
+      "dung": "Trương Nhược Trần",
+      "chuong": [
+        3930
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cửu Bài",
+      "dung": "Cửu Thủ",
+      "chuong": [
+        3941,
+        4130
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hồng Nha Thúc",
+      "dung": "Hỏa Nha",
+      "chuong": [
+        3942
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cửu Bại",
+      "dung": "Cửu Thủ",
+      "chuong": [
+        3949
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hồng Giê",
+      "dung": "Hồng Mông",
+      "chuong": [
+        3951
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đồ Tề",
+      "dung": "Đồ Đằng",
+      "chuong": [
+        3951
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Hĩnh",
+      "dung": "Vô Ảnh",
+      "chuong": [
+        3953
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Ki Cơ Bút",
+      "dung": "Thiên Cơ Bút",
+      "chuong": [
+        3956
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhược Tước",
+      "dung": "Nhược Thủy",
+      "chuong": [
+        3957
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đồ Tằng Lão",
+      "dung": "Đồ Đằng",
+      "chuong": [
+        3960
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tử Sâm",
+      "dung": "Tử Chiêm",
+      "chuong": [
+        3962
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyết Tu",
+      "dung": "Huyết Đồ",
+      "chuong": [
+        3964
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhược Bàn",
+      "dung": "Bàn Nhược",
+      "chuong": [
+        3976
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Ki",
+      "dung": "Thiên Cơ Bút",
+      "chuong": [
+        3977
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Tố",
+      "dung": "Phượng Thiên",
+      "chuong": [
+        3979
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mông Kha",
+      "dung": "Mông Qua",
+      "chuong": [
+        3980
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Địa Sục",
+      "dung": "Địa Ngục",
+      "chuong": [
+        3981
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Uyên Hắc Ám",
+      "dung": "Hắc Ám Chi Uyên",
+      "chuong": [
+        3986
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trương Hắc Ám",
+      "dung": "Trương Nhược Trần",
+      "chuong": [
+        3990
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chu Nam",
+      "dung": "Sở Nam",
+      "chuong": [
+        3993
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Mộ",
+      "dung": "Vô Nguyệt",
+      "chuong": [
+        3994
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đan Sâm",
+      "dung": "Đan Thanh",
+      "chuong": [
+        3998
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Hủy",
+      "dung": "Thiên Tịch",
+      "chuong": [
+        3999
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trận Thần",
+      "dung": "Vẫn Thần",
+      "chuong": [
+        4000
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Lượng Hảm",
+      "dung": "Lượng Yểm",
+      "chuong": [
+        4006
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thi Hảm",
+      "dung": "Thi Yểm",
+      "chuong": [
+        4006,
+        4149
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đế Cơ",
+      "dung": "Đế Trần",
+      "chuong": [
+        4006
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Đế Môn",
+      "dung": "Đế Trần",
+      "chuong": [
+        4012
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hắc Ám Hắc Long",
+      "dung": "Hồng Mông Hắc Long",
+      "chuong": [
+        4015
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Hữu",
+      "dung": "Thái Sơ",
+      "chuong": [
+        4016
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hà Mồ",
+      "dung": "Hà La",
+      "chuong": [
+        4021
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Ma Thụy",
+      "dung": "Ma Chu",
+      "chuong": [
+        4024
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyền Im",
+      "dung": "Huyền Nhất",
+      "chuong": [
+        4025
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Tôn Mệnh",
+      "dung": "Mạnh Thiên Tôn",
+      "chuong": [
+        4034
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phàm Tế",
+      "dung": "Phàm Trần",
+      "chuong": [
+        4041
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huyền Nhiên",
+      "dung": "Huyền Nhất",
+      "chuong": [
+        4044
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Chiêu Thiên",
+      "dung": "Ánh Thiên",
+      "chuong": [
+        4050
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Thiên Hạ",
+      "dung": "Diêm Hoàn Vũ",
+      "chuong": [
+        4050
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Diêm Võng",
+      "dung": "Diêm La",
+      "chuong": [
+        4050
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mạnh Thế Hằng",
+      "dung": "Mạnh Nại Hà",
+      "chuong": [
+        4050
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Kim Ti Bác Long Thằng",
+      "dung": "Kim Tuyến Phược Long Thằng",
+      "chuong": [
+        4053
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Khách Sạn Tình Sơn",
+      "dung": "Tình Sơn Khách Sạn",
+      "chuong": [
+        4057
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Sĩ Tu Di",
+      "dung": "Tu Di Thánh Tăng",
+      "chuong": [
+        4064
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Huỳnh Hoàn Đại Đế",
+      "dung": "Hoàng Tuyền Đại Đế",
+      "chuong": [
+        4065
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Giáp Lạc",
+      "dung": "Diêm La",
+      "chuong": [
+        4067
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phàm Thế Giới",
+      "dung": "Bà Sa Thế Giới",
+      "chuong": [
+        4068
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hiên Viên Ti Liên",
+      "dung": "Hiên Viên Liên",
+      "chuong": [
+        4069
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Tưởng",
+      "dung": "Thiên Tôn",
+      "chuong": [
+        4070
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Thảo",
+      "dung": "Thái Sơ",
+      "chuong": [
+        4075
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mông Goa",
+      "dung": "Mông Qua",
+      "chuong": [
+        4080
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tu Liệt",
+      "dung": "Tu La",
+      "chuong": [
+        4082
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tuyên Nghê",
+      "dung": "Nghê Tuyên",
+      "chuong": [
+        4082
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tuyên Nghê Bắc Sư",
+      "dung": "Nghê Tuyên Bắc Sư",
+      "chuong": [
+        4082
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thi Tệ",
+      "dung": "Thi Yểm",
+      "chuong": [
+        4084
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vô Câm",
+      "dung": "Vô Ngôn",
+      "chuong": [
+        4089
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhưng Hữu Thanh",
+      "dung": "Khinh Ngữ Thanh",
+      "chuong": [
+        4091
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thiên Kịch",
+      "dung": "Thiên Cơ Bút",
+      "chuong": [
+        4091
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thánh Tưởng Tọa Đạo Trưởng",
+      "dung": "Thánh Tư Đạo Trưởng",
+      "chuong": [
+        4094
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hồng A Quạ",
+      "dung": "Hồng Nha Vương",
+      "chuong": [
+        4099
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hiên Viên Vụ",
+      "dung": "Hiên Viên Đệ Nhị",
+      "chuong": [
+        4100
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thi Y Yểm",
+      "dung": "Thi Yểm",
+      "chuong": [
+        4101
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Long Nông",
+      "dung": "Long Chủ",
+      "chuong": [
+        4104
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mẫu Thân Nhược Sức",
+      "dung": "Nhược Thủy Chi Mẫu",
+      "chuong": [
+        4104
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hiên Viên Địch",
+      "dung": "Hiên Viên Đệ Nhị",
+      "chuong": [
+        4105
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nham Tổ",
+      "dung": "Yểm Tổ",
+      "chuong": [
+        4106
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hác Giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        4113
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhấm Tổ",
+      "dung": "Yểm Tổ",
+      "chuong": [
+        4118
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thi Âm",
+      "dung": "Thi Yểm",
+      "chuong": [
+        4118
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Sinh Tử Tôn Giả",
+      "dung": "Sinh Tử Thiên Tôn",
+      "chuong": [
+        4120,
+        4123
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Gian Lĩnh",
+      "dung": "Thời Không Lĩnh",
+      "chuong": [
+        4121
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thi Mị",
+      "dung": "Thi Yểm",
+      "chuong": [
+        4126
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tiên Xia",
+      "dung": "Tiên Hà Xích",
+      "chuong": [
+        4127
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vĩnh Hằng Quan",
+      "dung": "Vĩnh Hằng Chân Tể",
+      "chuong": [
+        4127
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phạt Thiên",
+      "dung": "Thiên Phạt",
+      "chuong": [
+        4128
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hư Tả",
+      "dung": "Hư Thiên",
+      "chuong": [
+        4133
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Tên",
+      "dung": "Phượng Thiên",
+      "chuong": [
+        4133
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hiểm Tổ",
+      "dung": "Yểm Tổ",
+      "chuong": [
+        4136
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Vong Xuyên Quỷ Thành",
+      "dung": "Vô Thường Quỷ Thành",
+      "chuong": [
+        4137
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mang Thiên Đỉnh",
+      "dung": "Vũ Đỉnh",
+      "chuong": [
+        4143
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhiễm Địa",
+      "dung": "Yểm Địa",
+      "chuong": [
+        4146
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thi Nghiễm",
+      "dung": "Thi Yểm",
+      "chuong": [
+        4147
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Trăm Điểu Hướng Thánh Tổ Phù",
+      "dung": "Bách Điểu Triều Thánh Tổ Phù",
+      "chuong": [
+        4148
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhân Lược tộc",
+      "dung": "Diêm La Tộc",
+      "chuong": [
+        4157
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhân Lược",
+      "dung": "Diêm La",
+      "chuong": [
+        4157
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Nhân Lược tộc",
+      "dung": "Diêm La tộc",
+      "chuong": [
+        4157
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Tiên Xích Đa",
+      "dung": "Tiên Hà Xích",
+      "chuong": [
+        4170
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Mông Cô",
+      "dung": "Mông Qua",
+      "chuong": [
+        4174
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thái Thôi",
+      "dung": "Thái Sơ",
+      "chuong": [
+        4179
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Phượng Tỏa",
+      "dung": "Phượng Thiên",
+      "chuong": [
+        4183
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Thủy Nhất Như",
+      "dung": "Thủy Chung Như Nhất",
+      "chuong": [
+        4185
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Hám Hải",
+      "dung": "Hôi Hải",
+      "chuong": [
+        4189
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia): dung co chu Han tuong ung, sai khong co"
+    },
+    {
+      "sai": "Cung Điện Thần Điện",
+      "dung": "Không Gian Thần Điện",
+      "chuong": [
+        1703
+      ],
+      "ghi_chu": "theo ban goc tieng Trung (piaotia)"
+    },
+    {
+      "sai": "Phế Huyết Chú",
+      "dung": "Phệ Huyết Chú",
+      "chuong": [
+        3665
+      ],
+      "ghi_chu": "theo ban goc tieng Trung (piaotia)"
+    },
+    {
+      "sai": "Thanh Liễu Nha",
+      "dung": "Thanh Liêu Nha",
+      "chuong": [
+        1619,
+        1664
+      ],
+      "ghi_chu": "theo ban goc tieng Trung (piaotia)"
+    },
+    {
+      "sai": "Tinh Thành không gian truyền tống trận",
+      "dung": "Tinh Thành Không Gian Truyền Tống Trận",
+      "chuong": [
+        4142
+      ],
+      "ghi_chu": "theo ban goc tieng Trung (piaotia)"
+    },
+    {
+      "sai": "Thiên Nhụy giới",
+      "dung": "Thiên Nhụy Giới",
+      "chuong": [
+        4015
+      ],
+      "ghi_chu": "theo ban goc tieng Trung (piaotia)"
+    },
+    {
+      "sai": "Hậu Diệu",
+      "dung": "hậu Diệu",
+      "chuong": [
+        4103
+      ],
+      "ghi_chu": "theo ban goc tieng Trung (piaotia)"
+    },
+    {
+      "sai": "Ngũ Thái Công Đức Bi",
+      "dung": "Ngũ Thải Công Đức Bi",
+      "chuong": [
+        1999
+      ],
+      "ghi_chu": "theo ban goc tieng Trung (piaotia)"
+    },
+    {
+      "sai": "Long Tượng Ảnh Ảnh",
+      "dung": "Long Hình Tượng Ảnh",
+      "chuong": [
+        151
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tam Đầu Hỏa A",
+      "dung": "Tam Đầu Hỏa Nha",
+      "chuong": [
+        259
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Triều Thánh Thiên Ti Thê",
+      "dung": "Triều Thánh Thiên Thê",
+      "chuong": [
+        389
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thánh Nhạc Cát",
+      "dung": "Thánh Nhạc Các",
+      "chuong": [
+        397
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Vô Hình Vô Sướng Thập Lục Biến",
+      "dung": "Vô Hình Vô Tướng Tam Thập Lục Biến",
+      "chuong": [
+        584
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Huyết Vân Tông Chủ Hứa Hồng",
+      "dung": "Huyết Vân Tông Chủ Từ Hồng",
+      "chuong": [
+        616
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Bách Chiến Môn Chủ Trường Tôn Lan",
+      "dung": "Bách Chiến Môn Chủ Trưởng Tôn Lam",
+      "chuong": [
+        616
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tiêu Tiêu Thần Châm",
+      "dung": "Tiêu Tương Thần Châm",
+      "chuong": [
+        1324
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Nam Thù Chí Thánh",
+      "dung": "Nam Xu Chí Thánh",
+      "chuong": [
+        1438
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Kim Cổ Thiết Mã Đồ",
+      "dung": "Kim Qua Thiết Mã Đồ",
+      "chuong": [
+        1497
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thiên Huyết Hầu",
+      "dung": "Thiên Tuyệt Hầu",
+      "chuong": [
+        1502
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Đoạn Thiên Đạo Thư",
+      "dung": "Đoạn Thiên Đạo Phù",
+      "chuong": [
+        1538
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tam Túc Thi Sĩ Trùng",
+      "dung": "Tam Túc Thực Thi Trùng",
+      "chuong": [
+        1628
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tử Thần Pháp Hướng",
+      "dung": "Tử Thần Pháp Tướng",
+      "chuong": [
+        1946
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Chí Tôn Minh V",
+      "dung": "Chí Tôn Minh Văn",
+      "chuong": [
+        2037
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thiên Nữ Thiên Xuyên",
+      "dung": "Thiên Tinh Thiên Nữ",
+      "chuong": [
+        2100
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Minh Văn Vân Công",
+      "dung": "Minh Văn Công Hội",
+      "chuong": [
+        2160
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Hỗn Nguyên Địa Ngục Yên Lược",
+      "dung": "Hỗn Nguyên Địa Ngục Diêm La Khí",
+      "chuong": [
+        2171
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Càn Vấn cảnh",
+      "dung": "Thiên Vấn cảnh",
+      "chuong": [
+        2441
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tôn Giả minh văn",
+      "dung": "Chí Tôn Minh Văn",
+      "chuong": [
+        2468
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Cửu Phẩm Ẩn Nật Trận",
+      "dung": "Cửu Phẩm Ẩn Nặc Trận",
+      "chuong": [
+        2473
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Nguyên Mạch Mộc",
+      "dung": "Nguyên Thiên Mạch",
+      "chuong": [
+        2523
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Nguyên Sách Mơ",
+      "dung": "Nguyên Thiên Mạch",
+      "chuong": [
+        2533
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thất Tình Lục Vụ Đan",
+      "dung": "Thất Tình Lục Dục Đan",
+      "chuong": [
+        2547
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Hình Thiên Can",
+      "dung": "Hình Thiên Quan",
+      "chuong": [
+        2769
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Hình Thiên Canh",
+      "dung": "Hình Thiên Quan",
+      "chuong": [
+        2774
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tam Thập Trực Thiên",
+      "dung": "Tam Thập Tam Trọng Thiên",
+      "chuong": [
+        2803
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Đại Đế La Giả",
+      "dung": "La Diễn Đại Đế",
+      "chuong": [
+        2961
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Lạc Thức Giả Lạc Viên",
+      "dung": "Thất Lạc Giả Nhạc Viên",
+      "chuong": [
+        3109
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thập Đại Thần Trào",
+      "dung": "Thập Đại Thần Triều",
+      "chuong": [
+        3210
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Bước Chân Quân",
+      "dung": "Bố Lan Chân Quân",
+      "chuong": [
+        3262
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Hắc Dực Dạ Xoa",
+      "dung": "Bát Dực Dạ Xoa",
+      "chuong": [
+        3403
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Hồng Kh Súc",
+      "dung": "Hồng Kha",
+      "chuong": [
+        3410
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Bạch Y Đầu Lâu",
+      "dung": "Bạch Y Khô Lâu",
+      "chuong": [
+        3428
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Hàng Tiần Tử",
+      "dung": "Từ Hàng Tiên Tử",
+      "chuong": [
+        3703
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Ngũ Trược Thế Giới",
+      "dung": "Ngũ Trọc Thế Giới",
+      "chuong": [
+        3717
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Huyết Ảnh Thần Lâm",
+      "dung": "Huyết Ảnh Thần Thụ Lâm",
+      "chuong": [
+        3750
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Trụ Minh Điểu",
+      "dung": "Trọng Minh Điểu",
+      "chuong": [
+        3751
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tàng Thiên Nạp Địa Thần Tỏa",
+      "dung": "Tàng Thiên Nạp Địa Thần Trận",
+      "chuong": [
+        3783
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Phủ Tích Thương Thiên Đồ",
+      "dung": "Phủ Phách Thương Thiên Đồ",
+      "chuong": [
+        3831
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Nhược Thiên Quân",
+      "dung": "Nhược Vấn Thiên Quân",
+      "chuong": [
+        3913
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thái Cổ Thập Bửu",
+      "dung": "Thái Cổ Thập Nhị Tộc",
+      "chuong": [
+        3940
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Mệnh gia",
+      "dung": "Mạnh gia",
+      "chuong": [
+        4034
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tam Thân Phân Li",
+      "dung": "Tam Thân Phân Ly",
+      "chuong": [
+        4054
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Mệnh gia",
+      "dung": "Mạnh Gia",
+      "chuong": [
+        4085
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Vĩnh Hằng Tể Giả",
+      "dung": "Vĩnh Hằng Chân Tể",
+      "chuong": [
+        4096
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thi Hí",
+      "dung": "Thi Yểm",
+      "chuong": [
+        4106,
+        4136
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Hổ Thần Tinh",
+      "dung": "Dần Thần Tinh",
+      "chuong": [
+        4162
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "A Phù Yara",
+      "dung": "A Phù Nhã",
+      "chuong": [
+        3708
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Bách Thảo Cảnh Đại Viên Mãn Bảng",
+      "dung": "Bách Gia Cảnh Đại Viên Mãn Bảng",
+      "chuong": [
+        2330
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Bố Lan Quân",
+      "dung": "Bố Lan Chân Quân",
+      "chuong": [
+        3631
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Cửu Hỏa Thánh Vương",
+      "dung": "Cửu Bộ Thánh Vương",
+      "chuong": [
+        1990
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "La Trịch Lô",
+      "dung": "La Thống La",
+      "chuong": [
+        3907
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tam Lộ Thánh Vương",
+      "dung": "Tam Bộ Thánh Vương",
+      "chuong": [
+        1574
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thiên Cực Hợp Đại Viên Mãn",
+      "dung": "Thiên Cực Cảnh Đại Viên Mãn",
+      "chuong": [
+        500
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Thất Lộ Thánh Vương",
+      "dung": "Thất Bộ Thánh Vương",
+      "chuong": [
+        1508
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Trung Xung Mạch Kiếm Bộ",
+      "dung": "Trung Xung Mạch Kiếm Ba",
+      "chuong": [
+        387
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Tố Thiên Chiến Trường",
+      "dung": "Thú Thiên Chiến Tràng",
+      "chuong": [
+        2287
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Vô Cực Viên Quen",
+      "dung": "Vô Cực Viên Quyển",
+      "chuong": [
+        4032
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Xích Xảy Ra",
+      "dung": "Xích Xà La",
+      "chuong": [
+        3361
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Đan Hương Linh",
+      "dung": "Đơn Hương Lăng",
+      "chuong": [
+        41
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Đệ Dân Nho Tổ",
+      "dung": "Đệ Nhị Nho Tổ",
+      "chuong": [
+        3965
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Đệ Thượng Nho Tổ",
+      "dung": "Đệ Nhị Nho Tổ",
+      "chuong": [
+        3930
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
+    },
+    {
+      "sai": "Đệ Thụy Nho Tổ",
+      "dung": "Đệ Nhị Nho Tổ",
+      "chuong": [
+        3613
+      ],
+      "ghi_chu": "doi chieu ban goc tieng Trung (piaotia), danh sach can-xem"
     }
   ]
 }
