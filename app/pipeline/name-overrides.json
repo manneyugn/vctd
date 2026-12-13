@@ -13988,7 +13988,10 @@
       "sai": "Không Định Thần Hải",
       "dung": "Vô Định Thần Hải",
       "chuong": [
-        3734
+        3734,
+        3735,
+        3910,
+        4164
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -20045,6 +20048,7 @@
       "sai": "Thời Cầu Truyền Nhân",
       "dung": "Thời Không Truyền Nhân",
       "chuong": [
+        874,
         1928
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -20077,6 +20081,8 @@
       "sai": "Thời Gian Tinh Thạch",
       "dung": "Thời Không Tinh Thạch",
       "chuong": [
+        268,
+        425,
         435
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -20109,7 +20115,8 @@
       "sai": "Thời Hồng Tinh Thạch",
       "dung": "Thời Không Tinh Thạch",
       "chuong": [
-        380
+        380,
+        463
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -20166,7 +20173,9 @@
       "dung": "Thời Không Tinh Thạch",
       "chuong": [
         432,
-        1507
+        481,
+        1507,
+        1658
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -20174,7 +20183,9 @@
       "sai": "Thời Khang Truyền Nhân",
       "dung": "Thời Không Truyền Nhân",
       "chuong": [
+        841,
         1198,
+        2027,
         3108
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -20183,6 +20194,8 @@
       "sai": "Thời Khuyết Tinh Thạch",
       "dung": "Thời Không Tinh Thạch",
       "chuong": [
+        56,
+        428,
         455
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -20209,6 +20222,7 @@
       "chuong": [
         119,
         143,
+        206,
         1632
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
@@ -24514,7 +24528,9 @@
       "sai": "Đệ Nhất Ương Đế Quốc",
       "dung": "Đệ Nhất Trung Ương Đế Quốc",
       "chuong": [
-        451
+        34,
+        451,
+        547
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
     },
@@ -24983,6 +24999,4190 @@
         2926
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
+    },
+    {
+      "sai": "Nghĩ Cách Mã",
+      "dung": "Nghĩ Doanh Cách Mã",
+      "chuong": [
+        1107
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Tuy Hoa Điêu",
+      "dung": "Tuy Tuyết Hoa Điêu",
+      "chuong": [
+        196
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "sau Hư Huyết Đế",
+      "dung": "sau Hoàn Hư Huyết Đế",
+      "chuong": [
+        2441
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Ngoài Hư Huyết Đế",
+      "dung": "Ngoài Hoàn Hư Huyết Đế",
+      "chuong": [
+        2441
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lại Hận Thiên",
+      "dung": "Lại Ly Hận Thiên",
+      "chuong": [
+        3573
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Mà Kim Bạch Hổ",
+      "dung": "Mà Táng Kim Bạch Hổ",
+      "chuong": [
+        2475
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên lại",
+      "dung": "Lăng Tiên Tố lại",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên thấy",
+      "dung": "Lăng Tiên Tố thấy",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên phải",
+      "dung": "Lăng Tiên Tố phải",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên nghiến",
+      "dung": "Lăng Tiên Tố nghiến",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên đằng",
+      "dung": "Lăng Tiên Tố đằng",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên tuyệt",
+      "dung": "Lăng Tiên Tố tuyệt",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên hiện",
+      "dung": "Lăng Tiên Tố hiện",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên đi",
+      "dung": "Lăng Tiên Tố đi",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên vẫn",
+      "dung": "Lăng Tiên Tố vẫn",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên ngã",
+      "dung": "Lăng Tiên Tố ngã",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên thật",
+      "dung": "Lăng Tiên Tố thật",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Lăng Tiên đã",
+      "dung": "Lăng Tiên Tố đã",
+      "chuong": [
+        264
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "tử Nguyên Tông",
+      "dung": "tử Thượng Nguyên Tông",
+      "chuong": [
+        1931
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "với Phạn Nộ",
+      "dung": "với Không Phạn Nộ",
+      "chuong": [
+        3884
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "hướng Sa Thành",
+      "dung": "hướng Doanh Sa Thành",
+      "chuong": [
+        1065
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "trong Sa Thành",
+      "dung": "trong Doanh Sa Thành",
+      "chuong": [
+        1065,
+        1079
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "khỏi Sa Thành",
+      "dung": "khỏi Doanh Sa Thành",
+      "chuong": [
+        1051
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "cứ Sa Thành",
+      "dung": "cứ Doanh Sa Thành",
+      "chuong": [
+        1051,
+        1079
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "vực Sa Thành",
+      "dung": "vực Doanh Sa Thành",
+      "chuong": [
+        1079
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "ngoài Sa Thành",
+      "dung": "ngoài Doanh Sa Thành",
+      "chuong": [
+        1079
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "kịp Thi Cổ Tộc",
+      "dung": "kịp Cản Thi Cổ Tộc",
+      "chuong": [
+        846
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "nhập Tinh Kỵ Sĩ Quân Đoàn",
+      "dung": "nhập Hằng Tinh Kỵ Sĩ Quân Đoàn",
+      "chuong": [
+        4141
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "của Tiêu Ma Thần Điện",
+      "dung": "của Hùng Tiêu Ma Thần Điện",
+      "chuong": [
+        4089
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Đã Tuyết Nữ Vương",
+      "dung": "Đã Đại Tuyết Nữ Vương",
+      "chuong": [
+        3721
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "đến Tôn Điện",
+      "dung": "đến Thiên Tôn Điện",
+      "chuong": [
+        3778
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "bên Tôn Điện",
+      "dung": "bên Thiên Tôn Điện",
+      "chuong": [
+        3778
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "đẩy Viêm Tinh",
+      "dung": "đẩy Ma Viêm Tinh",
+      "chuong": [
+        2913
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "gì Viêm Tinh",
+      "dung": "gì Ma Viêm Tinh",
+      "chuong": [
+        2913
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "từ Viêm Tinh",
+      "dung": "từ Ma Viêm Tinh",
+      "chuong": [
+        2913
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "và Viêm Tinh",
+      "dung": "và Ma Viêm Tinh",
+      "chuong": [
+        2913
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "phía Viêm Tinh",
+      "dung": "phía Ma Viêm Tinh",
+      "chuong": [
+        2917
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "trên Viêm Tinh",
+      "dung": "trên Ma Viêm Tinh",
+      "chuong": [
+        2917
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "của Viêm Tinh",
+      "dung": "của Ma Viêm Tinh",
+      "chuong": [
+        2917
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "cách Viêm Tinh",
+      "dung": "cách Ma Viêm Tinh",
+      "chuong": [
+        2917
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "xuống Viêm Tinh",
+      "dung": "xuống Ma Viêm Tinh",
+      "chuong": [
+        2917
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Vô Quy Sâm thuộc",
+      "dung": "Vô Quy Sâm Lâm thuộc",
+      "chuong": [
+        2420
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "của Xuyên Phủ",
+      "dung": "của Hồng Xuyên Phủ",
+      "chuong": [
+        1288,
+        1293
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "là Xuyên Phủ",
+      "dung": "là Hồng Xuyên Phủ",
+      "chuong": [
+        1288
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "tới Xuyên Phủ",
+      "dung": "tới Hồng Xuyên Phủ",
+      "chuong": [
+        1288
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Ở Xuyên Phủ",
+      "dung": "Ở Hồng Xuyên Phủ",
+      "chuong": [
+        1293,
+        1349
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "đến Xuyên Phủ",
+      "dung": "đến Hồng Xuyên Phủ",
+      "chuong": [
+        1293
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Không Sắc Giới",
+      "dung": "Vô Sắc Giới",
+      "chuong": [
+        4089
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Không Thượng Cảnh",
+      "dung": "Vô Thượng Cảnh",
+      "chuong": [
+        2519
+      ],
+      "ghi_chu": "doi chieu metruyenchu: am tiet bi thieu (them ngu canh de khong lap)"
+    },
+    {
+      "sai": "Hiên Viên Liệt làm sao",
+      "dung": "Hiên Viên Liệt Không làm sao",
+      "chuong": [
+        1956
+      ],
+      "ghi_chu": "thieu chu Khong trong ten Hien Vien Liet Khong (doi chieu mtc)"
+    },
+    {
+      "sai": "Khô Không Bí Điển",
+      "dung": "Thời Không Bí Điển",
+      "chuong": [
+        2465
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Khố Bí Điển",
+      "dung": "Thời Không Bí Điển",
+      "chuong": [
+        1733
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Khải Hỗn Độn Liên",
+      "dung": "Thời Không Hỗn Độn Liên",
+      "chuong": [
+        3193
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Khắc Hỗn Độn Liên",
+      "dung": "Thời Không Hỗn Độn Liên",
+      "chuong": [
+        3580
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Sơ Hỗn Độn Liên",
+      "dung": "Thời Không Hỗn Độn Liên",
+      "chuong": [
+        3906
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "thời gian hỗn độn liên",
+      "dung": "Thời Không Hỗn Độn Liên",
+      "chuong": [
+        3025
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Gian Nhân Tổ",
+      "dung": "Thời Không Nhân Tổ",
+      "chuong": [
+        4010,
+        4180
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Khuyết Nhân Tổ",
+      "dung": "Thời Không Nhân Tổ",
+      "chuong": [
+        3966
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Vụ Nhân Tổ",
+      "dung": "Thời Không Nhân Tổ",
+      "chuong": [
+        3962
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "thời noài nhân tổ",
+      "dung": "Thời Không Nhân Tổ",
+      "chuong": [
+        4178
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Vọng Tinh Thạch",
+      "dung": "Thời Không Tinh Thạch",
+      "chuong": [
+        1622
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Tinh Không Tinh Thạch",
+      "dung": "Thời Không Tinh Thạch",
+      "chuong": [
+        95
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Cảnh Truyền Nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        2004,
+        2055
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Cảnh truyền nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1940
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Huyết truyền nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1001,
+        1951
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Hạng Truyền Nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1362
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Hồn truyền nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1572
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Khai truyền nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1641,
+        1987,
+        2075
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Khang truyền nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        871,
+        1157
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Khôi Truyền Nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1642
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Khẩu Truyền Nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1730
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Thời Vua truyền nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        803
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Tinh Không Truyền Nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1281
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Tịch Không Truyền Nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        1098
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "thời gian truyền nhân",
+      "dung": "Thời Không Truyền Nhân",
+      "chuong": [
+        2009
+      ],
+      "ghi_chu": "di ban Thời Không (di_ban.py + doi chieu mtc)"
+    },
+    {
+      "sai": "Kim Cương Bất Hôi Chi Thân",
+      "dung": "Kim Cương Bất Hoại Chi Thân",
+      "chuong": [
+        33
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hoàng Cực Cảnh Đại Cực Vị",
+      "dung": "Hoàng Cực Cảnh Trung Cực Vị",
+      "chuong": [
+        44
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "ẩn khí dược dịch",
+      "dung": "Uẩn Khí Dược Dịch",
+      "chuong": [
+        60
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tiễn A Lạc",
+      "dung": "Tiễn A Nhạc",
+      "chuong": [
+        61
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyễn Phong Độc",
+      "dung": "Huyễn Độc Phong Độc",
+      "chuong": [
+        82
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyền Cực Hướng Trung Kỳ",
+      "dung": "Huyền Cực Cảnh Trung Kỳ",
+      "chuong": [
+        91
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bát giai Chân Vũ bảo khí",
+      "dung": "Bát giai Chân Võ Bảo khí",
+      "chuong": [
+        136
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Tàn Kiêm",
+      "dung": "Thiên Tàn Kiếm",
+      "chuong": [
+        178
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "đân dược",
+      "dung": "đan dược",
+      "chuong": [
+        178
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hoồng Nguyên",
+      "dung": "Hồng Nguyên",
+      "chuong": [
+        194
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Quá Minh Ngọc Tịnh Thiên",
+      "dung": "Thái Minh Ngọc Tịnh Thiên",
+      "chuong": [
+        195
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kim Bố Cự Hổ",
+      "dung": "Kim Báo Cự Hổ",
+      "chuong": [
+        197
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sách Nguyệt Đao Pháp",
+      "dung": "Toái Nguyệt Đao Pháp",
+      "chuong": [
+        201
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thanh Hồ Mệnh",
+      "dung": "Thanh Hồ Minh",
+      "chuong": [
+        203
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Địa Cực Tế Đại Viên Mãn",
+      "dung": "Địa Cực Cảnh Đại Viên Mãn",
+      "chuong": [
+        211
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bách Trượng Đạt Phong",
+      "dung": "Bách Trượng Lai Phong",
+      "chuong": [
+        214
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiêu Đao Khô",
+      "dung": "Thiêu Đao Túy",
+      "chuong": [
+        214
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tàm Điệp Công",
+      "dung": "Tằm Điệp Công",
+      "chuong": [
+        222
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Thê Độc Đan",
+      "dung": "Thần Tê Độc Đan",
+      "chuong": [
+        230
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngân Châm Thích Mạch",
+      "dung": "Ngân Châm Thứ Mạch",
+      "chuong": [
+        238
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lâm Sao Huyễn Thành",
+      "dung": "Lâm An Huyện Thành",
+      "chuong": [
+        253
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Vũ Đan",
+      "dung": "Quá Vũ Đan",
+      "chuong": [
+        259
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kim Cương Thái Đẩu Quyền",
+      "dung": "Kim Cương Thái Đấu Quyền",
+      "chuong": [
+        273
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thấu Tề Luyện Cân Đan",
+      "dung": "Thối Thể Luyện Cân Đan",
+      "chuong": [
+        286
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Mân Thư Quận Quốc",
+      "dung": "Mân Xu Quận Quốc",
+      "chuong": [
+        293
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Mân Thư Quận Vương",
+      "dung": "Mân Xu Quận Vương",
+      "chuong": [
+        293,
+        295
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Điểm Tiên Quỷ Ảnh",
+      "dung": "Điện Tiên Quỷ Ảnh",
+      "chuong": [
+        307
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Địa Cực Hướng Đại Viên Mãn",
+      "dung": "Địa Cực Cảnh Đại Viên Mãn",
+      "chuong": [
+        317,
+        398
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Dị Thanh Hư Thiên",
+      "dung": "Thái Dịch Thanh Hư Thiên",
+      "chuong": [
+        340
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bát Quản Phong Vân Bàn",
+      "dung": "Bát Quái Phong Vân Bàn",
+      "chuong": [
+        343
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Mịch Tử",
+      "dung": "Huyết Ảnh Tử",
+      "chuong": [
+        349
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngân Bào Trưởng Lão Các Chủ Lôi Cảnh",
+      "dung": "Ngân Bào Trưởng Lão Các Các Chủ Lôi Cảnh",
+      "chuong": [
+        359
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hàn Vệt Bán Thánh",
+      "dung": "Hàn Tuyệt Bán Thánh",
+      "chuong": [
+        364
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trung Xung Mạch Kiếm Ba",
+      "dung": "Trung Trùng Mạch Kiếm Ba",
+      "chuong": [
+        369
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Hư Mạch Kiếm Bộ",
+      "dung": "Thái Hư Mạch Kiếm Ba",
+      "chuong": [
+        387
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tư Thương Lan",
+      "dung": "Tư Thương Lam",
+      "chuong": [
+        396
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thập Giới Chân Vũ Bảo Khí",
+      "dung": "Thập Giai Chân Vũ Bảo Khí",
+      "chuong": [
+        409
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Cực Hợp Hậu Kỳ",
+      "dung": "Thiên Cực Cảnh Hậu Kỳ",
+      "chuong": [
+        410
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Cực Hướng Hậu Kỳ",
+      "dung": "Thiên Cực Cảnh Hậu Kỳ",
+      "chuong": [
+        411
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tuyết Lưu Ly",
+      "dung": "Tuyết Y Y",
+      "chuong": [
+        412
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Xung Linh Thánh Mạch",
+      "dung": "Trùng Linh Thánh Mạch",
+      "chuong": [
+        432
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phiên Thiên Phược Địa Tiểu Bá Vương",
+      "dung": "Phiên Thiên Phúc Địa Tiểu Bá Vương",
+      "chuong": [
+        436
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngân Không Táp",
+      "dung": "Ngân Không Tháp",
+      "chuong": [
+        443
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hiêu Không Tông",
+      "dung": "Huyền Không Tông",
+      "chuong": [
+        455
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Thủ Đồ Phu",
+      "dung": "Huyết Thủ Đồ Tể",
+      "chuong": [
+        470
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hi Thánh Môn Phiên",
+      "dung": "Hi Thánh Môn Phiệt",
+      "chuong": [
+        478
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Ma Pháp X",
+      "dung": "Huyết Ma Pháp Tướng",
+      "chuong": [
+        480
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Si Cơ Đảo",
+      "dung": "Xi Cơ Đảo",
+      "chuong": [
+        481
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tứ Chịu Giao Thế",
+      "dung": "Tứ Quý Giao Thế",
+      "chuong": [
+        501
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngư Long Đệ Lứ Biến",
+      "dung": "Ngư Long Đệ Tứ Biến",
+      "chuong": [
+        505
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyền Vũ Chư Thần Kiếm Trận",
+      "dung": "Huyền Vũ Tru Thần Kiếm Trận",
+      "chuong": [
+        510
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyền Vũ Trụ Thần Kiếm Trận",
+      "dung": "Huyền Vũ Tru Thần Kiếm Trận",
+      "chuong": [
+        515
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hắc Động Thệ Thần",
+      "dung": "Hắc Động Phệ Thần",
+      "chuong": [
+        515
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tư Long Cánh",
+      "dung": "Tư Long Dực",
+      "chuong": [
+        521
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Võ Chi",
+      "dung": "Vũ Chi",
+      "chuong": [
+        527
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bát Giao Kim Giáp Chiến Xua",
+      "dung": "Bát Giao Kim Giáp Chiến Xa",
+      "chuong": [
+        536
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đông Vũ Hải",
+      "dung": "Đông Võ Hải",
+      "chuong": [
+        537
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngân Mâu Thiết",
+      "dung": "Ngân Mục Thiết",
+      "chuong": [
+        541
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Xích Lư Thú",
+      "dung": "Xích Hồng Thú",
+      "chuong": [
+        543
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hồng Trận Kiếm Thánh",
+      "dung": "Hồng Trần Kiếm Thánh",
+      "chuong": [
+        564
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kim Cương Trảo",
+      "dung": "Kim Chung Tráo",
+      "chuong": [
+        566
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trần Lăng Thiền",
+      "dung": "Trần Lăng Thiện",
+      "chuong": [
+        568
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trận Tông chủ",
+      "dung": "Từ Tông Chủ",
+      "chuong": [
+        589
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cự Linh Giận Tâm Quyết",
+      "dung": "Cự Linh Nộ Tâm Quyết",
+      "chuong": [
+        625
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tiên Thiên Băng Phượng",
+      "dung": "Tiên Thiên Băng Hoàng",
+      "chuong": [
+        630
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Băng Phượng pháp tướng",
+      "dung": "Băng Hoàng Pháp Tướng",
+      "chuong": [
+        630
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tê Dê Thú",
+      "dung": "Tê Dương Thú",
+      "chuong": [
+        641
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "La Màn",
+      "dung": "La Bàn",
+      "chuong": [
+        645
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thâm Uyên Cổ Quáng",
+      "dung": "Thâm Uyên Cổ Khoáng",
+      "chuong": [
+        647
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bàng Thánh Môn Vệ",
+      "dung": "Bàng Thánh Môn Phiệt",
+      "chuong": [
+        650
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phàn Tĩnh",
+      "dung": "Phiền Tĩnh",
+      "chuong": [
+        672
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Khu Vụ Lâm",
+      "dung": "Khuê Vụ Lâm",
+      "chuong": [
+        701
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vận Thần Mộ Địa",
+      "dung": "Vẫn Thần Mộ Địa",
+      "chuong": [
+        709,
+        712
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vấn Thần Mộ",
+      "dung": "Vẫn Thần Mộ",
+      "chuong": [
+        734
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Long Pháp Thượng",
+      "dung": "Thần Long Pháp Tướng",
+      "chuong": [
+        739
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiện Thiện Giáo",
+      "dung": "Tử Thiện Giáo",
+      "chuong": [
+        756
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tuyên Kiy Kiếm Thánh",
+      "dung": "Tuyên Kỳ Kiếm Thánh",
+      "chuong": [
+        776
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lôi Goa Kiếm",
+      "dung": "Lôi Mâu Kiếm",
+      "chuong": [
+        783
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Họa Cích",
+      "dung": "Họa Kích",
+      "chuong": [
+        848
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cừ Sương",
+      "dung": "Cừu Sương",
+      "chuong": [
+        875
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Âm Khắc Vương",
+      "dung": "Âm điêu Vương",
+      "chuong": [
+        881
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hệt Nhi",
+      "dung": "Hiệt Nhi",
+      "chuong": [
+        890
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tây Việt Toan Châu",
+      "dung": "Tây Việt Nghê Châu",
+      "chuong": [
+        921
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sát Thiện Giáo",
+      "dung": "Tư Thiện Giáo",
+      "chuong": [
+        936
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lâm Lang Động Phủ",
+      "dung": "Đinh Đông Động Phủ",
+      "chuong": [
+        971
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trì Vũ Vương",
+      "dung": "Chi Vũ Vương",
+      "chuong": [
+        1007
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Long Tàm Hương",
+      "dung": "Long Tằm Hương",
+      "chuong": [
+        1020
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tứ Giá Bán Thánh",
+      "dung": "Tứ Giai Bán Thánh",
+      "chuong": [
+        1021
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nam Vực Tử Thiền Giáo",
+      "dung": "Nam Vực Tử Thiện Giáo",
+      "chuong": [
+        1036
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Cảm",
+      "dung": "Thái Các",
+      "chuong": [
+        1050
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyền Vế Thú Vương",
+      "dung": "Huyền Vị Thú Vương",
+      "chuong": [
+        1091
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Xích Khô",
+      "dung": "Xích Khào",
+      "chuong": [
+        1122
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bí Hãn Thiên",
+      "dung": "Bệ Ngạn Thiên",
+      "chuong": [
+        1128
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "đồ uyển",
+      "dung": "Đồ Quyển",
+      "chuong": [
+        1143
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nguyên Sơ Huyết",
+      "dung": "Nguyên Nhất Huyết",
+      "chuong": [
+        1148
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nguyên Quy Trưởng Lao",
+      "dung": "Nguyên Quy Trưởng Lão",
+      "chuong": [
+        1181
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nguyên Tru Trưởng Lao",
+      "dung": "Nguyên Chu Trưởng Lão",
+      "chuong": [
+        1181
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nguyên Tru Trưởng Lão",
+      "dung": "Nguyên Chu Trưởng Lão",
+      "chuong": [
+        1181
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Thượng Trưởng Lao",
+      "dung": "Thái Thượng Trưởng Lão",
+      "chuong": [
+        1181
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vạn Pháp Bảo Đồ",
+      "dung": "Vạn Pháp Bảo Điển",
+      "chuong": [
+        1198
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Long Lân Cuồng Ngưu",
+      "dung": "Long Lân Phong Ngưu",
+      "chuong": [
+        1216
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đại Tổng Luyệt",
+      "dung": "Đại Thống Lĩnh",
+      "chuong": [
+        1225
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Long Viêm Tửu",
+      "dung": "Long Diễm Tửu",
+      "chuong": [
+        1229
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nguyên Khóa Sơn Mạch",
+      "dung": "Nguyên Không Sơn Mạch",
+      "chuong": [
+        1239
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phượng Mao Lân Lân",
+      "dung": "Phượng Mao Lân Giác",
+      "chuong": [
+        1241
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Xuyên Thiên Long Thích",
+      "dung": "Xuyên Thiên Long Thứ",
+      "chuong": [
+        1250
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyền Vì",
+      "dung": "Huyền Vị",
+      "chuong": [
+        1252
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trung Hanh",
+      "dung": "Trung Doanh",
+      "chuong": [
+        1279
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Dạ Bắc Sát Tận Vương",
+      "dung": "Dạ Bắc Sát Tẫn Vương",
+      "chuong": [
+        1280
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bạch Cốt Tế Đài",
+      "dung": "Bạch Cốt Tế Đàn",
+      "chuong": [
+        1284
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Chân Phụng Thánh Nhãn",
+      "dung": "Chân Phượng Thánh Nhãn",
+      "chuong": [
+        1302
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phụng Diễm Chiến Giáp",
+      "dung": "Phượng Diễm Chiến Giáp",
+      "chuong": [
+        1302
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phong Thiên Bộ Tộc",
+      "dung": "Tề Thiên Bộ Tộc",
+      "chuong": [
+        1308
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bạch Vũ Sáu Thánh",
+      "dung": "Bạch Vũ Lục Thánh",
+      "chuong": [
+        1311
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tiền Dữ Phủ",
+      "dung": "Tiền Tự Phủ",
+      "chuong": [
+        1333
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hỗn Nguyên Tiên Cung",
+      "dung": "Hỗn Nguyên Phi Tiên Cung",
+      "chuong": [
+        1334
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hỗn Nguyên Tiên Cung Hỗn Nguyên Kiếm",
+      "dung": "Hỗn Nguyên Phi Tiên Cung Hỗn Nguyên Kiếm",
+      "chuong": [
+        1334
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ban Sơn Di Nhạc",
+      "dung": "Bàn Sơn Di Nhạc",
+      "chuong": [
+        1335
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lạng Vân",
+      "dung": "Lận Vân",
+      "chuong": [
+        1357
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thánh Thạch Chi Vương",
+      "dung": "Thánh Thi Chi Vương",
+      "chuong": [
+        1357
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Âm Khôn Tháp",
+      "dung": "Âm Không Tháp",
+      "chuong": [
+        1384
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Đài Châu Trần",
+      "dung": "Thiên Thai Châu Trần",
+      "chuong": [
+        1403
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trùng Linh Thánh Đan",
+      "dung": "Xung Linh Thánh Đan",
+      "chuong": [
+        1411
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hứa Phảng",
+      "dung": "Hứa Phương",
+      "chuong": [
+        1428
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hỗn Lạc Mật Lâm",
+      "dung": "Hỗn Loạn Mật Lâm",
+      "chuong": [
+        1473
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kim Tiết Thiết Mã Đồ",
+      "dung": "Kim Qua Thiết Mã Đồ",
+      "chuong": [
+        1498
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Khô A Hầu",
+      "dung": "Khô Nha Hầu",
+      "chuong": [
+        1501,
+        1502
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sà Đ",
+      "dung": "Sa Đà",
+      "chuong": [
+        1516
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lang Huyên Thiên Vực",
+      "dung": "Lang Hoàn Thiên Vực",
+      "chuong": [
+        1531
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Áo Phì Xích Giới",
+      "dung": "Áo Phỉ Xích Giới",
+      "chuong": [
+        1531
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Toàn Cơ Kiếm Thánh Kiếm Bát Bút Lục",
+      "dung": "Tuyền Cơ Kiếm Thánh Kiếm Bát Bút Lục",
+      "chuong": [
+        1534
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cuồng Ngưu Tủy",
+      "dung": "Phong Ngưu Tủy",
+      "chuong": [
+        1541
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kim Phách Nữ Thiên Trúc",
+      "dung": "Kim Phách Nữ Thiên Xu",
+      "chuong": [
+        1550
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hàn Lư",
+      "dung": "Hàn Lô",
+      "chuong": [
+        1560
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tử Vọng Quang Hanh",
+      "dung": "Tử Vong Quang Hoàn",
+      "chuong": [
+        1565
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vãng Lai Thánh Khải",
+      "dung": "Vãng Lai Thánh Các",
+      "chuong": [
+        1576
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tứ Đại Khải Không Bảo Bình",
+      "dung": "Tứ Đại Giai Không Bảo Bình",
+      "chuong": [
+        1580
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thư Hương Lột Động Thiên",
+      "dung": "Thư Hương Các Động Thiên",
+      "chuong": [
+        1591
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Luyện Ma Càn",
+      "dung": "Huyết Luyện Ma Giản",
+      "chuong": [
+        1613
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thế Chính Là",
+      "dung": "Thế Nhưng Là",
+      "chuong": [
+        1621
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Xích Yêm Mẫu Đan",
+      "dung": "Xích Diễm Mẫu Đơn",
+      "chuong": [
+        1626
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "mẫu đan tộc",
+      "dung": "Mẫu Đơn tộc",
+      "chuong": [
+        1626
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thanh Minh Đảo",
+      "dung": "Tình Minh Đảo",
+      "chuong": [
+        1641
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Minh Băng Tiêu Vũ",
+      "dung": "Minh Băng Ti Vũ",
+      "chuong": [
+        1647
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cơ Nhã Thánh",
+      "dung": "Cơ Á Thánh",
+      "chuong": [
+        1652
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lục Dục Tôn Giáo",
+      "dung": "Lục Dục Chân Giáo",
+      "chuong": [
+        1698
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tận Minh Đao Pháp",
+      "dung": "Tẫn Minh Đao Pháp",
+      "chuong": [
+        1698
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Địa Lược Quỷ",
+      "dung": "Địa Ngục Quỷ",
+      "chuong": [
+        1717
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tu Mật Thánh Đạo",
+      "dung": "Tu Di Thánh Đạo",
+      "chuong": [
+        1723
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kính Hoa Sủy Nguyệt",
+      "dung": "Kính Hoa Thủy Nguyệt",
+      "chuong": [
+        1735
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hắc Bạch Song Kiêu",
+      "dung": "Hắc Bạch Song Kiều",
+      "chuong": [
+        1792
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tạng Tâm Tôn",
+      "dung": "Tàng Tâm Tôn",
+      "chuong": [
+        1802
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thanh Đại Thánh",
+      "dung": "Thanh Hống Đại Thánh",
+      "chuong": [
+        1814
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái tử Thái phu",
+      "dung": "Thái Tử Thái Phó",
+      "chuong": [
+        1825
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Địa Mục Thập tộc",
+      "dung": "Địa Ngục Thập Tộc",
+      "chuong": [
+        1842
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Chu Tần Luân Hồi Kiếm Pháp",
+      "dung": "Chu Thiên Luân Hồi Kiếm Pháp",
+      "chuong": [
+        1851
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bạch Hật Thiên Quân",
+      "dung": "Bạch Nhật Thiên Quân",
+      "chuong": [
+        1883
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngưu Khanh Giới",
+      "dung": "Ngưu Khanh Ngục Giới",
+      "chuong": [
+        1885
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kim Tấn Chiến Sĩ",
+      "dung": "Kim Thân Chiến Sĩ",
+      "chuong": [
+        1893
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bàn Nhược Ba Lưới Mật Thủ",
+      "dung": "Bàn Nhược Ba La Mật Thủ",
+      "chuong": [
+        1956
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "U Thần Điện Lục Tứ",
+      "dung": "U Thần Điện Lục Tuyệt",
+      "chuong": [
+        1959
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Công Đức Trưởng Đoạt Đại Điện",
+      "dung": "Công Đức hối đoái đại điện",
+      "chuong": [
+        1964
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Công Đức Trục",
+      "dung": "Công Đức Trọc",
+      "chuong": [
+        1964
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thánh Nước Phong",
+      "dung": "Thánh Thủy Phong",
+      "chuong": [
+        1976
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thời Khai truyền nhân",
+      "dung": "Thời Không truyền nhân",
+      "chuong": [
+        1987
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Xác Giới",
+      "dung": "Xá Giới",
+      "chuong": [
+        1989
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tang Tự Thiên Cung Cung",
+      "dung": "Thương Tự Thiên Cung Cung",
+      "chuong": [
+        2027
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Ma Bá Thương Đồ",
+      "dung": "Thiên Ma Phách Thương Đồ",
+      "chuong": [
+        2041
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Ma Thăng Long Tuần",
+      "dung": "Thiên Ma Thăng Long Đồ",
+      "chuong": [
+        2048
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bất Tử Huyết Tàm",
+      "dung": "Bất Tử Huyết Tằm",
+      "chuong": [
+        2059,
+        2859
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ô Tư Đại Thánh",
+      "dung": "Áo Tư Đại Thánh",
+      "chuong": [
+        2066
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Toàn Thiên Kiếm Nhất Mạch",
+      "dung": "Thao Thiên Kiếm Nhất Mạch",
+      "chuong": [
+        2070
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ô Linh Ma Tán",
+      "dung": "Hắc Linh Ma Tán",
+      "chuong": [
+        2070
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "truyền tảng",
+      "dung": "truyền tống",
+      "chuong": [
+        2074
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Hỏa chi thủy",
+      "dung": "Thái Sơ Chi Thủy",
+      "chuong": [
+        2080
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "bích chướng",
+      "dung": "bình chướng",
+      "chuong": [
+        2094
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thất Sát Trận",
+      "dung": "Thất Tuyệt Sát Trận",
+      "chuong": [
+        2109
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thời Của Kiếm Pháp",
+      "dung": "Thời Không Kiếm Pháp",
+      "chuong": [
+        2114
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Thoái",
+      "dung": "Thần Thối",
+      "chuong": [
+        2137
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Võ Đế",
+      "dung": "Vũ Đế",
+      "chuong": [
+        2156
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Lạc Cung",
+      "dung": "Thiên Nhạc Cung",
+      "chuong": [
+        2166
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiện Hưởng Vô Thần",
+      "dung": "Thiện Ác Vô Thần",
+      "chuong": [
+        2173
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đại Hy",
+      "dung": "Đại Hi",
+      "chuong": [
+        2191
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Âm Mảnh Chi Đạo",
+      "dung": "Âm Ảnh Chi Đạo",
+      "chuong": [
+        2192
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phạn Thất Niệm",
+      "dung": "Phạm Thất Niệm",
+      "chuong": [
+        2196
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sí Lâm Uyên",
+      "dung": "Si Lâm Uyên",
+      "chuong": [
+        2222
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bách Kiêu Đại Thánh",
+      "dung": "Bách Gia Đại Thánh",
+      "chuong": [
+        2223
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Vẫn Thần Cung",
+      "dung": "Huyết Tuyệt Thần Cung",
+      "chuong": [
+        2226
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tuần Đại Thánh",
+      "dung": "Mạc Tuân Đại Thánh",
+      "chuong": [
+        2231
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đồ Hân Đại Thánh",
+      "dung": "Đồ Quân Đại Thánh",
+      "chuong": [
+        2231
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tu Thần Thần Điện",
+      "dung": "Tu Thần Thiên Thần Điện",
+      "chuong": [
+        2235
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vũ Đấu Thành",
+      "dung": "Võ Đấu Thành",
+      "chuong": [
+        2242
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cổ Thánh Mật",
+      "dung": "Cổ Thánh Các",
+      "chuong": [
+        2247
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hàn Diệp Thành Vực",
+      "dung": "Hàn Hiệt Thành Vực",
+      "chuong": [
+        2274,
+        2434
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Viên Chuẩn Đế Phẩm Thánh Đan",
+      "dung": "Viên Chuẩn Đế Phẩm Thánh Ý Đan",
+      "chuong": [
+        2288
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vương Phẩm Thánh Ý Dan",
+      "dung": "Vương Phẩm Thánh Ý Đan",
+      "chuong": [
+        2296
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Thiên Bộ Lộc",
+      "dung": "Huyết Thiên Bộ Tộc",
+      "chuong": [
+        2298
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sử Thân Chiến Trường",
+      "dung": "Thú Thiên Chiến Tràng",
+      "chuong": [
+        2298
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thử Thiên Chiến Tràng",
+      "dung": "Thú Thiên Chiến Tràng",
+      "chuong": [
+        2301
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nguồn Phi",
+      "dung": "Nguyên Phi",
+      "chuong": [
+        2303
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nghiệp Kính Quỷ Ngục",
+      "dung": "Nghiệt Kính Quỷ Ngục",
+      "chuong": [
+        2306
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tử Vong Chi Hôn",
+      "dung": "Tử Vong Chi Vẫn",
+      "chuong": [
+        2309
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bất Hủ Ngũ Hành Hỗn Độn Thánh Sức",
+      "dung": "Bất Hủ Ngũ Hành Hỗn Độn Thánh Khu",
+      "chuong": [
+        2311
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "A Mô",
+      "dung": "A Ma",
+      "chuong": [
+        2313
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lân Hải Không",
+      "dung": "Thứ Hải Không",
+      "chuong": [
+        2319
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hắc Ám Giáng Lâm",
+      "dung": "Hắc Ám Hàng Lâm",
+      "chuong": [
+        2321
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tuyệt Man",
+      "dung": "Tuyết Man",
+      "chuong": [
+        2322
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vạn Sử Nhất Sinh Cảnh Đại Thánh",
+      "dung": "Vạn Tử Nhất Sinh Cảnh Đại Thánh",
+      "chuong": [
+        2325
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vận Tinh Thần",
+      "dung": "Vẫn Tinh Thần",
+      "chuong": [
+        2326
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Không gian ngưng cố",
+      "dung": "Không gian ngưng kết",
+      "chuong": [
+        2341
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phong Thiên Bộ Lộc Diêu Băng",
+      "dung": "Phong Thiên Bộ Tộc Diêu Băng",
+      "chuong": [
+        2342
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trừ Tề Thiên Bộ Lộc",
+      "dung": "Trừ Tề Thiên Bộ Tộc",
+      "chuong": [
+        2342
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tề Thiên Bộ Lộc",
+      "dung": "Tề Thiên Bộ Tộc",
+      "chuong": [
+        2342
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Di Hối Thánh Quân",
+      "dung": "Diệc Hối Thánh Quân",
+      "chuong": [
+        2343
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tiêu Khai",
+      "dung": "Tiết Khai",
+      "chuong": [
+        2349
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sự Thiên Chiến Trường",
+      "dung": "Thú Thiên Chiến Tràng",
+      "chuong": [
+        2356
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sơn Thiên Chiến Trường",
+      "dung": "Thú Thiên Chiến Tràng",
+      "chuong": [
+        2372
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bất Tử Chiến Tộc",
+      "dung": "Bất Tử Huyết Tộc",
+      "chuong": [
+        2384
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tăng Thanh Huyết",
+      "dung": "Thịnh Thanh Huyết",
+      "chuong": [
+        2394
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tử Cận Thú",
+      "dung": "Tử Xá Thú",
+      "chuong": [
+        2401
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thác Ly Đại Thánh",
+      "dung": "Lang Ly Đại Thánh",
+      "chuong": [
+        2406
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vườn Ly Đại Thánh",
+      "dung": "Nguyên Ly Đại Thánh",
+      "chuong": [
+        2423
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tam Khẩu Mệnh Sái",
+      "dung": "Tam Khuyển Mệnh Soái",
+      "chuong": [
+        2433
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Âm Hồng Điện Hạ",
+      "dung": "Yên Hồng Điện Hạ",
+      "chuong": [
+        2433
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lạp Thiên Chiến Tràng",
+      "dung": "Thú Thiên Chiến Tràng",
+      "chuong": [
+        2435
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đua Khí Thành",
+      "dung": "Đổ Khí Thành",
+      "chuong": [
+        2437
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đồ Khí Thành",
+      "dung": "Đổ Khí Thành",
+      "chuong": [
+        2438,
+        2441
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vô Vu Sơn",
+      "dung": "Không Vu Sơn",
+      "chuong": [
+        2441
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sát Thiên Chiến Trận",
+      "dung": "Thú Thiên Chiến Tràng",
+      "chuong": [
+        2443
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tam Tư Thập Nhị Cung",
+      "dung": "Tam Ti Thập Nhị Cung",
+      "chuong": [
+        2449
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sinh Tử Đại Hồi",
+      "dung": "Sinh Tử Đại Hoàn",
+      "chuong": [
+        2454
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngân Hạ Quang Vân",
+      "dung": "Ngân Hà Quang Vân",
+      "chuong": [
+        2463
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lãnh Sát Thiết Hoàng",
+      "dung": "Hàn Sát Thiết Hoàng",
+      "chuong": [
+        2477
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tam Giản Nhị Thập Bát Tú Đại Trận",
+      "dung": "Tam Viên Nhị Thập Bát Túc Đại Trận",
+      "chuong": [
+        2483
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thương Tử Hằng Vạn Luyện Tháp",
+      "dung": "Thương Tử Cự Vạn Luyện Tháp",
+      "chuong": [
+        2484
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Long Viêm",
+      "dung": "Long Diễm",
+      "chuong": [
+        2502
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đại Tránh Thiền Sư",
+      "dung": "Đại Tĩnh Thiền Sư",
+      "chuong": [
+        2506
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thất Lan",
+      "dung": "Thất Lam",
+      "chuong": [
+        2512
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thất Lan Minh Hoàng",
+      "dung": "Thất Lam Minh Hoàng",
+      "chuong": [
+        2512
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngũ Duyệt",
+      "dung": "Ngô Duyệt",
+      "chuong": [
+        2514
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Xương Thánh",
+      "dung": "Thương Thánh",
+      "chuong": [
+        2515
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tam Viên Nhị Thập Bát Tú Đại Trận",
+      "dung": "Tam Viên Nhị Thập Bát Túc Đại Trận",
+      "chuong": [
+        2526
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nỉ Tuyên Thị",
+      "dung": "Nghê Tuyên Thị",
+      "chuong": [
+        2536
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "lẩu bầu",
+      "dung": "lầu bầu",
+      "chuong": [
+        2536
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hộ Điện Linh Tôn Hoang Tôn",
+      "dung": "Hộ Điện Linh Tôn Hoang Thiên",
+      "chuong": [
+        2538
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nguyên Mạch Nguyên",
+      "dung": "Nguyên Thiên Mạch Nguyên",
+      "chuong": [
+        2538
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đơn Thu Đại Thánh",
+      "dung": "Thiện Thu Đại Thánh",
+      "chuong": [
+        2539
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Rấm Giới",
+      "dung": "Thiên Nhị Giới",
+      "chuong": [
+        2548
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tuyết Lại Công Chúa",
+      "dung": "Tuyết Lãi Công Chúa",
+      "chuong": [
+        2548
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trì Sa Thần",
+      "dung": "La Sa Thần",
+      "chuong": [
+        2551
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trì Sa Công Chúa",
+      "dung": "La Sát Công Chúa",
+      "chuong": [
+        2551
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cửu Bài Bạch Lang",
+      "dung": "Cửu Thủ Bạch Lang",
+      "chuong": [
+        2555
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tam Ti Thập Cung",
+      "dung": "Tam Ti Thập Nhị Cung",
+      "chuong": [
+        2558
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Diêm Lượng Thái Thượng Quân",
+      "dung": "Diêm La Thái Thượng Quân",
+      "chuong": [
+        2560
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Diêm Lượng tộc",
+      "dung": "Diêm La tộc",
+      "chuong": [
+        2560
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phủ tộc thánh địa",
+      "dung": "Hủ Tộc Thánh Địa",
+      "chuong": [
+        2561
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phủ tộc tộc hoàng",
+      "dung": "Hủ Tộc Tộc Hoàng",
+      "chuong": [
+        2561
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vạn Tử Cửu Sinh Cảnh Đại Thánh",
+      "dung": "Vạn Tử Nhất Sinh Cảnh Đại Thánh",
+      "chuong": [
+        2561
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "quang minh bảo lùng",
+      "dung": "Quang Minh Bảo Luân",
+      "chuong": [
+        2585
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thế Giới Chi Thủ Đoạn Lăng Phong",
+      "dung": "Thế Giới Chi Thủ Đoán Lăng Phong",
+      "chuong": [
+        2592
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Phượng Thần Vũ Châm",
+      "dung": "Thải Phượng Thần Vũ Châm",
+      "chuong": [
+        2593
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kiếm Tự Kiếm Phách",
+      "dung": "Kiếm Tổ Kiếm Phách",
+      "chuong": [
+        2605
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tấm Tông Tông Chủ",
+      "dung": "Cầm Tông Tông Chủ",
+      "chuong": [
+        2627
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vận Thần Sơn Mạch",
+      "dung": "Vẫn Thần Sơn Mạch",
+      "chuong": [
+        2636
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lược Thần sư huynh",
+      "dung": "La Thần Sư Huynh",
+      "chuong": [
+        2638
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thanh Cương",
+      "dung": "Thanh Thương",
+      "chuong": [
+        2640
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thanh Không Thánh Vực",
+      "dung": "Tình Không Thánh Vực",
+      "chuong": [
+        2640
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cát Tông",
+      "dung": "Cái Tông",
+      "chuong": [
+        2641
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cát Tông chủ",
+      "dung": "Cái Tông Chủ",
+      "chuong": [
+        2641
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bạch Đình Thánh Vức",
+      "dung": "Bạch Đình Thánh Vực",
+      "chuong": [
+        2646
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Luyện Can Thi Pháp",
+      "dung": "Luyện Kiền Thi Pháp",
+      "chuong": [
+        2665
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phù Linh Giới Vân Thật Bân Sư",
+      "dung": "Phù Linh Giới Vân Chân Thượng Sư",
+      "chuong": [
+        2668
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Nguyệt Than",
+      "dung": "Thần Nguyệt Bãi",
+      "chuong": [
+        2670,
+        2676
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Xá biệt viện",
+      "dung": "Thải Hà biệt viện",
+      "chuong": [
+        2680
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trần Thiên Tú",
+      "dung": "Trần Thiên Đồ",
+      "chuong": [
+        2683
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tư Không Nam Phong",
+      "dung": "Tư Không Cung Nam Phong",
+      "chuong": [
+        2699
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Quý Vấn Đảo",
+      "dung": "Quý Văn Đảo",
+      "chuong": [
+        2702
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Quý Vấn",
+      "dung": "Quý Văn",
+      "chuong": [
+        2704,
+        2706,
+        2727
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Viện cô nương",
+      "dung": "Diên cô nương",
+      "chuong": [
+        2705
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vạn Khư Minh Chủ",
+      "dung": "Vạn Khư Giới Minh Chủ",
+      "chuong": [
+        2722
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thúy Lam",
+      "dung": "Thúy Lãm",
+      "chuong": [
+        2737
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sát Nhi",
+      "dung": "Sa Nhi",
+      "chuong": [
+        2739,
+        3519
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tam Viên Nhị Thập Bát Túc",
+      "dung": "Tam Viên Nhị Thập Bát Tinh Túc",
+      "chuong": [
+        2766
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lệ Đàn Bán Thần",
+      "dung": "Lịch Đàn Bán Thần",
+      "chuong": [
+        2769
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nịch Thần Quyển",
+      "dung": "Nghịch Thần Quyển",
+      "chuong": [
+        2770
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nô Lan",
+      "dung": "Nô Lam",
+      "chuong": [
+        2773
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phát Ý Niệm Độ Nhất Cỗi Bồ Tát",
+      "dung": "Phát Ý Niệm Độ Nhất Thiết Bồ Tát",
+      "chuong": [
+        2785
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thời Gian Băng Tàm",
+      "dung": "Thời Gian Băng Tằm",
+      "chuong": [
+        2787,
+        3458,
+        3919
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hồng Trấn Quyển",
+      "dung": "Hồng Trần Quyển",
+      "chuong": [
+        2820
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sát Thiên Chiến Tràng",
+      "dung": "Thú Thiên Chiến Tràng",
+      "chuong": [
+        2836
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Quang Âm Tử Vong Đại Trận",
+      "dung": "Quang Âm Tử Thần Đại Trận",
+      "chuong": [
+        2851
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Liệt Thần Đảo Chủ",
+      "dung": "Vẫn Thần Đảo Chủ",
+      "chuong": [
+        2851
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Quang Âm Tử Sinh Đại Trận",
+      "dung": "Quang Âm Tử Thần Đại Trận",
+      "chuong": [
+        2852
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngân Hạ Vân Quang",
+      "dung": "Ngân Hà Vân Quang",
+      "chuong": [
+        2867
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lục Tổ Phạm",
+      "dung": "Lục Tổ Phạn",
+      "chuong": [
+        2882
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tiêu Trúc",
+      "dung": "Tiễn Trúc",
+      "chuong": [
+        2884
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vận Mệnh Thần Điện Tử Vong Đại Tế Tự",
+      "dung": "Vận Mệnh Thần Điện Tử Vong Đại Tư Tế",
+      "chuong": [
+        2886
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ma Kiệt Linh",
+      "dung": "Ma Yết Linh",
+      "chuong": [
+        2937
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Minh Pháp Tứ Hạng",
+      "dung": "Minh Pháp Tứ Tướng",
+      "chuong": [
+        2941
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tử Đồ",
+      "dung": "Tửu Đồ",
+      "chuong": [
+        2943
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Chiến Thần Thiên Ma Sang",
+      "dung": "Chiến Thần Thiên Ma Tang",
+      "chuong": [
+        2948
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thanh Lân Chân Quân",
+      "dung": "Thanh Loan Chân Quân",
+      "chuong": [
+        2951
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Giả Khóc Nhát",
+      "dung": "Giả Khóc Sợ",
+      "chuong": [
+        2957
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tạng Sơn Ma Quân",
+      "dung": "Tàng Sơn Ma Quân",
+      "chuong": [
+        2971
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Sơ Cổ Quáng",
+      "dung": "Thái Sơ Cổ Khoáng",
+      "chuong": [
+        2977
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kim Sí Đại Bàng Tộc",
+      "dung": "Kim Sí Đại Bằng Tộc",
+      "chuong": [
+        3003
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Đấu Thập Hỏa Tinh Thần Đại Trận",
+      "dung": "Thiên Đấu Thập Nhị Tinh Thần Đại Trận",
+      "chuong": [
+        3009
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Mục Hựu Thanh",
+      "dung": "Mục Dã Thanh",
+      "chuong": [
+        3020
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hồng Cân đại hội",
+      "dung": "Hồng Trần đại hội",
+      "chuong": [
+        3020
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kinh Vân Cát",
+      "dung": "Kinh Vân Các",
+      "chuong": [
+        3034
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hù Mã",
+      "dung": "Hổ Mã",
+      "chuong": [
+        3038
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đại Tồ",
+      "dung": "Đại Đồ",
+      "chuong": [
+        3048
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "An Lô Việt",
+      "dung": "An La Việt",
+      "chuong": [
+        3084
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hư Phong Tận Kiếm",
+      "dung": "Hư Phong Tẫn Kiếm",
+      "chuong": [
+        3100
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Khổng Việt tinh",
+      "dung": "Không Việt Tinh",
+      "chuong": [
+        3116
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Khổng Việt",
+      "dung": "Không Việt",
+      "chuong": [
+        3116
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phi Ma",
+      "dung": "Phi Mã",
+      "chuong": [
+        3118,
+        3870
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Tước Nhẹ",
+      "dung": "Thần Tước Nhai",
+      "chuong": [
+        3123
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vu Kim Thần Thiết",
+      "dung": "Vũ Kim Thần Thiết",
+      "chuong": [
+        3123
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thuyết Mộc Thần Điện",
+      "dung": "Tuyết Mộc Thần Điện",
+      "chuong": [
+        3136
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Quá Hư cảnh",
+      "dung": "Thái Hư cảnh",
+      "chuong": [
+        3140
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Thái",
+      "dung": "Huyết Thải",
+      "chuong": [
+        3144
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đốt Tâm Quân Chủ",
+      "dung": "Phần Tâm Quân Chủ",
+      "chuong": [
+        3146
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hỏa Vườn Thần Thiết Tinh",
+      "dung": "Hỏa Nguyên Thần Thiết Tinh",
+      "chuong": [
+        3149
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Thái Thần Ngô",
+      "dung": "Huyết Thải Thần Ngô",
+      "chuong": [
+        3165,
+        3166
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bát Hỗ",
+      "dung": "Bạt Hỗ",
+      "chuong": [
+        3171
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Đầu Lão Thiên Chủ",
+      "dung": "Thiên Sơ Lão Thiên Chủ",
+      "chuong": [
+        3174
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Minh Phan",
+      "dung": "Huyết Minh Phiên",
+      "chuong": [
+        3180
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phong Thi U",
+      "dung": "Phong Hề U",
+      "chuong": [
+        3185
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ngũ Đại Sheng Tăng",
+      "dung": "Ngũ Đại Thần Tăng",
+      "chuong": [
+        3192
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "ám thời non vật chất",
+      "dung": "Ám Thời Không vật chất",
+      "chuong": [
+        3202
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trung Tâm Quỷ Đế Phủ",
+      "dung": "Trung Ương Quỷ Đế Phủ",
+      "chuong": [
+        3232
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Dao Quang Đế",
+      "dung": "Diêu Quang Đế",
+      "chuong": [
+        3239
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết M",
+      "dung": "Huyết Ma",
+      "chuong": [
+        3259
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Địa Kiếp Huyền Hoàng Kính",
+      "dung": "Địa Kiếp Huyền Hoàng Kình",
+      "chuong": [
+        3265
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sắc Giới Vương",
+      "dung": "Sắt Giới Vương",
+      "chuong": [
+        3293
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hồng Bào Đại Tế Sĩ",
+      "dung": "Hồng Bào Đại Tư Tế",
+      "chuong": [
+        3298
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Dê trưởng lão",
+      "dung": "Dương Trưởng Lão",
+      "chuong": [
+        3302
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vấn Tiền Bối",
+      "dung": "Vấn Chi Tiền Bối",
+      "chuong": [
+        3306
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Tôn Hoàn Thiên",
+      "dung": "Thiên Tinh Hoàn Thiên",
+      "chuong": [
+        3306
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tàm Đại",
+      "dung": "Tằm Đại",
+      "chuong": [
+        3311
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Đình Cảnh",
+      "dung": "Hồn Đình Cảnh",
+      "chuong": [
+        3317
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Hồn Phàn",
+      "dung": "Huyết Hồn Phiên",
+      "chuong": [
+        3326
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Sắt Công Chúa",
+      "dung": "Thần Ba Công Chúa",
+      "chuong": [
+        3329
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thủy Tổ Tế Đài",
+      "dung": "Thủy Tổ Tế Đàn",
+      "chuong": [
+        3343
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Xuy Công Chúa",
+      "dung": "Thần Ba Công Chúa",
+      "chuong": [
+        3356
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kinh Chữ Động",
+      "dung": "Kinh Triện Động",
+      "chuong": [
+        3369
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vạn Giới Thư Âm",
+      "dung": "Vạn Giới Thư Ốc",
+      "chuong": [
+        3374
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thất Tinh Ngự Long Trấn",
+      "dung": "Thất Tinh Ngự Long Trận",
+      "chuong": [
+        3378
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Tử Kỳ Lân Trấn",
+      "dung": "Thiên Tử Kỳ Lân Trận",
+      "chuong": [
+        3378
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hoàng Tuyền Về Chưa Nhân",
+      "dung": "Hoàng Tuyền Vị Quy Nhân",
+      "chuong": [
+        3387
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cửu Cung Bát Trái Trận",
+      "dung": "Cửu Cung Bát Quái Trận",
+      "chuong": [
+        3393
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Hẩn Thần Trận",
+      "dung": "Thiên Ẩn Thần Trận",
+      "chuong": [
+        3393
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Dẫn Họa Y",
+      "dung": "Diễn Họa Y",
+      "chuong": [
+        3397
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Mậu Thác Chiến",
+      "dung": "Mục Thác Chiến",
+      "chuong": [
+        3399
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hồng Kh Thánh",
+      "dung": "Hồng Kha Thánh",
+      "chuong": [
+        3410
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lôi Thần Tế Đài",
+      "dung": "Lôi Thần Tế Đàn",
+      "chuong": [
+        3439
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hoang Thiên Tôn",
+      "dung": "Hoang Thần Tôn",
+      "chuong": [
+        3455
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "khí thế hung hưng",
+      "dung": "khí thế hùng hổ",
+      "chuong": [
+        3461
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hắc Uyên Chi Viễn",
+      "dung": "Hắc Uyên Chi Uyên",
+      "chuong": [
+        3486
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Cửu Trọng Trương",
+      "dung": "Cửu Trọng Quan",
+      "chuong": [
+        3502
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thất Cải Vô Lượng Cấp Thông Thiên Thần Đan",
+      "dung": "Thất Thải Vô Lượng Cấp Thông Thiên Thần Đan",
+      "chuong": [
+        3503
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hợi Tử Tù",
+      "dung": "Hợi Tý Tù",
+      "chuong": [
+        3529,
+        3588,
+        3850
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Định Thân Thần Fù",
+      "dung": "Định Thân Thần Phù",
+      "chuong": [
+        3532
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bạch Đài Sơn",
+      "dung": "Bạch Thai Sơn",
+      "chuong": [
+        3545
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hồng Huyễn Thần Hải",
+      "dung": "Hồng Hoang Thần Hải",
+      "chuong": [
+        3567
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "A Tỳ Lĩnh",
+      "dung": "A Tị Lĩnh",
+      "chuong": [
+        3573,
+        3940
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Nê Tạng Thần Tôn",
+      "dung": "Niết Tàng Thần Tôn",
+      "chuong": [
+        3592
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đế Tổ Pháp Hướng",
+      "dung": "Đế Tổ Pháp Tướng",
+      "chuong": [
+        3612
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Âm Dương Giới Thái Y Thần",
+      "dung": "Âm Dương Giới Thải Y Thần",
+      "chuong": [
+        3621
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kế Đô",
+      "dung": "Ký Đô",
+      "chuong": [
+        3635
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thê Vân Sơn",
+      "dung": "Tê Vân Sơn",
+      "chuong": [
+        3663
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hắc Ưng Đại Thần",
+      "dung": "Ngốc Ưng Đại Thần",
+      "chuong": [
+        3667
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kinh Chuyện Động",
+      "dung": "Kinh Triện Động",
+      "chuong": [
+        3670
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Viên Thôn Phương",
+      "dung": "Thiên Viên Địa Phương",
+      "chuong": [
+        3673
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sư Di Thần Vương",
+      "dung": "Sư Dịch Thần Vương",
+      "chuong": [
+        3689
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bất Hỏa Cảnh",
+      "dung": "Bất Diệt Cảnh",
+      "chuong": [
+        3700
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Dạ La Mỉ",
+      "dung": "Dạ La Di",
+      "chuong": [
+        3701
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tì La Nô",
+      "dung": "Bì La Nô",
+      "chuong": [
+        3701
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tỳ Na Dạ Ca Thủy Tổ",
+      "dung": "Tỳ Na Dạ Già Thủy Tổ",
+      "chuong": [
+        3712
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tư Đồ Hàm",
+      "dung": "Tư Đà Hàm",
+      "chuong": [
+        3715
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Biên Hoang Vũ Tự",
+      "dung": "Biên Hoang Vũ Trụ",
+      "chuong": [
+        3723
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tây Tây Phật",
+      "dung": "Tây Phương Phật",
+      "chuong": [
+        3726
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kinh Chuyên Động",
+      "dung": "Kinh Triện Động",
+      "chuong": [
+        3731
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thanh Tế Lão Tổ",
+      "dung": "Thanh Thiên Lão Tổ",
+      "chuong": [
+        3739
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sinh Huyết Thần Trận",
+      "dung": "Sinh Diệt Thần Trận",
+      "chuong": [
+        3746
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tử Ngọ Việt",
+      "dung": "Tý Ngọ Việt",
+      "chuong": [
+        3747
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "La Thận Lô",
+      "dung": "La Thống La",
+      "chuong": [
+        3773
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "La Hầu Lô",
+      "dung": "La Thống La",
+      "chuong": [
+        3777,
+        4177
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "La Đột Lô",
+      "dung": "La Thống La",
+      "chuong": [
+        3809
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tu Đà Hằng Bạch Ngân",
+      "dung": "Tu Đà Hoàn Bạch Ngân",
+      "chuong": [
+        3818
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Minh Lân Giới",
+      "dung": "Minh Lâm Giới",
+      "chuong": [
+        3850
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bổ Thiên Ngũ Sắc Thạch",
+      "dung": "Bổ Thiên Ngũ Thải Thạch",
+      "chuong": [
+        3862
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đầu Bảy Tộc Hoàng",
+      "dung": "Đầu Thất Tộc Hoàng",
+      "chuong": [
+        3866
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đại Thập Bính Tướng Thần Trận",
+      "dung": "Đại Thập Nhị Tướng Thần Trận",
+      "chuong": [
+        3867
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tuyết Cẩn",
+      "dung": "Tuyết Cận",
+      "chuong": [
+        3893
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hộ Trinh",
+      "dung": "Hỗ Trinh",
+      "chuong": [
+        3901
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trấn Tâm Hạo Nguyệt Điện",
+      "dung": "Trần Tâm Hạo Nguyệt Điện",
+      "chuong": [
+        3909
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tước Tàm",
+      "dung": "Tước Tằm",
+      "chuong": [
+        3914
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thập Bửu Minh Tử",
+      "dung": "Thập Nhị Minh Tử",
+      "chuong": [
+        3940
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thập Bửu tộc",
+      "dung": "Thập Nhị Tộc",
+      "chuong": [
+        3940
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thê Tòa Thánh Thành",
+      "dung": "Tê Hà Thánh Thành",
+      "chuong": [
+        3966
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phượng Đê Nhiếp Hồn Âm",
+      "dung": "Phượng Đề Nhiếp Hồn Âm",
+      "chuong": [
+        3974
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lệ Ngọc Thánh Quả",
+      "dung": "Lịch Ngọc Thánh Quả",
+      "chuong": [
+        3985
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Mệt Pháp Nhất",
+      "dung": "Diệt Pháp Nhất",
+      "chuong": [
+        3986
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thủy Tổ Xí",
+      "dung": "Thủy Tổ Sí",
+      "chuong": [
+        3992
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tiền công tử",
+      "dung": "Liên Công Tử",
+      "chuong": [
+        3992
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hạo Nguyệt Trấn Tâm Điện",
+      "dung": "Hạo Nguyệt Trần Tâm Điện",
+      "chuong": [
+        3994,
+        3999
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Hủy Nữ",
+      "dung": "Thiên Tịch Nữ",
+      "chuong": [
+        3999
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vận Thần Tông",
+      "dung": "Vẫn Thần Tông",
+      "chuong": [
+        4007
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Khổng Lạc Thần Tôn",
+      "dung": "Khổng Nhạc Thần Tôn",
+      "chuong": [
+        4009
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Trừ Kỷ Phạn Tâm",
+      "dung": "Trừ Kỷ Phạm Tâm",
+      "chuong": [
+        4015
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Nhụy giới",
+      "dung": "Thiên Nhị Giới",
+      "chuong": [
+        4015
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Vân Trung Thái Hẽ",
+      "dung": "Vân Trung Thải Hội",
+      "chuong": [
+        4025
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Chư Ban Phá Pháp Kinh Văn",
+      "dung": "Chư Bàn Phá Pháp Kinh Văn",
+      "chuong": [
+        4041
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thích Cốt Bình Nguyên",
+      "dung": "Thi Cốt Bình Nguyên",
+      "chuong": [
+        4047
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Liễu Nguyên Thi Hải",
+      "dung": "Liệu Nguyên Thi Hải",
+      "chuong": [
+        4057
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Mạnh Ngân Nhi",
+      "dung": "Mạnh Hoàng Nhi",
+      "chuong": [
+        4070
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bán Tổ Hồng A Vương",
+      "dung": "Bán Tổ Hồng Nha Vương",
+      "chuong": [
+        4080
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thủy Tổ Mộ Dung Bất Cảm",
+      "dung": "Thủy Tổ Mộ Dung Bất Hoặc",
+      "chuong": [
+        4083
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Vũ Sứ Giả Vô Hình",
+      "dung": "Thần Võ Sứ Giả Vô Hình",
+      "chuong": [
+        4084
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Uân Trân",
+      "dung": "Uẩn Chân",
+      "chuong": [
+        4087
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bất Sử Huyết Tộc",
+      "dung": "Bất Tử Huyết Tộc",
+      "chuong": [
+        4089
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Lật Thiên Đại Thủ Ấn",
+      "dung": "Phiên Thiên Đại Thủ Ấn",
+      "chuong": [
+        4099
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Dực",
+      "dung": "Thải Dực",
+      "chuong": [
+        4101
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Hậu Diệu",
+      "dung": "Hậu Thương Diệu",
+      "chuong": [
+        4103
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Cơ Lão Tộc Hoàng",
+      "dung": "Thái Sơ Lão Tộc Hoàng",
+      "chuong": [
+        4106
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thái Cổ Thần Kiếm",
+      "dung": "Thái Sơ Thần Kiếm",
+      "chuong": [
+        4107
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Sinh Tử Đạo Trường",
+      "dung": "Sinh Tử Đạo Trưởng",
+      "chuong": [
+        4111
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thần Tài Đồng Tử",
+      "dung": "Tán Tài Đồng Tử",
+      "chuong": [
+        4113
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Xí Thiên Sứ Thần Miếu",
+      "dung": "Sí Thiên Sứ Thần Miếu",
+      "chuong": [
+        4116
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Giả Đế Nhất",
+      "dung": "Giả Đế Trần",
+      "chuong": [
+        4118
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "La Trúc La",
+      "dung": "La Thống La",
+      "chuong": [
+        4131
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Tuyết Thán Long Câu",
+      "dung": "Tuyết Than Long Câu",
+      "chuong": [
+        4139,
+        4170
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Kiếm Lăng Cổ",
+      "dung": "Kiếm Lăng Hằng Cổ",
+      "chuong": [
+        4141
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thời Khang Thiên Địa Đồ",
+      "dung": "Thời Không Thiên Địa Đồ",
+      "chuong": [
+        4165
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Bạch Trụ",
+      "dung": "Bạch Trữ",
+      "chuong": [
+        4169
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phi Mạ",
+      "dung": "Phi Mã",
+      "chuong": [
+        4170
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Huyết Giới Đăng Đỉnh",
+      "dung": "Huyết Tuyệt Đăng Đỉnh",
+      "chuong": [
+        4176
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Ca Diệp Phật",
+      "dung": "Già Diệp Phật",
+      "chuong": [
+        4177
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Chân Thần Đế",
+      "dung": "Chân Lý Thần Đế",
+      "chuong": [
+        4183
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Thiên Sỉ Kỷ",
+      "dung": "Thiên Thủy Kỷ",
+      "chuong": [
+        4196
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Đạo Viên",
+      "dung": "Đạo Viện",
+      "chuong": [
+        4196
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
+    },
+    {
+      "sai": "Phạn Tâm Thủy Tổ",
+      "dung": "Phạm Tâm Thủy Tổ",
+      "chuong": [
+        4198,
+        4199
+      ],
+      "ghi_chu": "xac minh LLM lan 2 + doi chieu mtc"
     }
   ]
 }
