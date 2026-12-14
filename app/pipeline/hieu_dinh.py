@@ -353,6 +353,8 @@ def nap_theo_chuong():
     out = defaultdict(list)
     for r in ovr.get("theo_chuong", []):
         sau = r"(?! xuất hiện trước đây)" if r["sai"] == "Đế Tôn" else ""
+        if r.get("sau_khong"):  # regex: khong sua khi theo sau la cum nay (vd "La Sát tộc")
+            sau += rf"(?!{r['sau_khong']})"
         rx = re.compile(rf"(?<![{CHU}])(?<!Đại )(?<!Quỷ ){re.escape(r['sai'])}(?![{CHU}]){sau}")
         for c in r["chuong"]:
             out[int(c)].append((rx, r["dung"]))
