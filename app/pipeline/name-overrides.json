@@ -21206,7 +21206,9 @@
       "sai": "Tu La Thiên Thần",
       "dung": "Tu Thần Thiên Thần",
       "chuong": [
+        2218,
         2611,
+        3092,
         3758
       ],
       "ghi_chu": "doi chieu metruyenchu + LLM (ap_llm_mtc.py)"
