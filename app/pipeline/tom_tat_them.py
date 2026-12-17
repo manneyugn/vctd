@@ -4,7 +4,7 @@ khong ghi de cac tom tat da hieu dinh ten (summarize.py ghi de toan bo tu checkp
   python3 pipeline/tom_tat_them.py            # moi chuong chua co tom tat
   python3 pipeline/tom_tat_them.py 4212 4215  # chi cac chuong nay
 Bien moi truong: LLM_BASE (mac dinh https://llm.datanest.vn/llama), LLM_MODEL (qwen4-35b-a3b)."""
-import gzip, json, sys, urllib.request
+import collections, gzip, json, sys, urllib.request
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -21,7 +21,7 @@ print(f"can tom tat: {[n for n, _, _ in viec]}  · {L.BASE} · {L.MODEL}")
 rules, tc = H.nap_bang_sua(), H.nap_theo_chuong()
 for n, t, x in viec:
     tom = S.summarize_one(L.BASE, L.MODEL, {}, x)
-    d = {}
+    d = collections.Counter()
     tom = H.ap_theo_chuong(H.ap_bang_sua(tom, rules, d), n, tc, d)
     s[str(n)] = tom
     with S.CKPT.open("a", encoding="utf-8") as ck:
