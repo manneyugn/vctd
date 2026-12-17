@@ -428,7 +428,7 @@ function xepHangChuong(ents, limit=8){
   return [...diem].sort((a,b)=>b[1]-a[1]).slice(0, limit).map(([c])=>c);
 }
 
-/* --- ⑤ bằng chứng: tóm tắt trước (rẻ, phủ cả 4211 chương), nguyên văn sau --- */
+/* --- ⑤ bằng chứng: tóm tắt trước (rẻ, phủ cả 4215 chương), nguyên văn sau --- */
 async function thuThapBangChung(chapters, ents){
   const tomTat = chapters.map(n => ({ n, s: S.summaries?.[String(n)] })).filter(x => x.s);
   const nguyenVan = [];
